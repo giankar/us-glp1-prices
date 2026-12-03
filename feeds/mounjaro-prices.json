@@ -15,183 +15,253 @@
     "12.5mg",
     "15mg"
   ],
-  "last_updated": "2026-12-02T03:14:37.369536+00:00",
+  "last_updated": "2026-12-03T03:15:39.895179+00:00",
   "pharmacies": [
     {
       "pharmacy_name": "Acme Markets Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
       "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "observed_at": "2026-12-03T03:15:39.895179+00:00",
       "prices": {
         "2.5mg": 1094.42,
-        "5mg": 951.65,
+        "5mg": 1069.65,
         "7.5mg": null,
         "10mg": null,
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "GoodRx More options cash coupon; four pens. ShopRite and Acme were labeled pay online.",
-      "status": "verified_quote",
+      "notes": "Non-insurance coupon for four 2.5mg pens.",
       "reference_zip": "10001",
+      "price_type": "coupon",
+      "status": "verified_quote",
       "alternate_quotes": [
         {
           "source": "singlecare",
           "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
-          "observed_at": "2026-12-02T03:14:37.369536+00:00",
           "prices": {
             "2.5mg": null,
-            "5mg": 951.65,
+            "5mg": 1069.65,
             "7.5mg": null,
             "10mg": null,
             "12.5mg": null,
             "15mg": null
           },
-          "notes": "SingleCare cash coupon; four pens.",
-          "reference_zip": "10001"
+          "observed_at": "2026-12-03T03:15:39.895179+00:00",
+          "notes": "Non-insurance coupon before free signup. Four pens.",
+          "reference_zip": "10001",
+          "price_type": "coupon"
         }
       ],
-      "dose_source_urls": {
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
         "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001"
-      },
-      "dose_quote_notes": {
-        "5mg": "SingleCare cash coupon; four pens."
       }
     },
     {
       "pharmacy_name": "Amazon Pharmacy",
       "pharmacy_type": "online_pharmacy",
       "source": "online_pharmacy",
-      "source_url": "https://pharmacy.amazon.com/MOUNJARO-MG-0-5-PEN-INJ/dp/B0B3MS52T2",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "source_url": "https://pharmacy.amazon.com/MOUNJARO-2-5-MG-0-5-ML-PEN-INJ/dp/B0B3RQZKKJ",
+      "observed_at": "2026-12-03T03:15:39.895179+00:00",
+      "prices": {
+        "2.5mg": 499,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "Displayed order total without insurance with eligible manufacturer coupon; ZIP-specific delivery not checked.",
+      "reference_zip": null,
+      "price_type": "cash_offer",
+      "status": "verified_quote",
+      "price_sources": {
+        "2.5mg": "https://pharmacy.amazon.com/MOUNJARO-2-5-MG-0-5-ML-PEN-INJ/dp/B0B3RQZKKJ"
+      }
+    },
+    {
+      "pharmacy_name": "Blink Health",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.blinkhealth.com",
       "prices": {
         "2.5mg": null,
-        "5mg": 499,
+        "5mg": null,
         "7.5mg": null,
-        "10mg": 499,
+        "10mg": null,
         "12.5mg": null,
-        "15mg": 499
+        "15mg": null
       },
-      "notes": "Displayed without-insurance starting totals with manufacturer coupon if eligible.",
-      "status": "verified_quote",
-      "dose_source_urls": {
-        "5mg": "https://pharmacy.amazon.com/MOUNJARO-MG-0-5-PEN-INJ/dp/B0B3MS52T2",
-        "10mg": "https://pharmacy.amazon.com/MOUNJARO-10-MG-0-5-ML-PEN-INJ/dp/B0B49XN8B8",
-        "15mg": "https://pharmacy.amazon.com/MOUNJARO-15-MG-0-5-ML-PEN-INJ/dp/B0B5XCNRBM"
-      }
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "CVS Caremark Mail Order",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.caremark.cvs.com",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
     },
     {
       "pharmacy_name": "CVS Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
       "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "observed_at": "2026-12-03T03:15:39.895179+00:00",
       "prices": {
         "2.5mg": 1150.5,
-        "5mg": 932.81,
+        "5mg": 1050.81,
         "7.5mg": null,
         "10mg": null,
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "GoodRx More options cash coupon; four pens. ShopRite and Acme were labeled pay online.",
-      "status": "verified_quote",
+      "notes": "Non-insurance coupon for four 2.5mg pens.",
       "reference_zip": "10001",
+      "price_type": "coupon",
+      "status": "verified_quote",
       "alternate_quotes": [
         {
           "source": "singlecare",
           "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
-          "observed_at": "2026-12-02T03:14:37.369536+00:00",
           "prices": {
             "2.5mg": null,
-            "5mg": 932.81,
+            "5mg": 1050.81,
             "7.5mg": null,
             "10mg": null,
             "12.5mg": null,
             "15mg": null
           },
-          "notes": "SingleCare cash coupon; four pens.",
-          "reference_zip": "10001"
+          "observed_at": "2026-12-03T03:15:39.895179+00:00",
+          "notes": "Non-insurance coupon before free signup. Four pens.",
+          "reference_zip": "10001",
+          "price_type": "coupon"
         }
       ],
-      "dose_source_urls": {
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
         "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001"
-      },
-      "dose_quote_notes": {
-        "5mg": "SingleCare cash coupon; four pens."
       }
+    },
+    {
+      "pharmacy_name": "Calibrate",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.calibrate.com",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
     },
     {
       "pharmacy_name": "Capsule Pharmacy",
       "pharmacy_type": "online_pharmacy",
       "source": "singlecare",
       "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "observed_at": "2026-12-03T03:15:39.895179+00:00",
       "prices": {
         "2.5mg": null,
-        "5mg": 1075,
+        "5mg": 1077.75,
         "7.5mg": null,
         "10mg": null,
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "SingleCare cash coupon; four pens.",
+      "notes": "Non-insurance coupon before free signup. Four pens.",
+      "reference_zip": "10001",
+      "price_type": "coupon",
       "status": "verified_quote",
-      "reference_zip": "10001"
+      "price_sources": {
+        "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001"
+      }
+    },
+    {
+      "pharmacy_name": "CenterWell Pharmacy",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.centerwellpharmacy.com",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "CenterWell fulfillment is documented through WeightWatchers Clinic; the same offer is not counted twice.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "Cost Plus Drugs",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://costplusdrugs.com",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
     },
     {
       "pharmacy_name": "Costco Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
       "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "observed_at": "2026-12-03T03:15:39.895179+00:00",
       "prices": {
         "2.5mg": 1386.42,
-        "5mg": 961,
+        "5mg": 1079,
         "7.5mg": null,
         "10mg": null,
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "GoodRx More options cash coupon; four pens. ShopRite and Acme were labeled pay online.",
-      "status": "verified_quote",
+      "notes": "Non-insurance coupon for four 2.5mg pens.",
       "reference_zip": "10001",
+      "price_type": "coupon",
+      "status": "verified_quote",
       "alternate_quotes": [
         {
           "source": "singlecare",
           "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
-          "observed_at": "2026-12-02T03:14:37.369536+00:00",
           "prices": {
             "2.5mg": null,
-            "5mg": 961,
+            "5mg": 1079,
             "7.5mg": null,
             "10mg": null,
             "12.5mg": null,
             "15mg": null
           },
-          "notes": "SingleCare cash coupon; four pens.",
-          "reference_zip": "10001"
-        },
-        {
-          "source": "retail_pharmacy",
-          "source_url": "https://rx.costco.com/cmvps?drugIdentifierParam=55557605135&drugNameParam=Mounjaro",
-          "observed_at": "2026-12-02T03:14:37.369536+00:00",
-          "prices": {
-            "2.5mg": 1103.95,
-            "5mg": null,
-            "7.5mg": null,
-            "10mg": null,
-            "12.5mg": null,
-            "15mg": null
-          },
-          "notes": "Costco member warehouse pickup; home delivery quote $1,106.94 for the same four-pen carton."
+          "observed_at": "2026-12-03T03:15:39.895179+00:00",
+          "notes": "Non-insurance coupon before free signup. Four pens.",
+          "reference_zip": "10001",
+          "price_type": "coupon"
         }
       ],
-      "dose_source_urls": {
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
         "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001"
-      },
-      "dose_quote_notes": {
-        "5mg": "SingleCare cash coupon; four pens."
       }
     },
     {
@@ -199,48 +269,128 @@
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
       "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "observed_at": "2026-12-03T03:15:39.895179+00:00",
       "prices": {
         "2.5mg": 1197.79,
-        "5mg": 942.73,
+        "5mg": 1060.73,
         "7.5mg": null,
         "10mg": null,
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "GoodRx More options cash coupon; four pens. ShopRite and Acme were labeled pay online.",
-      "status": "verified_quote",
+      "notes": "Non-insurance coupon for four 2.5mg pens.",
       "reference_zip": "10001",
+      "price_type": "coupon",
+      "status": "verified_quote",
       "alternate_quotes": [
         {
           "source": "singlecare",
           "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
-          "observed_at": "2026-12-02T03:14:37.369536+00:00",
           "prices": {
             "2.5mg": null,
-            "5mg": 942.73,
+            "5mg": 1060.73,
             "7.5mg": null,
             "10mg": null,
             "12.5mg": null,
             "15mg": null
           },
-          "notes": "SingleCare cash coupon; four pens.",
-          "reference_zip": "10001"
+          "observed_at": "2026-12-03T03:15:39.895179+00:00",
+          "notes": "Non-insurance coupon before free signup. Four pens.",
+          "reference_zip": "10001",
+          "price_type": "coupon"
         }
       ],
-      "dose_source_urls": {
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
         "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001"
-      },
-      "dose_quote_notes": {
-        "5mg": "SingleCare cash coupon; four pens."
       }
+    },
+    {
+      "pharmacy_name": "Express Scripts",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.express-scripts.com",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "Found",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.foundnow.com",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "Supplied domain now returned an unrelated travel website; no price verified.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "GeniusRx",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.geniusrx.com",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "GoodRx Care",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.goodrx.com/care/services/glp-1-weight-loss",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "H-E-B",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.heb.com/pharmacy",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
     },
     {
       "pharmacy_name": "HealthWarehouse",
       "pharmacy_type": "online_pharmacy",
       "source": "online_pharmacy",
       "source_url": "https://www.healthwarehouse.com/search/MOUNJARO",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "observed_at": "2026-12-03T03:15:39.895179+00:00",
       "prices": {
         "2.5mg": 1198,
         "5mg": 1198,
@@ -249,15 +399,41 @@
         "12.5mg": 1198,
         "15mg": 1198
       },
-      "notes": "Advertised catalog prices for one listed injection package, “prices as low as”.",
-      "status": "verified_quote"
+      "notes": "Public catalog price as low as the amount shown for one package; verified in indexed pharmacy listing, direct HTTP was blocked.",
+      "reference_zip": null,
+      "price_type": "advertised_catalog_price",
+      "status": "verified_quote",
+      "price_sources": {
+        "2.5mg": "https://www.healthwarehouse.com/search/MOUNJARO",
+        "5mg": "https://www.healthwarehouse.com/search/MOUNJARO",
+        "7.5mg": "https://www.healthwarehouse.com/search/MOUNJARO",
+        "10mg": "https://www.healthwarehouse.com/search/MOUNJARO",
+        "12.5mg": "https://www.healthwarehouse.com/search/MOUNJARO",
+        "15mg": "https://www.healthwarehouse.com/search/MOUNJARO"
+      }
+    },
+    {
+      "pharmacy_name": "Hims & Hers",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.forhers.com/shop/wl-start-wegovy-pen",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "$39 first month, then $149/month membership. Wegovy pen advertised from $199 without explicit dose match on retrieved offer; not used in dosage statistics.",
+      "status": "no_verified_dose_quote"
     },
     {
       "pharmacy_name": "Honeybee Health",
       "pharmacy_type": "online_pharmacy",
       "source": "online_pharmacy",
       "source_url": "https://honeybeehealth.com/drugs/details/mounjaro/eli-lilly",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "observed_at": "2026-12-03T03:15:39.895179+00:00",
       "prices": {
         "2.5mg": 1349,
         "5mg": null,
@@ -266,15 +442,84 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "Four pens, displayed selected strength only.",
-      "status": "verified_quote"
+      "notes": "Public price for a four-pen box.",
+      "reference_zip": null,
+      "price_type": "cash_offer",
+      "status": "verified_quote",
+      "price_sources": {
+        "2.5mg": "https://honeybeehealth.com/drugs/details/mounjaro/eli-lilly"
+      }
+    },
+    {
+      "pharmacy_name": "Hy-Vee",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.hy-vee.com/pharmacy",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "K Health",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://khealth.com",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "Kroger",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.kroger.com/pharmacy",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "Lemonaid Health",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.lemonaidhealth.com/services/weight-loss",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "First membership month free, then $49/month. Ozempic $1,199/month and Wegovy $1,599/month listed without a strength; excluded from dose prices.",
+      "status": "no_verified_dose_quote"
     },
     {
       "pharmacy_name": "LillyDirect Pharmacy",
-      "pharmacy_type": "online_pharmacy",
+      "pharmacy_type": "manufacturer_direct",
       "source": "manufacturer_direct",
       "source_url": "https://www.lilly.com/lillydirect/mounjaro",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "observed_at": "2026-12-03T03:15:39.895179+00:00",
       "prices": {
         "2.5mg": 499,
         "5mg": 499,
@@ -283,15 +528,24 @@
         "12.5mg": 499,
         "15mg": 499
       },
-      "notes": "Advertised starting monthly cash price for all six single-dose prefilled pen strengths. Prescription and terms apply; additional taxes or fees may apply.",
-      "status": "verified_quote"
+      "notes": "Starting at $499/month per listed single-dose pen strength; eligibility and terms apply; taxes and fees may apply.",
+      "reference_zip": null,
+      "price_type": "advertised_starting_price",
+      "status": "verified_quote",
+      "price_sources": {
+        "2.5mg": "https://www.lilly.com/lillydirect/mounjaro",
+        "5mg": "https://www.lilly.com/lillydirect/mounjaro",
+        "7.5mg": "https://www.lilly.com/lillydirect/mounjaro",
+        "10mg": "https://www.lilly.com/lillydirect/mounjaro",
+        "12.5mg": "https://www.lilly.com/lillydirect/mounjaro",
+        "15mg": "https://www.lilly.com/lillydirect/mounjaro"
+      }
     },
     {
-      "pharmacy_name": "PlushCare",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://plushcare.com/weight-loss/",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "pharmacy_name": "Meijer",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.meijer.com/pharmacy",
       "prices": {
         "2.5mg": null,
         "5mg": null,
@@ -300,16 +554,159 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No dose-specific price verified. Separate $19.99/month membership (first month free) and $129 initial uninsured visit.",
-      "status": "no_dose_specific_quote",
-      "membership_monthly_usd": 19.99
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "Noom Med",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.noom.com/med/",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "NovoCare Pharmacy",
+      "pharmacy_type": "manufacturer_direct",
+      "source": "manufacturer_direct",
+      "source_url": "https://www.novocare.com/pharmacy.html",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "Nurx",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.nurx.com",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "OptumRx",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.optum.com",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "PillPack",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.pillpack.com",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "PlushCare",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://plushcare.com/weight-loss",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "$19.99 membership advertised with first month free; initial self-pay visit $129. No qualifying dose-level quote retrieved.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "Publix",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.publix.com/pharmacy",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "Rite Aid",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://riteaid.com/pharmacy/ozempic",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
+    },
+    {
+      "pharmacy_name": "Ro",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://ro.co/weight-loss/wegovy-cost",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
     },
     {
       "pharmacy_name": "Sam's Club",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
       "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "observed_at": "2026-12-03T03:15:39.895179+00:00",
       "prices": {
         "2.5mg": 1158.43,
         "5mg": null,
@@ -318,49 +715,69 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "GoodRx More options cash coupon; four pens. ShopRite and Acme were labeled pay online.",
+      "notes": "Non-insurance coupon for four 2.5mg pens.",
+      "reference_zip": "10001",
+      "price_type": "coupon",
       "status": "verified_quote",
-      "reference_zip": "10001"
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001"
+      }
+    },
+    {
+      "pharmacy_name": "Sesame Care",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://sesamecare.com/service/online-weight-loss-program",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
     },
     {
       "pharmacy_name": "ShopRite",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
       "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "observed_at": "2026-12-03T03:15:39.895179+00:00",
       "prices": {
         "2.5mg": 1094.67,
-        "5mg": 1060,
+        "5mg": 1062.82,
         "7.5mg": null,
         "10mg": null,
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "GoodRx More options cash coupon; four pens. ShopRite and Acme were labeled pay online.",
-      "status": "verified_quote",
+      "notes": "Non-insurance coupon for four 2.5mg pens.",
       "reference_zip": "10001",
+      "price_type": "coupon",
+      "status": "verified_quote",
       "alternate_quotes": [
         {
           "source": "singlecare",
           "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
-          "observed_at": "2026-12-02T03:14:37.369536+00:00",
           "prices": {
             "2.5mg": null,
-            "5mg": 1060,
+            "5mg": 1062.82,
             "7.5mg": null,
             "10mg": null,
             "12.5mg": null,
             "15mg": null
           },
-          "notes": "SingleCare cash coupon; four pens.",
-          "reference_zip": "10001"
+          "observed_at": "2026-12-03T03:15:39.895179+00:00",
+          "notes": "Non-insurance coupon before free signup. Four pens.",
+          "reference_zip": "10001",
+          "price_type": "coupon"
         }
       ],
-      "dose_source_urls": {
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
         "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001"
-      },
-      "dose_quote_notes": {
-        "5mg": "SingleCare cash coupon; four pens."
       }
     },
     {
@@ -368,7 +785,7 @@
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
       "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "observed_at": "2026-12-03T03:15:39.895179+00:00",
       "prices": {
         "2.5mg": 1131.06,
         "5mg": null,
@@ -377,67 +794,53 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "GoodRx More options cash coupon; four pens. ShopRite and Acme were labeled pay online.",
+      "notes": "Non-insurance coupon for four 2.5mg pens.",
+      "reference_zip": "10001",
+      "price_type": "coupon",
       "status": "verified_quote",
-      "reference_zip": "10001"
-    },
-    {
-      "pharmacy_name": "Target (CVS)",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
-      "prices": {
-        "2.5mg": 1150.5,
-        "5mg": null,
-        "7.5mg": null,
-        "10mg": null,
-        "12.5mg": null,
-        "15mg": null
-      },
-      "notes": "GoodRx More options cash coupon; four pens. ShopRite and Acme were labeled pay online.",
-      "status": "verified_quote",
-      "reference_zip": "10001"
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001"
+      }
     },
     {
       "pharmacy_name": "Walgreens",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
       "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "observed_at": "2026-12-03T03:15:39.895179+00:00",
       "prices": {
         "2.5mg": 1197.79,
-        "5mg": 942.73,
+        "5mg": 1060.73,
         "7.5mg": null,
         "10mg": null,
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "GoodRx More options cash coupon; four pens. ShopRite and Acme were labeled pay online.",
-      "status": "verified_quote",
+      "notes": "Non-insurance coupon for four 2.5mg pens.",
       "reference_zip": "10001",
+      "price_type": "coupon",
+      "status": "verified_quote",
       "alternate_quotes": [
         {
           "source": "singlecare",
           "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
-          "observed_at": "2026-12-02T03:14:37.369536+00:00",
           "prices": {
             "2.5mg": null,
-            "5mg": 942.73,
+            "5mg": 1060.73,
             "7.5mg": null,
             "10mg": null,
             "12.5mg": null,
             "15mg": null
           },
-          "notes": "SingleCare cash coupon; four pens.",
-          "reference_zip": "10001"
+          "observed_at": "2026-12-03T03:15:39.895179+00:00",
+          "notes": "Non-insurance coupon before free signup. Four pens.",
+          "reference_zip": "10001",
+          "price_type": "coupon"
         }
       ],
-      "dose_source_urls": {
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
         "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001"
-      },
-      "dose_quote_notes": {
-        "5mg": "SingleCare cash coupon; four pens."
       }
     },
     {
@@ -445,42 +848,62 @@
       "pharmacy_type": "retail_pharmacy",
       "source": "singlecare",
       "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
-      "observed_at": "2026-12-02T03:14:37.369536+00:00",
+      "observed_at": "2026-12-03T03:15:39.895179+00:00",
       "prices": {
         "2.5mg": null,
-        "5mg": 954.84,
+        "5mg": 1072.84,
         "7.5mg": null,
         "10mg": null,
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "SingleCare cash coupon; four pens.",
+      "notes": "Non-insurance coupon before free signup. Four pens.",
+      "reference_zip": "10001",
+      "price_type": "coupon",
       "status": "verified_quote",
-      "reference_zip": "10001"
+      "price_sources": {
+        "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001"
+      }
+    },
+    {
+      "pharmacy_name": "WeightWatchers Clinic",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
+      "prices": {
+        "2.5mg": null,
+        "5mg": null,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "No public monthly dose-level self-pay quote verified in this run.",
+      "status": "no_verified_dose_quote"
     }
   ],
-  "total_pharmacies": 16,
-  "total_priced_pharmacies": 15,
+  "total_pharmacies": 41,
+  "total_priced_pharmacies": 14,
   "reference_prices": [
     {
       "source": "wac_list",
-      "source_url": "https://pricinginfo.lilly.com/Mounjaro",
-      "amount_usd": 1112.16,
-      "notes": "Wholesale reference, not a pharmacy cash quote; excluded from statistics."
+      "source_url": "https://pricinginfo.lilly.com/mounjaro",
+      "price": null,
+      "notes": "First-party WAC value did not render; excluded from cash statistics."
     }
   ],
   "summary": {
     "2.5mg": {
       "min": 499,
       "max": 1386.42,
-      "avg": 1133.96,
+      "avg": 1079.67,
       "count": 12
     },
     "5mg": {
       "min": 499,
       "max": 1198,
-      "avg": 910.61,
-      "count": 11
+      "avg": 1023.13,
+      "count": 10
     },
     "7.5mg": {
       "min": 499,
@@ -491,8 +914,8 @@
     "10mg": {
       "min": 499,
       "max": 1198,
-      "avg": 732.0,
-      "count": 3
+      "avg": 848.5,
+      "count": 2
     },
     "12.5mg": {
       "min": 499,
@@ -503,8 +926,8 @@
     "15mg": {
       "min": 499,
       "max": 1198,
-      "avg": 732.0,
-      "count": 3
+      "avg": 848.5,
+      "count": 2
     }
   }
 }
