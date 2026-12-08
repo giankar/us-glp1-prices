@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-07",
-  "timestamp": "2026-12-07T03:26:39.033655+00:00",
-  "last_updated": "2026-12-07T03:26:39.033655+00:00",
+  "date": "2026-12-08",
+  "timestamp": "2026-12-08T03:16:16.190055+00:00",
+  "last_updated": "2026-12-08T03:16:16.190055+00:00",
   "reference_zip": "10001",
   "currency": "USD",
   "unique_priced_providers": 20,
@@ -12,7 +12,7 @@
     "telehealth": 7
   },
   "priced_providers_by_medication": {
-    "ozempic": 12,
+    "ozempic": 13,
     "mounjaro": 12,
     "wegovy": 19
   },
@@ -24,15 +24,15 @@
       "generic_name": "semaglutide",
       "manufacturer": "Novo Nordisk",
       "indication": "Type 2 Diabetes",
-      "last_updated": "2026-12-07T03:26:39.033655+00:00",
-      "reference_zip": "10001",
-      "currency": "USD",
       "dosages": [
         "0.25mg",
         "0.5mg",
         "1mg",
         "2mg"
       ],
+      "last_updated": "2026-12-08T03:16:16.190055+00:00",
+      "reference_zip": "10001",
+      "currency": "USD",
       "pharmacies": [
         {
           "pharmacy_name": "NovoCare Pharmacy",
@@ -45,13 +45,7 @@
             "1mg": 349,
             "2mg": 499
           },
-          "notes": "Eligible new self-pay patients: $199 for the first two fills of 0.25mg or 0.5mg through December 31, 2026; standard prices thereafter.",
-          "standard_prices": {
-            "0.25mg": 349,
-            "0.5mg": 349,
-            "1mg": 349,
-            "2mg": 499
-          }
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only."
         },
         {
           "pharmacy_name": "HealthWarehouse",
@@ -64,25 +58,20 @@
             "1mg": 1111,
             "2mg": 1111
           },
-          "notes": "Public online catalog, advertised as low as. One box per quote; Ozempic starter doses share the same pen."
+          "notes": "Public product listings; one carton."
         },
         {
           "pharmacy_name": "Amazon Pharmacy",
           "pharmacy_type": "online_pharmacy",
           "source": "online_pharmacy",
-          "source_url": "https://pharmacy.amazon.com/OZEMPIC-0-25-MG-0-5-MG-DOSE-PEN-INJ/dp/B0BYJBNQNC",
+          "source_url": "https://pharmacy.amazon.com/OZEMPIC-2-MG-DOSE-PEN-INJ/dp/B0BY5T8YKX",
           "prices": {
-            "0.25mg": 199,
-            "0.5mg": 199,
-            "1mg": 349,
+            "0.25mg": null,
+            "0.5mg": null,
+            "1mg": null,
             "2mg": 499
           },
-          "notes": "Advertised order totals with eligible manufacturer coupons. Starter pricing is promotional; delivery eligibility not checked.",
-          "source_urls": [
-            "https://pharmacy.amazon.com/OZEMPIC-0-25-MG-0-5-MG-DOSE-PEN-INJ/dp/B0BYJBNQNC",
-            "https://pharmacy.amazon.com/Novo-Nordisk-OZEMPIC-1-MG-DOSE-PEN-INJECTOR-Box-3-Milliliter/dp/B084BW1KST",
-            "https://pharmacy.amazon.com/OZEMPIC-2-MG-DOSE-PEN-INJ/dp/B0BY5T8YKX"
-          ]
+          "notes": "Advertised self-pay total with eligible manufacturer coupon; delivery ZIP not validated."
         },
         {
           "pharmacy_name": "CVS Pharmacy",
@@ -92,28 +81,11 @@
           "prices": {
             "0.25mg": 199,
             "0.5mg": 199,
-            "1mg": 349,
+            "1mg": null,
             "2mg": null
           },
-          "notes": "GoodRx no-insurance quotes at ZIP 10001 for one carton; the 2mg/3mL starter pen covers 0.25mg and 0.5mg. Starter price may be promotional. CVS includes Target CVS; Walgreens includes Duane Reade and Walgreens Specialty.",
-          "alternate_quotes": {
-            "0.25mg": [
-              {
-                "price": 948.11,
-                "source": "singlecare",
-                "source_url": "https://www.singlecare.com/prescription/ozempic",
-                "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-              }
-            ],
-            "0.5mg": [
-              {
-                "price": 948.11,
-                "source": "singlecare",
-                "source_url": "https://www.singlecare.com/prescription/ozempic",
-                "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-              }
-            ]
-          }
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
+          "reference_zip": "10001"
         },
         {
           "pharmacy_name": "Walgreens",
@@ -123,59 +95,11 @@
           "prices": {
             "0.25mg": 199,
             "0.5mg": 199,
-            "1mg": 349,
+            "1mg": null,
             "2mg": null
           },
-          "notes": "GoodRx no-insurance quotes at ZIP 10001 for one carton; the 2mg/3mL starter pen covers 0.25mg and 0.5mg. Starter price may be promotional. CVS includes Target CVS; Walgreens includes Duane Reade and Walgreens Specialty.",
-          "alternate_quotes": {
-            "0.25mg": [
-              {
-                "price": 968.14,
-                "source": "singlecare",
-                "source_url": "https://www.singlecare.com/prescription/ozempic",
-                "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-              }
-            ],
-            "0.5mg": [
-              {
-                "price": 968.14,
-                "source": "singlecare",
-                "source_url": "https://www.singlecare.com/prescription/ozempic",
-                "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-              }
-            ]
-          }
-        },
-        {
-          "pharmacy_name": "ShopRite",
-          "pharmacy_type": "retail_pharmacy",
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/ozempic",
-          "prices": {
-            "0.25mg": 199,
-            "0.5mg": 199,
-            "1mg": 349,
-            "2mg": null
-          },
-          "notes": "GoodRx no-insurance quotes at ZIP 10001 for one carton; the 2mg/3mL starter pen covers 0.25mg and 0.5mg. Starter price may be promotional. CVS includes Target CVS; Walgreens includes Duane Reade and Walgreens Specialty.",
-          "alternate_quotes": {
-            "0.25mg": [
-              {
-                "price": 925.21,
-                "source": "singlecare",
-                "source_url": "https://www.singlecare.com/prescription/ozempic",
-                "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-              }
-            ],
-            "0.5mg": [
-              {
-                "price": 925.21,
-                "source": "singlecare",
-                "source_url": "https://www.singlecare.com/prescription/ozempic",
-                "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-              }
-            ]
-          }
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
+          "reference_zip": "10001"
         },
         {
           "pharmacy_name": "Stop & Shop",
@@ -185,28 +109,25 @@
           "prices": {
             "0.25mg": 199,
             "0.5mg": 199,
-            "1mg": 349,
+            "1mg": null,
             "2mg": null
           },
-          "notes": "GoodRx no-insurance quotes at ZIP 10001 for one carton; the 2mg/3mL starter pen covers 0.25mg and 0.5mg. Starter price may be promotional. CVS includes Target CVS; Walgreens includes Duane Reade and Walgreens Specialty.",
-          "alternate_quotes": {
-            "0.25mg": [
-              {
-                "price": 1056,
-                "source": "singlecare",
-                "source_url": "https://www.singlecare.com/prescription/ozempic",
-                "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-              }
-            ],
-            "0.5mg": [
-              {
-                "price": 1056,
-                "source": "singlecare",
-                "source_url": "https://www.singlecare.com/prescription/ozempic",
-                "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-              }
-            ]
-          }
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
+          "reference_zip": "10001"
+        },
+        {
+          "pharmacy_name": "ShopRite",
+          "pharmacy_type": "retail_pharmacy",
+          "source": "goodrx",
+          "source_url": "https://www.goodrx.com/ozempic",
+          "prices": {
+            "0.25mg": 199,
+            "0.5mg": 199,
+            "1mg": null,
+            "2mg": null
+          },
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
+          "reference_zip": "10001"
         },
         {
           "pharmacy_name": "Walmart",
@@ -216,28 +137,11 @@
           "prices": {
             "0.25mg": 199,
             "0.5mg": 199,
-            "1mg": 349,
+            "1mg": null,
             "2mg": null
           },
-          "notes": "GoodRx no-insurance quotes at ZIP 10001 for one carton; the 2mg/3mL starter pen covers 0.25mg and 0.5mg. Starter price may be promotional. CVS includes Target CVS; Walgreens includes Duane Reade and Walgreens Specialty.",
-          "alternate_quotes": {
-            "0.25mg": [
-              {
-                "price": 930.39,
-                "source": "singlecare",
-                "source_url": "https://www.singlecare.com/prescription/ozempic",
-                "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-              }
-            ],
-            "0.5mg": [
-              {
-                "price": 930.39,
-                "source": "singlecare",
-                "source_url": "https://www.singlecare.com/prescription/ozempic",
-                "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-              }
-            ]
-          }
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
+          "reference_zip": "10001"
         },
         {
           "pharmacy_name": "Costco",
@@ -247,59 +151,11 @@
           "prices": {
             "0.25mg": 199,
             "0.5mg": 199,
-            "1mg": 349,
+            "1mg": null,
             "2mg": null
           },
-          "notes": "GoodRx no-insurance quotes at ZIP 10001 for one carton; the 2mg/3mL starter pen covers 0.25mg and 0.5mg. Starter price may be promotional. CVS includes Target CVS; Walgreens includes Duane Reade and Walgreens Specialty.",
-          "alternate_quotes": {
-            "0.25mg": [
-              {
-                "price": 940.12,
-                "source": "singlecare",
-                "source_url": "https://www.singlecare.com/prescription/ozempic",
-                "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-              }
-            ],
-            "0.5mg": [
-              {
-                "price": 940.12,
-                "source": "singlecare",
-                "source_url": "https://www.singlecare.com/prescription/ozempic",
-                "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-              }
-            ]
-          }
-        },
-        {
-          "pharmacy_name": "Acme Markets Pharmacy",
-          "pharmacy_type": "retail_pharmacy",
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/ozempic",
-          "prices": {
-            "0.25mg": 199,
-            "0.5mg": 199,
-            "1mg": 349,
-            "2mg": null
-          },
-          "notes": "GoodRx no-insurance quotes at ZIP 10001 for one carton; the 2mg/3mL starter pen covers 0.25mg and 0.5mg. Starter price may be promotional. CVS includes Target CVS; Walgreens includes Duane Reade and Walgreens Specialty.",
-          "alternate_quotes": {
-            "0.25mg": [
-              {
-                "price": 931.79,
-                "source": "singlecare",
-                "source_url": "https://www.singlecare.com/prescription/ozempic",
-                "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-              }
-            ],
-            "0.5mg": [
-              {
-                "price": 931.79,
-                "source": "singlecare",
-                "source_url": "https://www.singlecare.com/prescription/ozempic",
-                "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-              }
-            ]
-          }
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
+          "reference_zip": "10001"
         },
         {
           "pharmacy_name": "Sam’s Club",
@@ -309,10 +165,25 @@
           "prices": {
             "0.25mg": 199,
             "0.5mg": 199,
-            "1mg": 349,
+            "1mg": null,
             "2mg": null
           },
-          "notes": "GoodRx no-insurance quotes at ZIP 10001 for one carton; the 2mg/3mL starter pen covers 0.25mg and 0.5mg. Starter price may be promotional. CVS includes Target CVS; Walgreens includes Duane Reade and Walgreens Specialty."
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
+          "reference_zip": "10001"
+        },
+        {
+          "pharmacy_name": "Acme Markets Pharmacy",
+          "pharmacy_type": "retail_pharmacy",
+          "source": "goodrx",
+          "source_url": "https://www.goodrx.com/ozempic",
+          "prices": {
+            "0.25mg": 199,
+            "0.5mg": 199,
+            "1mg": null,
+            "2mg": null
+          },
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
+          "reference_zip": "10001"
         },
         {
           "pharmacy_name": "Capsule Pharmacy",
@@ -325,44 +196,30 @@
             "1mg": null,
             "2mg": null
           },
-          "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
+          "notes": "SingleCare coupon without signup for ZIP 10001.",
+          "reference_zip": "10001"
         },
         {
-          "pharmacy_name": "Lemonaid Health",
+          "pharmacy_name": "Sesame Care",
           "pharmacy_type": "telehealth",
           "source": "telehealth",
-          "source_url": "https://www.lemonaidhealth.com/services/weight-loss",
-          "prices": {
-            "0.25mg": null,
-            "0.5mg": null,
-            "1mg": null,
-            "2mg": null
-          },
-          "notes": "The site quotes a branded monthly medication price but does not assign it to individual doses. $49/month membership billed separately.",
-          "advertised_monthly_price": 1199
-        },
-        {
-          "pharmacy_name": "TrumpRx",
-          "pharmacy_type": "discount_program",
-          "source": "manufacturer_direct",
-          "source_url": "https://trumprx.gov/p/ozempic",
+          "source_url": "https://sesamecare.com/service/online-weight-loss-program",
           "prices": {
             "0.25mg": 199,
             "0.5mg": 199,
             "1mg": 349,
             "2mg": 499
           },
-          "notes": "Eligible new self-pay patients: $199 for the first two fills of 0.25mg or 0.5mg through December 31, 2026; standard prices thereafter. Referral program, not a dispensing pharmacy.",
-          "standard_prices": {
-            "0.25mg": 349,
-            "0.5mg": 349,
-            "1mg": 349,
-            "2mg": 499
-          },
-          "include_in_summary": false
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. Via NovoCare; separate $99 month-to-month care charge, confirm billing interval."
         }
       ],
-      "total_pharmacies": 12,
+      "wholesale_list_price": {
+        "price": 1027.51,
+        "source": "wac_list",
+        "source_url": "https://www.novopricing.com/ozempic.html",
+        "notes": "Reference only, not a patient cash quote."
+      },
+      "total_pharmacies": 13,
       "summary": {
         "0.25mg": {
           "min": 199,
@@ -379,21 +236,15 @@
         "1mg": {
           "min": 349,
           "max": 1111,
-          "avg": 418.27,
-          "count": 11
+          "avg": 603,
+          "count": 3
         },
         "2mg": {
           "min": 499,
           "max": 1111,
-          "avg": 703,
-          "count": 3
+          "avg": 652,
+          "count": 4
         }
-      },
-      "wholesale_list_price": {
-        "price": 1027.51,
-        "source": "wac_list",
-        "source_url": "https://www.novopricing.com/ozempic.html",
-        "notes": "Reference only; excluded from cash statistics."
       }
     },
     "mounjaro": {
@@ -401,9 +252,6 @@
       "generic_name": "tirzepatide",
       "manufacturer": "Eli Lilly",
       "indication": "Type 2 Diabetes",
-      "last_updated": "2026-12-07T03:26:39.033655+00:00",
-      "reference_zip": "10001",
-      "currency": "USD",
       "dosages": [
         "2.5mg",
         "5mg",
@@ -412,6 +260,9 @@
         "12.5mg",
         "15mg"
       ],
+      "last_updated": "2026-12-08T03:16:16.190055+00:00",
+      "reference_zip": "10001",
+      "currency": "USD",
       "pharmacies": [
         {
           "pharmacy_name": "LillyDirect Pharmacy",
@@ -426,7 +277,7 @@
             "12.5mg": 499,
             "15mg": 499
           },
-          "notes": "Manufacturer-advertised starting price per four-pen fill at every dose. Eligibility applies; taxes and fees may apply."
+          "notes": "Advertised starting self-pay price at every strength for single-dose prefilled pens; additional taxes or fees may apply."
         },
         {
           "pharmacy_name": "HealthWarehouse",
@@ -441,7 +292,7 @@
             "12.5mg": 1198,
             "15mg": 1198
           },
-          "notes": "Public online catalog, advertised as low as. One box per quote; Ozempic starter doses share the same pen."
+          "notes": "Public product listings; one carton."
         },
         {
           "pharmacy_name": "Amazon Pharmacy",
@@ -456,7 +307,7 @@
             "12.5mg": null,
             "15mg": 499
           },
-          "notes": "Advertised order total after manufacturer cash-pay coupon, if eligible; delivery eligibility not checked."
+          "notes": "Advertised self-pay total with eligible manufacturer coupon; delivery ZIP not validated."
         },
         {
           "pharmacy_name": "CVS Pharmacy",
@@ -471,13 +322,10 @@
             "12.5mg": null,
             "15mg": null
           },
-          "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens.",
+          "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+          "reference_zip": "10001",
           "price_sources": {
-            "5mg": {
-              "source": "singlecare",
-              "url": "https://www.singlecare.com/prescription/mounjaro",
-              "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-            }
+            "5mg": "https://www.singlecare.com/prescription/mounjaro"
           }
         },
         {
@@ -493,35 +341,10 @@
             "12.5mg": null,
             "15mg": null
           },
-          "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens.",
+          "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+          "reference_zip": "10001",
           "price_sources": {
-            "5mg": {
-              "source": "singlecare",
-              "url": "https://www.singlecare.com/prescription/mounjaro",
-              "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-            }
-          }
-        },
-        {
-          "pharmacy_name": "ShopRite",
-          "pharmacy_type": "retail_pharmacy",
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/mounjaro",
-          "prices": {
-            "2.5mg": 1094.67,
-            "5mg": 1062.82,
-            "7.5mg": null,
-            "10mg": null,
-            "12.5mg": null,
-            "15mg": null
-          },
-          "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens.",
-          "price_sources": {
-            "5mg": {
-              "source": "singlecare",
-              "url": "https://www.singlecare.com/prescription/mounjaro",
-              "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-            }
+            "5mg": "https://www.singlecare.com/prescription/mounjaro"
           }
         },
         {
@@ -537,7 +360,28 @@
             "12.5mg": null,
             "15mg": null
           },
-          "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens."
+          "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+          "reference_zip": "10001",
+          "price_sources": {}
+        },
+        {
+          "pharmacy_name": "ShopRite",
+          "pharmacy_type": "retail_pharmacy",
+          "source": "goodrx",
+          "source_url": "https://www.goodrx.com/mounjaro",
+          "prices": {
+            "2.5mg": 1094.67,
+            "5mg": 1062.82,
+            "7.5mg": null,
+            "10mg": null,
+            "12.5mg": null,
+            "15mg": null
+          },
+          "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+          "reference_zip": "10001",
+          "price_sources": {
+            "5mg": "https://www.singlecare.com/prescription/mounjaro"
+          }
         },
         {
           "pharmacy_name": "Walmart",
@@ -552,13 +396,10 @@
             "12.5mg": null,
             "15mg": null
           },
-          "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens.",
+          "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+          "reference_zip": "10001",
           "price_sources": {
-            "5mg": {
-              "source": "singlecare",
-              "url": "https://www.singlecare.com/prescription/mounjaro",
-              "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-            }
+            "5mg": "https://www.singlecare.com/prescription/mounjaro"
           }
         },
         {
@@ -574,35 +415,10 @@
             "12.5mg": null,
             "15mg": null
           },
-          "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens.",
+          "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+          "reference_zip": "10001",
           "price_sources": {
-            "5mg": {
-              "source": "singlecare",
-              "url": "https://www.singlecare.com/prescription/mounjaro",
-              "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-            }
-          }
-        },
-        {
-          "pharmacy_name": "Acme Markets Pharmacy",
-          "pharmacy_type": "retail_pharmacy",
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/mounjaro",
-          "prices": {
-            "2.5mg": 1094.82,
-            "5mg": 1069.65,
-            "7.5mg": null,
-            "10mg": null,
-            "12.5mg": null,
-            "15mg": null
-          },
-          "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens.",
-          "price_sources": {
-            "5mg": {
-              "source": "singlecare",
-              "url": "https://www.singlecare.com/prescription/mounjaro",
-              "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-            }
+            "5mg": "https://www.singlecare.com/prescription/mounjaro"
           }
         },
         {
@@ -618,7 +434,28 @@
             "12.5mg": null,
             "15mg": null
           },
-          "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens."
+          "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+          "reference_zip": "10001",
+          "price_sources": {}
+        },
+        {
+          "pharmacy_name": "Acme Markets Pharmacy",
+          "pharmacy_type": "retail_pharmacy",
+          "source": "goodrx",
+          "source_url": "https://www.goodrx.com/mounjaro",
+          "prices": {
+            "2.5mg": 1094.82,
+            "5mg": 1069.65,
+            "7.5mg": null,
+            "10mg": null,
+            "12.5mg": null,
+            "15mg": null
+          },
+          "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+          "reference_zip": "10001",
+          "price_sources": {
+            "5mg": "https://www.singlecare.com/prescription/mounjaro"
+          }
         },
         {
           "pharmacy_name": "Capsule Pharmacy",
@@ -633,9 +470,16 @@
             "12.5mg": null,
             "15mg": null
           },
-          "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
+          "notes": "SingleCare coupon without signup for ZIP 10001.",
+          "reference_zip": "10001"
         }
       ],
+      "wholesale_list_price": {
+        "price": 1112.16,
+        "source": "wac_list",
+        "source_url": "https://glpchart.com/compare/wegovy-vs-mounjaro",
+        "notes": "Secondary report; Lilly pricing page did not render a numeric WAC. Reference only, not a patient cash quote."
+      },
       "total_pharmacies": 12,
       "summary": {
         "2.5mg": {
@@ -674,12 +518,6 @@
           "avg": 732,
           "count": 3
         }
-      },
-      "wholesale_list_price": {
-        "price": 1112.16,
-        "source": "wac_list",
-        "source_url": "https://usetemi.com/medications/mounjaro/cost",
-        "notes": "Secondary report citing Lilly FAQ; manufacturer price field did not render in direct text retrieval. Reference only; excluded from cash statistics."
       }
     },
     "wegovy": {
@@ -687,9 +525,6 @@
       "generic_name": "semaglutide",
       "manufacturer": "Novo Nordisk",
       "indication": "Chronic Weight Management",
-      "last_updated": "2026-12-07T03:26:39.033655+00:00",
-      "reference_zip": "10001",
-      "currency": "USD",
       "dosages": [
         "0.25mg",
         "0.5mg",
@@ -697,6 +532,9 @@
         "1.7mg",
         "2.4mg"
       ],
+      "last_updated": "2026-12-08T03:16:16.190055+00:00",
+      "reference_zip": "10001",
+      "currency": "USD",
       "pharmacies": [
         {
           "pharmacy_name": "NovoCare Pharmacy",
@@ -710,14 +548,7 @@
             "1.7mg": 349,
             "2.4mg": 349
           },
-          "notes": "Eligible new self-pay patients: $199 for the first two fills of 0.25mg or 0.5mg through December 31, 2026; standard prices thereafter.",
-          "standard_prices": {
-            "0.25mg": 349,
-            "0.5mg": 349,
-            "1mg": 349,
-            "1.7mg": 349,
-            "2.4mg": 349
-          }
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only."
         },
         {
           "pharmacy_name": "HealthWarehouse",
@@ -731,13 +562,13 @@
             "1.7mg": 1440,
             "2.4mg": 1440
           },
-          "notes": "Public online catalog, advertised as low as. One box per quote; Ozempic starter doses share the same pen."
+          "notes": "Public product listings; one carton."
         },
         {
           "pharmacy_name": "Amazon Pharmacy",
           "pharmacy_type": "online_pharmacy",
           "source": "online_pharmacy",
-          "source_url": "https://pharmacy.amazon.com/Wegovy-Brand-for-Semaglutide-Auto-Injector/dp/B09C947KVF",
+          "source_url": "https://pharmacy.amazon.com/Novo-Nordisk-WEGOVY-INJECTOR-Milliliter/dp/B09FDGMNK8",
           "prices": {
             "0.25mg": 199,
             "0.5mg": null,
@@ -745,7 +576,7 @@
             "1.7mg": null,
             "2.4mg": null
           },
-          "notes": "Advertised starter order total after eligible manufacturer coupon; delivery eligibility not checked."
+          "notes": "Eligible manufacturer coupon; delivery ZIP not validated. Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only."
         },
         {
           "pharmacy_name": "CVS Pharmacy",
@@ -759,13 +590,10 @@
             "1.7mg": null,
             "2.4mg": 1291.28
           },
-          "notes": "GoodRx no-insurance starter quote at ZIP 10001 for four 0.25mg pens. Eligibility applies.",
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001; any 2.4 mg value is a separate SingleCare coupon without signup, not the NovoCare offer.",
+          "reference_zip": "10001",
           "price_sources": {
-            "2.4mg": {
-              "source": "singlecare",
-              "url": "https://www.singlecare.com/prescription/wegovy",
-              "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-            }
+            "2.4mg": "https://www.singlecare.com/prescription/wegovy"
           }
         },
         {
@@ -780,34 +608,10 @@
             "1.7mg": null,
             "2.4mg": 1307.05
           },
-          "notes": "GoodRx no-insurance starter quote at ZIP 10001 for four 0.25mg pens. Eligibility applies.",
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001; any 2.4 mg value is a separate SingleCare coupon without signup, not the NovoCare offer.",
+          "reference_zip": "10001",
           "price_sources": {
-            "2.4mg": {
-              "source": "singlecare",
-              "url": "https://www.singlecare.com/prescription/wegovy",
-              "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-            }
-          }
-        },
-        {
-          "pharmacy_name": "ShopRite",
-          "pharmacy_type": "retail_pharmacy",
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/wegovy",
-          "prices": {
-            "0.25mg": 199,
-            "0.5mg": null,
-            "1mg": null,
-            "1.7mg": null,
-            "2.4mg": 1297.87
-          },
-          "notes": "GoodRx no-insurance starter quote at ZIP 10001 for four 0.25mg pens. Eligibility applies.",
-          "price_sources": {
-            "2.4mg": {
-              "source": "singlecare",
-              "url": "https://www.singlecare.com/prescription/wegovy",
-              "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-            }
+            "2.4mg": "https://www.singlecare.com/prescription/wegovy"
           }
         },
         {
@@ -822,7 +626,27 @@
             "1.7mg": null,
             "2.4mg": null
           },
-          "notes": "GoodRx no-insurance starter quote at ZIP 10001 for four 0.25mg pens. Eligibility applies."
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001; any 2.4 mg value is a separate SingleCare coupon without signup, not the NovoCare offer.",
+          "reference_zip": "10001",
+          "price_sources": {}
+        },
+        {
+          "pharmacy_name": "ShopRite",
+          "pharmacy_type": "retail_pharmacy",
+          "source": "goodrx",
+          "source_url": "https://www.goodrx.com/wegovy",
+          "prices": {
+            "0.25mg": 199,
+            "0.5mg": null,
+            "1mg": null,
+            "1.7mg": null,
+            "2.4mg": 1297.87
+          },
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001; any 2.4 mg value is a separate SingleCare coupon without signup, not the NovoCare offer.",
+          "reference_zip": "10001",
+          "price_sources": {
+            "2.4mg": "https://www.singlecare.com/prescription/wegovy"
+          }
         },
         {
           "pharmacy_name": "Walmart",
@@ -836,13 +660,10 @@
             "1.7mg": null,
             "2.4mg": 1322
           },
-          "notes": "GoodRx no-insurance starter quote at ZIP 10001 for four 0.25mg pens. Eligibility applies.",
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001; any 2.4 mg value is a separate SingleCare coupon without signup, not the NovoCare offer.",
+          "reference_zip": "10001",
           "price_sources": {
-            "2.4mg": {
-              "source": "singlecare",
-              "url": "https://www.singlecare.com/prescription/wegovy",
-              "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-            }
+            "2.4mg": "https://www.singlecare.com/prescription/wegovy"
           }
         },
         {
@@ -857,34 +678,10 @@
             "1.7mg": null,
             "2.4mg": 1317.6
           },
-          "notes": "GoodRx no-insurance starter quote at ZIP 10001 for four 0.25mg pens. Eligibility applies.",
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001; any 2.4 mg value is a separate SingleCare coupon without signup, not the NovoCare offer.",
+          "reference_zip": "10001",
           "price_sources": {
-            "2.4mg": {
-              "source": "singlecare",
-              "url": "https://www.singlecare.com/prescription/wegovy",
-              "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-            }
-          }
-        },
-        {
-          "pharmacy_name": "Acme Markets Pharmacy",
-          "pharmacy_type": "retail_pharmacy",
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/wegovy",
-          "prices": {
-            "0.25mg": 199,
-            "0.5mg": null,
-            "1mg": null,
-            "1.7mg": null,
-            "2.4mg": 1305.41
-          },
-          "notes": "GoodRx no-insurance starter quote at ZIP 10001 for four 0.25mg pens. Eligibility applies.",
-          "price_sources": {
-            "2.4mg": {
-              "source": "singlecare",
-              "url": "https://www.singlecare.com/prescription/wegovy",
-              "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-            }
+            "2.4mg": "https://www.singlecare.com/prescription/wegovy"
           }
         },
         {
@@ -899,7 +696,27 @@
             "1.7mg": null,
             "2.4mg": null
           },
-          "notes": "GoodRx no-insurance starter quote at ZIP 10001 for four 0.25mg pens. Eligibility applies."
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001; any 2.4 mg value is a separate SingleCare coupon without signup, not the NovoCare offer.",
+          "reference_zip": "10001",
+          "price_sources": {}
+        },
+        {
+          "pharmacy_name": "Acme Markets Pharmacy",
+          "pharmacy_type": "retail_pharmacy",
+          "source": "goodrx",
+          "source_url": "https://www.goodrx.com/wegovy",
+          "prices": {
+            "0.25mg": 199,
+            "0.5mg": null,
+            "1mg": null,
+            "1.7mg": null,
+            "2.4mg": 1305.41
+          },
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001; any 2.4 mg value is a separate SingleCare coupon without signup, not the NovoCare offer.",
+          "reference_zip": "10001",
+          "price_sources": {
+            "2.4mg": "https://www.singlecare.com/prescription/wegovy"
+          }
         },
         {
           "pharmacy_name": "Capsule Pharmacy",
@@ -913,7 +730,8 @@
             "1.7mg": null,
             "2.4mg": 1316.35
           },
-          "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
+          "notes": "SingleCare coupon without signup for ZIP 10001.",
+          "reference_zip": "10001"
         },
         {
           "pharmacy_name": "Ro",
@@ -927,20 +745,13 @@
             "1.7mg": 349,
             "2.4mg": 349
           },
-          "notes": "Eligible new self-pay patients: $199 for the first two fills of 0.25mg or 0.5mg through December 31, 2026; standard prices thereafter. $39 first month, then $149 monthly or as low as $74/month prepaid annually; details at https://ro.co/weight-loss/pricing/.",
-          "standard_prices": {
-            "0.25mg": 349,
-            "0.5mg": 349,
-            "1mg": 349,
-            "1.7mg": 349,
-            "2.4mg": 349
-          }
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. Ro Body fee separate; as low as $74/month with annual prepay."
         },
         {
           "pharmacy_name": "Noom Med",
           "pharmacy_type": "telehealth",
           "source": "telehealth",
-          "source_url": "https://www.noom.com/weight-loss-medication/wegovy-pen",
+          "source_url": "https://www.noom.com/weight-loss-medication/wegovy-pen/",
           "prices": {
             "0.25mg": 199,
             "0.5mg": 199,
@@ -948,14 +759,7 @@
             "1.7mg": 349,
             "2.4mg": 349
           },
-          "notes": "Eligible new self-pay patients: $199 for the first two fills of 0.25mg or 0.5mg through December 31, 2026; standard prices thereafter. $29 first month; from $39/month with an annual prepaid plan.",
-          "standard_prices": {
-            "0.25mg": 349,
-            "0.5mg": 349,
-            "1mg": 349,
-            "1.7mg": 349,
-            "2.4mg": 349
-          }
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. Noom GLP-1 Rx Program: $29 first month, then $39/month separately."
         },
         {
           "pharmacy_name": "WeightWatchers Clinic",
@@ -969,14 +773,7 @@
             "1.7mg": 349,
             "2.4mg": 349
           },
-          "notes": "Eligible new self-pay patients: $199 for the first two fills of 0.25mg or 0.5mg through December 31, 2026; standard prices thereafter. $25/month for the first two months under the observed offer, then $74/month for the rest of the 12-month plan. Medication fulfilled through CenterWell; separate prepaid medication plans excluded.",
-          "standard_prices": {
-            "0.25mg": 349,
-            "0.5mg": 349,
-            "1mg": 349,
-            "1.7mg": 349,
-            "2.4mg": 349
-          }
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. $25/month for the first two months, then $74/month on the 12-month membership offer; medication is separate. Upfront medication plans are not included."
         },
         {
           "pharmacy_name": "GoodRx Care",
@@ -990,14 +787,7 @@
             "1.7mg": 349,
             "2.4mg": 349
           },
-          "notes": "Eligible new self-pay patients: $199 for the first two fills of 0.25mg or 0.5mg through December 31, 2026; standard prices thereafter. $39/month for care, separate from the medication.",
-          "standard_prices": {
-            "0.25mg": 349,
-            "0.5mg": 349,
-            "1mg": 349,
-            "1.7mg": 349,
-            "2.4mg": 349
-          }
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. $39/month plan fee, separate from medication."
         },
         {
           "pharmacy_name": "LifeMD",
@@ -1011,14 +801,7 @@
             "1.7mg": 349,
             "2.4mg": 349
           },
-          "notes": "Eligible new self-pay patients: $199 for the first two fills of 0.25mg or 0.5mg through December 31, 2026; standard prices thereafter. $149 program/provider fee separate from medication; https://lifemd.com/novocare/wegovy advertises a $75 introductory fee.",
-          "standard_prices": {
-            "0.25mg": 349,
-            "0.5mg": 349,
-            "1mg": 349,
-            "1.7mg": 349,
-            "2.4mg": 349
-          }
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. Separate care fee varies by plan; the program page advertises as low as $39 first month, then $149/month; the medication article also advertises programs starting at $75/month. See https://www.lifemd.com/weight-management/."
         },
         {
           "pharmacy_name": "Sesame Care",
@@ -1032,14 +815,7 @@
             "1.7mg": 349,
             "2.4mg": 349
           },
-          "notes": "Eligible new self-pay patients: $199 for the first two fills of 0.25mg or 0.5mg through December 31, 2026; standard prices thereafter. NovoCare fulfillment. Sesame advertises membership from $69/month on annual subscription (https://sesamecare.com/blog/sesame-vs-hims-weight-loss); fees vary by provider.",
-          "standard_prices": {
-            "0.25mg": 349,
-            "0.5mg": 349,
-            "1mg": 349,
-            "1.7mg": 349,
-            "2.4mg": 349
-          }
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. Via NovoCare. Separate $99 month-to-month care charge; confirm billing interval with Sesame."
         },
         {
           "pharmacy_name": "Gentle Health",
@@ -1053,46 +829,15 @@
             "1.7mg": 349,
             "2.4mg": 349
           },
-          "notes": "Eligible new self-pay patients: $199 for the first two fills of 0.25mg or 0.5mg through December 31, 2026; standard prices thereafter. $28/month for care; medication purchased separately through NovoCare.",
-          "standard_prices": {
-            "0.25mg": 349,
-            "0.5mg": 349,
-            "1mg": 349,
-            "1.7mg": 349,
-            "2.4mg": 349
-          }
-        },
-        {
-          "pharmacy_name": "Hims & Hers",
-          "pharmacy_type": "telehealth",
-          "source": "telehealth",
-          "source_url": "https://www.hims.com/weight-loss/wegovy-pen",
-          "prices": {
-            "0.25mg": null,
-            "0.5mg": null,
-            "1mg": null,
-            "1.7mg": null,
-            "2.4mg": null
-          },
-          "notes": "Wegovy pen advertised from $199/month, but no explicit dose-to-price mapping in the retrieved listing. Membership $39 first month then $149/month.",
-          "advertised_starting_price": 199
-        },
-        {
-          "pharmacy_name": "Lemonaid Health",
-          "pharmacy_type": "telehealth",
-          "source": "telehealth",
-          "source_url": "https://www.lemonaidhealth.com/services/weight-loss",
-          "prices": {
-            "0.25mg": null,
-            "0.5mg": null,
-            "1mg": null,
-            "1.7mg": null,
-            "2.4mg": null
-          },
-          "notes": "The site quotes a branded monthly medication price but does not assign it to individual doses. $49/month membership billed separately.",
-          "advertised_monthly_price": 1599
+          "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. $28/month for care, separate from medication paid to NovoCare. Use NovoCare terms for the introductory cutoff."
         }
       ],
+      "wholesale_list_price": {
+        "price": 1349.02,
+        "source": "wac_list",
+        "source_url": "https://www.novopricing.com/wegovy.html",
+        "notes": "Reference only, not a patient cash quote."
+      },
       "total_pharmacies": 19,
       "summary": {
         "0.25mg": {
@@ -1125,13 +870,12 @@
           "avg": 836.85,
           "count": 16
         }
-      },
-      "wholesale_list_price": {
-        "price": 1349.02,
-        "source": "wac_list",
-        "source_url": "https://www.novopricing.com/wegovy.html",
-        "notes": "Reference only; excluded from cash statistics."
       }
     }
-  }
+  },
+  "methodology": "USD per advertised month/28-day branded injection supply; includes eligible self-pay coupons and introductory offers. WAC and separate telehealth fees excluded from statistics. Retail coupon prices use ZIP 10001; national offers may have separate eligibility and delivery terms. Target (CVS), Duane Reade and Walgreens Specialty were grouped under parent pharmacy brands where quoted. Telehealth programs can use the same dispensing pharmacy; counts are distinct provider names, not distinct dispensers.",
+  "limitations": [
+    "No unverified or prior-run prices carried forward. Missing strengths are null. Some providers were inaccessible, displayed no public dose-specific matching offer, or showed only a starting price without a verified dose mapping.",
+    "Not every strength had named comparison-site quotes; all 15 had at least one quote overall."
+  ]
 }

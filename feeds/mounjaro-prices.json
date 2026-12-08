@@ -3,9 +3,6 @@
   "generic_name": "tirzepatide",
   "manufacturer": "Eli Lilly",
   "indication": "Type 2 Diabetes",
-  "last_updated": "2026-12-07T03:26:39.033655+00:00",
-  "reference_zip": "10001",
-  "currency": "USD",
   "dosages": [
     "2.5mg",
     "5mg",
@@ -14,6 +11,9 @@
     "12.5mg",
     "15mg"
   ],
+  "last_updated": "2026-12-08T03:16:16.190055+00:00",
+  "reference_zip": "10001",
+  "currency": "USD",
   "pharmacies": [
     {
       "pharmacy_name": "LillyDirect Pharmacy",
@@ -28,7 +28,7 @@
         "12.5mg": 499,
         "15mg": 499
       },
-      "notes": "Manufacturer-advertised starting price per four-pen fill at every dose. Eligibility applies; taxes and fees may apply."
+      "notes": "Advertised starting self-pay price at every strength for single-dose prefilled pens; additional taxes or fees may apply."
     },
     {
       "pharmacy_name": "HealthWarehouse",
@@ -43,7 +43,7 @@
         "12.5mg": 1198,
         "15mg": 1198
       },
-      "notes": "Public online catalog, advertised as low as. One box per quote; Ozempic starter doses share the same pen."
+      "notes": "Public product listings; one carton."
     },
     {
       "pharmacy_name": "Amazon Pharmacy",
@@ -58,7 +58,7 @@
         "12.5mg": null,
         "15mg": 499
       },
-      "notes": "Advertised order total after manufacturer cash-pay coupon, if eligible; delivery eligibility not checked."
+      "notes": "Advertised self-pay total with eligible manufacturer coupon; delivery ZIP not validated."
     },
     {
       "pharmacy_name": "CVS Pharmacy",
@@ -73,13 +73,10 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens.",
+      "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+      "reference_zip": "10001",
       "price_sources": {
-        "5mg": {
-          "source": "singlecare",
-          "url": "https://www.singlecare.com/prescription/mounjaro",
-          "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-        }
+        "5mg": "https://www.singlecare.com/prescription/mounjaro"
       }
     },
     {
@@ -95,35 +92,10 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens.",
+      "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+      "reference_zip": "10001",
       "price_sources": {
-        "5mg": {
-          "source": "singlecare",
-          "url": "https://www.singlecare.com/prescription/mounjaro",
-          "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-        }
-      }
-    },
-    {
-      "pharmacy_name": "ShopRite",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro",
-      "prices": {
-        "2.5mg": 1094.67,
-        "5mg": 1062.82,
-        "7.5mg": null,
-        "10mg": null,
-        "12.5mg": null,
-        "15mg": null
-      },
-      "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens.",
-      "price_sources": {
-        "5mg": {
-          "source": "singlecare",
-          "url": "https://www.singlecare.com/prescription/mounjaro",
-          "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-        }
+        "5mg": "https://www.singlecare.com/prescription/mounjaro"
       }
     },
     {
@@ -139,7 +111,28 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens."
+      "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+      "reference_zip": "10001",
+      "price_sources": {}
+    },
+    {
+      "pharmacy_name": "ShopRite",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/mounjaro",
+      "prices": {
+        "2.5mg": 1094.67,
+        "5mg": 1062.82,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+      "reference_zip": "10001",
+      "price_sources": {
+        "5mg": "https://www.singlecare.com/prescription/mounjaro"
+      }
     },
     {
       "pharmacy_name": "Walmart",
@@ -154,13 +147,10 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens.",
+      "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+      "reference_zip": "10001",
       "price_sources": {
-        "5mg": {
-          "source": "singlecare",
-          "url": "https://www.singlecare.com/prescription/mounjaro",
-          "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-        }
+        "5mg": "https://www.singlecare.com/prescription/mounjaro"
       }
     },
     {
@@ -176,35 +166,10 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens.",
+      "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+      "reference_zip": "10001",
       "price_sources": {
-        "5mg": {
-          "source": "singlecare",
-          "url": "https://www.singlecare.com/prescription/mounjaro",
-          "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-        }
-      }
-    },
-    {
-      "pharmacy_name": "Acme Markets Pharmacy",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro",
-      "prices": {
-        "2.5mg": 1094.82,
-        "5mg": 1069.65,
-        "7.5mg": null,
-        "10mg": null,
-        "12.5mg": null,
-        "15mg": null
-      },
-      "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens.",
-      "price_sources": {
-        "5mg": {
-          "source": "singlecare",
-          "url": "https://www.singlecare.com/prescription/mounjaro",
-          "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
-        }
+        "5mg": "https://www.singlecare.com/prescription/mounjaro"
       }
     },
     {
@@ -220,7 +185,28 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "GoodRx coupon at ZIP 10001 for four 2.5mg pens."
+      "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+      "reference_zip": "10001",
+      "price_sources": {}
+    },
+    {
+      "pharmacy_name": "Acme Markets Pharmacy",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/mounjaro",
+      "prices": {
+        "2.5mg": 1094.82,
+        "5mg": 1069.65,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "ZIP 10001, four pens per carton. 2.5 mg via GoodRx; any 5 mg value via SingleCare without signup.",
+      "reference_zip": "10001",
+      "price_sources": {
+        "5mg": "https://www.singlecare.com/prescription/mounjaro"
+      }
     },
     {
       "pharmacy_name": "Capsule Pharmacy",
@@ -235,9 +221,16 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "SingleCare coupon at ZIP 10001 before signup discounts, for one Ozempic pen or four single-dose pens as applicable."
+      "notes": "SingleCare coupon without signup for ZIP 10001.",
+      "reference_zip": "10001"
     }
   ],
+  "wholesale_list_price": {
+    "price": 1112.16,
+    "source": "wac_list",
+    "source_url": "https://glpchart.com/compare/wegovy-vs-mounjaro",
+    "notes": "Secondary report; Lilly pricing page did not render a numeric WAC. Reference only, not a patient cash quote."
+  },
   "total_pharmacies": 12,
   "summary": {
     "2.5mg": {
@@ -276,11 +269,5 @@
       "avg": 732,
       "count": 3
     }
-  },
-  "wholesale_list_price": {
-    "price": 1112.16,
-    "source": "wac_list",
-    "source_url": "https://usetemi.com/medications/mounjaro/cost",
-    "notes": "Secondary report citing Lilly FAQ; manufacturer price field did not render in direct text retrieval. Reference only; excluded from cash statistics."
   }
 }
