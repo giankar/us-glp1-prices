@@ -9,9 +9,11 @@
     "1mg",
     "2mg"
   ],
-  "last_updated": "2026-12-08T03:16:16.190055+00:00",
+  "last_updated": "2026-12-09T03:10:50.700745+00:00",
   "reference_zip": "10001",
   "currency": "USD",
+  "total_pharmacies": 3,
+  "total_providers_checked": 44,
   "pharmacies": [
     {
       "pharmacy_name": "NovoCare Pharmacy",
@@ -24,7 +26,13 @@
         "1mg": 349,
         "2mg": 499
       },
-      "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only."
+      "notes": "Eligible new self-pay patients: first two 0.25mg/0.5mg fills through 2026-12-31; then $349 for those strengths.",
+      "ongoing_prices": {
+        "0.25mg": 349,
+        "0.5mg": 349,
+        "1mg": 349,
+        "2mg": 499
+      }
     },
     {
       "pharmacy_name": "HealthWarehouse",
@@ -37,146 +45,7 @@
         "1mg": 1111,
         "2mg": 1111
       },
-      "notes": "Public product listings; one carton."
-    },
-    {
-      "pharmacy_name": "Amazon Pharmacy",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://pharmacy.amazon.com/OZEMPIC-2-MG-DOSE-PEN-INJ/dp/B0BY5T8YKX",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": 499
-      },
-      "notes": "Advertised self-pay total with eligible manufacturer coupon; delivery ZIP not validated."
-    },
-    {
-      "pharmacy_name": "CVS Pharmacy",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
-      "reference_zip": "10001"
-    },
-    {
-      "pharmacy_name": "Walgreens",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
-      "reference_zip": "10001"
-    },
-    {
-      "pharmacy_name": "Stop & Shop",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
-      "reference_zip": "10001"
-    },
-    {
-      "pharmacy_name": "ShopRite",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
-      "reference_zip": "10001"
-    },
-    {
-      "pharmacy_name": "Walmart",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
-      "reference_zip": "10001"
-    },
-    {
-      "pharmacy_name": "Costco",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
-      "reference_zip": "10001"
-    },
-    {
-      "pharmacy_name": "Sam’s Club",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
-      "reference_zip": "10001"
-    },
-    {
-      "pharmacy_name": "Acme Markets Pharmacy",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. ZIP 10001.",
-      "reference_zip": "10001"
-    },
-    {
-      "pharmacy_name": "Capsule Pharmacy",
-      "pharmacy_type": "online_pharmacy",
-      "source": "singlecare",
-      "source_url": "https://www.singlecare.com/prescription/ozempic",
-      "prices": {
-        "0.25mg": 938.87,
-        "0.5mg": 938.87,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "SingleCare coupon without signup for ZIP 10001.",
-      "reference_zip": "10001"
+      "notes": "Advertised starting price per monthly carton; one pen for Ozempic, four pens for Mounjaro or Wegovy."
     },
     {
       "pharmacy_name": "Sesame Care",
@@ -189,40 +58,577 @@
         "1mg": 349,
         "2mg": 499
       },
-      "notes": "Eligible new self-pay patients: $199 for the first two 0.25 mg or 0.5 mg monthly fills through 2026-12-31, then $349 for either strength. Medication only. Via NovoCare; separate $99 month-to-month care charge, confirm billing interval."
+      "notes": "Eligible new self-pay patients: first two 0.25mg/0.5mg fills through 2026-12-31; then $349 for those strengths. Care $99/month on the monthly plan; $69/month equivalent with annual subscription."
+    },
+    {
+      "pharmacy_name": "Amazon Pharmacy",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://pharmacy.amazon.com/OZEMPIC-2-MG-DOSE-PEN-INJ/dp/B0BY5T8YKX",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Honeybee Health",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://honeybeehealth.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Cost Plus Drugs",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://costplusdrugs.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "CenterWell Pharmacy",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.centerwellpharmacy.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Express Scripts",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.express-scripts.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "OptumRx",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.optum.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "CVS Caremark Mail Order",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.caremark.cvs.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "PillPack",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.pillpack.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "GeniusRx",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.geniusrx.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Blink Health",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.blinkhealth.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "RxSaver",
+      "pharmacy_type": "discount_platform",
+      "source": "discount_platform",
+      "source_url": "https://www.rxsaver.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Hims & Hers",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.hims.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Lemonaid Health",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.lemonaidhealth.com/services/weight-loss",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability. Membership advertised free first month, then $49/month. Advertised $1,199/month without a strength."
+    },
+    {
+      "pharmacy_name": "PlushCare",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://plushcare.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Nurx",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.nurx.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "K Health",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://khealth.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Calibrate",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://joincalibrate.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Found",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://joinfound.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Publix",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.publix.com/pharmacy",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Rite Aid",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://riteaid.com/pharmacy/ozempic",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Hy-Vee",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.hy-vee.com/pharmacy",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Meijer",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.meijer.com/pharmacy",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Kroger",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.kroger.com/pharmacy",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "H-E-B",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.heb.com/pharmacy",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "LillyDirect Pharmacy",
+      "pharmacy_type": "manufacturer_direct",
+      "source": "manufacturer_direct",
+      "source_url": "https://www.lilly.com/lillydirect/medicines/mounjaro",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "CVS Pharmacy",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Duane Reade",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Walgreens",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Acme Markets Pharmacy",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Walmart",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Costco",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "ShopRite",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Capsule Pharmacy",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Stop & Shop",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.goodrx.com/wegovy?zip_code=10001",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Sam’s Club",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.goodrx.com/wegovy?zip_code=10001",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Ro",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://ro.co/weight-loss/wegovy-cost/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Noom Med",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.noom.com/weight-loss-medication/wegovy-pen/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "WeightWatchers Clinic",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "GoodRx Care",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.goodrx.com/care/services/glp-1-weight-loss/wegovy-online",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "LifeMD",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://lifemd.com/learn/how-to-get-wegovy-for-weight-loss",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
+    },
+    {
+      "pharmacy_name": "Gentle Health",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://gentle.health/blog/wegovy-prescription-online",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No verified public monthly price for the requested injection strengths this run. A null does not establish availability."
     }
   ],
-  "wholesale_list_price": {
-    "price": 1027.51,
-    "source": "wac_list",
-    "source_url": "https://www.novopricing.com/ozempic.html",
-    "notes": "Reference only, not a patient cash quote."
-  },
-  "total_pharmacies": 13,
   "summary": {
     "0.25mg": {
       "min": 199,
       "max": 1111,
-      "avg": 336.66,
-      "count": 12
+      "avg": 503.0,
+      "count": 3
     },
     "0.5mg": {
       "min": 199,
       "max": 1111,
-      "avg": 336.66,
-      "count": 12
+      "avg": 503.0,
+      "count": 3
     },
     "1mg": {
       "min": 349,
       "max": 1111,
-      "avg": 603,
+      "avg": 603.0,
       "count": 3
     },
     "2mg": {
       "min": 499,
       "max": 1111,
-      "avg": 652,
-      "count": 4
+      "avg": 703.0,
+      "count": 3
     }
+  },
+  "wholesale_benchmark": {
+    "source": "wac_list",
+    "source_url": "https://www.novopricing.com/ozempic.html",
+    "prices": {
+      "0.25mg": 1027.51,
+      "0.5mg": 1027.51,
+      "1mg": 1027.51,
+      "2mg": 1027.51
+    },
+    "notes": "Not a cash quote; excluded from summary."
   }
 }
