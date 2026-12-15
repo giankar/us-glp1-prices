@@ -3,35 +3,29 @@
   "generic_name": "semaglutide",
   "manufacturer": "Novo Nordisk",
   "indication": "Type 2 Diabetes",
-  "last_updated": "2026-12-14T07:04:03.041776+04:00",
-  "reference_zip": "10001",
-  "currency": "USD",
   "dosages": [
     "0.25mg",
     "0.5mg",
     "1mg",
     "2mg"
   ],
-  "total_pharmacies": 43,
-  "priced_pharmacies": 16,
+  "last_updated": "2026-12-15T07:03:24+04:00",
+  "reference_zip": "10001",
+  "currency": "USD",
   "pharmacies": [
     {
       "pharmacy_name": "Acme Markets Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?form=carton&dosage=2mg%2F3ml&quantity=1&zip_code=10001",
+      "source_url": "https://goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&zip_code=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "ZIP 10001; 2mg total in 3mL starter carton delivers 0.25mg or 0.5mg. Eligible new patients: first two monthly fills through 2026-12-31.",
+      "notes": "ZIP 10001; one starter pen delivers either 0.25mg or 0.5mg. Eligible new patients: first two starter-dose fills through 2026-12-31.",
       "price_kind": "introductory_coupon",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
-      },
       "alternative_quotes": [
         {
           "source": "singlecare",
@@ -40,46 +34,55 @@
             "0.25mg": 931.79,
             "0.5mg": 931.79
           },
-          "notes": "ZIP 10001; coupon without member bonus, if shown.",
           "member_bonus_prices": {
             "0.25mg": 863.79,
             "0.5mg": 863.79
           }
         }
-      ]
-    },
-    {
-      "pharmacy_name": "CVS Pharmacy",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?form=carton&dosage=2mg%2F3ml&quantity=1&zip_code=10001",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "ZIP 10001; 2mg total in 3mL starter carton delivers 0.25mg or 0.5mg. Eligible new patients: first two monthly fills through 2026-12-31.",
-      "price_kind": "introductory_coupon",
+      ],
       "introductory_prices": {
         "0.25mg": 199,
         "0.5mg": 199
+      }
+    },
+    {
+      "pharmacy_name": "Amazon Pharmacy",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://pharmacy.amazon.com/Novo-Nordisk-OZEMPIC-1-MG-DOSE-PEN-INJECTOR-Box-3-Milliliter/dp/B084BW1KST",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
       },
-      "alternative_quotes": [
-        {
-          "source": "singlecare",
-          "source_url": "https://www.singlecare.com/prescription/ozempic?zipCode=10001",
-          "prices": {
-            "0.25mg": 948.11,
-            "0.5mg": 948.11
-          },
-          "notes": "ZIP 10001; coupon without member bonus, if shown.",
-          "member_bonus_prices": {
-            "0.25mg": 880.11,
-            "0.5mg": 880.11
-          }
-        }
-      ]
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "Blink Health",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.blinkhealth.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "Calibrate",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.joincalibrate.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
     },
     {
       "pharmacy_name": "Capsule Pharmacy",
@@ -92,38 +95,49 @@
         "1mg": null,
         "2mg": null
       },
-      "notes": "ZIP 10001; coupon without member bonus, if shown.",
-      "member_bonus_prices": {
-        "0.25mg": 935.87,
-        "0.5mg": 935.87
-      }
+      "notes": "ZIP 10001; standard SingleCare coupon for one starter pen. Free-signup quote: $935.87.",
+      "price_kind": "coupon"
+    },
+    {
+      "pharmacy_name": "CenterWell Pharmacy",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.centerwellpharmacy.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "Cost Plus Drugs",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://costplusdrugs.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
     },
     {
       "pharmacy_name": "Costco",
       "pharmacy_type": "retail_pharmacy",
-      "source": "retail_pharmacy",
-      "source_url": "https://rx.costco.com/member-value-pricing",
+      "source": "goodrx",
+      "source_url": "https://goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&zip_code=10001",
       "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
+        "0.25mg": 199,
+        "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "Costco Member Value Pricing; membership required. $199 for up to two starter fills; $349 after 2026-12-31. Ozempic 1mg and 2mg were labeled tablets on source and were not included.",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
-      },
+      "notes": "ZIP 10001; one starter pen delivers either 0.25mg or 0.5mg. Eligible new patients: first two starter-dose fills through 2026-12-31.",
+      "price_kind": "introductory_coupon",
       "alternative_quotes": [
-        {
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/ozempic?form=carton&dosage=2mg%2F3ml&quantity=1&zip_code=10001",
-          "prices": {
-            "0.25mg": 199,
-            "0.5mg": 199
-          },
-          "notes": "Eligible new patients: first two monthly fills through 2026-12-31."
-        },
         {
           "source": "singlecare",
           "source_url": "https://www.singlecare.com/prescription/ozempic?zipCode=10001",
@@ -131,31 +145,75 @@
             "0.25mg": 940.12,
             "0.5mg": 940.12
           },
-          "notes": "ZIP 10001; coupon without member bonus, if shown.",
           "member_bonus_prices": {
             "0.25mg": 872.12,
             "0.5mg": 872.12
           }
         }
-      ]
+      ],
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
+      }
     },
     {
-      "pharmacy_name": "Duane Reade",
+      "pharmacy_name": "CVS Caremark Mail Order",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.caremark.cvs.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "CVS Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?form=carton&dosage=2mg%2F3ml&quantity=1&zip_code=10001",
+      "source_url": "https://goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&zip_code=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "ZIP 10001; 2mg total in 3mL starter carton delivers 0.25mg or 0.5mg. Eligible new patients: first two monthly fills through 2026-12-31.",
+      "notes": "ZIP 10001; one starter pen delivers either 0.25mg or 0.5mg. Eligible new patients: first two starter-dose fills through 2026-12-31. Target CVS is grouped here.",
       "price_kind": "introductory_coupon",
+      "alternative_quotes": [
+        {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic?zipCode=10001",
+          "prices": {
+            "0.25mg": 948.11,
+            "0.5mg": 948.11
+          },
+          "member_bonus_prices": {
+            "0.25mg": 880.11,
+            "0.5mg": 880.11
+          }
+        }
+      ],
       "introductory_prices": {
         "0.25mg": 199,
         "0.5mg": 199
+      }
+    },
+    {
+      "pharmacy_name": "Duane Reade",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&zip_code=10001",
+      "prices": {
+        "0.25mg": 199,
+        "0.5mg": 199,
+        "1mg": null,
+        "2mg": null
       },
+      "notes": "ZIP 10001; one starter pen delivers either 0.25mg or 0.5mg. Eligible new patients: first two starter-dose fills through 2026-12-31.",
+      "price_kind": "introductory_coupon",
       "alternative_quotes": [
         {
           "source": "singlecare",
@@ -164,27 +222,108 @@
             "0.25mg": 968.14,
             "0.5mg": 968.14
           },
-          "notes": "ZIP 10001; coupon without member bonus, if shown.",
           "member_bonus_prices": {
             "0.25mg": 900.14,
             "0.5mg": 900.14
           }
         }
-      ]
+      ],
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
+      }
+    },
+    {
+      "pharmacy_name": "Express Scripts",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.express-scripts.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "Found",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://joinfound.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "GeniusRx",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.geniusrx.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "GoodRx Care",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.goodrx.com/care/services/glp-1-weight-loss",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
     },
     {
       "pharmacy_name": "HealthWarehouse",
       "pharmacy_type": "online_pharmacy",
       "source": "online_pharmacy",
-      "source_url": "https://www.healthwarehouse.com/search/OZEMPIC",
+      "source_url": "https://www.healthwarehouse.com/ozempic-semaglutide-1mg-0-75mg-1x3ml-dose-pen",
       "prices": {
-        "0.25mg": 1111,
-        "0.5mg": 1111,
+        "0.25mg": null,
+        "0.5mg": null,
         "1mg": 1111,
-        "2mg": 1111
+        "2mg": null
       },
-      "notes": "Public starting price for one listed injection pack (one Ozempic pen or four Mounjaro/Wegovy pens).",
-      "price_kind": "starting_cash_price"
+      "notes": "Single 1 mg-dose, 3 mL pen.",
+      "price_kind": "cash"
+    },
+    {
+      "pharmacy_name": "HEB",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.heb.com/pharmacy",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "Hims & Hers",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.forhers.com/weight-loss",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
     },
     {
       "pharmacy_name": "Honeybee Health",
@@ -197,7 +336,86 @@
         "1mg": null,
         "2mg": null
       },
-      "notes": "Selected public injection pack price; other strengths unverified."
+      "notes": "Public product quote for the selected box; other strength prices not verified.",
+      "price_kind": "cash"
+    },
+    {
+      "pharmacy_name": "Hy-Vee",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.hy-vee.com/pharmacy",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "K Health",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://khealth.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "Kroger",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.kroger.com/pharmacy",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "Lemonaid Health",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.lemonaidhealth.com/services/weight-loss",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "Meijer",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.meijer.com/pharmacy",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "Noom Med",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.noom.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
     },
     {
       "pharmacy_name": "NovoCare Pharmacy",
@@ -210,28 +428,132 @@
         "1mg": 349,
         "2mg": 499
       },
-      "notes": "Standard self-pay. Eligible new patients: first two monthly fills through 2026-12-31.",
+      "notes": "Manufacturer home delivery. Eligible new patients: first two starter-dose fills through 2026-12-31.",
+      "price_kind": "cash",
+      "terms_url": "https://www.ozempic.com/savings-and-resources/save-on-ozempic.html",
       "introductory_prices": {
         "0.25mg": 199,
         "0.5mg": 199
+      }
+    },
+    {
+      "pharmacy_name": "Nurx",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.nurx.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
       },
-      "verification_urls": [
-        "https://www.ozempic.com/savings-and-resources/save-on-ozempic.html"
-      ]
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "OptumRx",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.optum.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "PillPack (Amazon)",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.pillpack.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "PlushCare",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://plushcare.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "Publix",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://www.publix.com/pharmacy",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "Rite Aid",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://riteaid.com/pharmacy/ozempic",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "Ro",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://ro.co/weight-loss/pricing/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
+    },
+    {
+      "pharmacy_name": "RxSaver",
+      "pharmacy_type": "discount_platform",
+      "source": "discount_platform",
+      "source_url": "https://www.rxsaver.com/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "No dose-specific quote verified for this run."
     },
     {
       "pharmacy_name": "Sam’s Club",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?form=carton&dosage=2mg%2F3ml&quantity=1&zip_code=10001",
+      "source_url": "https://goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&zip_code=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "ZIP 10001; 2mg total in 3mL starter carton delivers 0.25mg or 0.5mg. Eligible new patients: first two monthly fills through 2026-12-31.",
+      "notes": "ZIP 10001; one starter pen delivers either 0.25mg or 0.5mg. Eligible new patients: first two starter-dose fills through 2026-12-31.",
       "price_kind": "introductory_coupon",
+      "alternative_quotes": [],
       "introductory_prices": {
         "0.25mg": 199,
         "0.5mg": 199
@@ -248,7 +570,8 @@
         "1mg": 349,
         "2mg": 499
       },
-      "notes": "Medication only; separate care subscription $99/month month-to-month or advertised from $69/month with annual commitment. Eligible new patients: first two monthly fills through 2026-12-31.",
+      "notes": "Separate care subscription: $99 month-to-month; lower prepaid rates advertised. Eligible new patients: first two starter-dose fills through 2026-12-31.",
+      "price_kind": "cash",
       "introductory_prices": {
         "0.25mg": 199,
         "0.5mg": 199
@@ -258,19 +581,15 @@
       "pharmacy_name": "ShopRite",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?form=carton&dosage=2mg%2F3ml&quantity=1&zip_code=10001",
+      "source_url": "https://goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&zip_code=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "ZIP 10001; 2mg total in 3mL starter carton delivers 0.25mg or 0.5mg. Eligible new patients: first two monthly fills through 2026-12-31.",
+      "notes": "ZIP 10001; one starter pen delivers either 0.25mg or 0.5mg. Eligible new patients: first two starter-dose fills through 2026-12-31.",
       "price_kind": "introductory_coupon",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
-      },
       "alternative_quotes": [
         {
           "source": "singlecare",
@@ -279,31 +598,30 @@
             "0.25mg": 925.21,
             "0.5mg": 925.21
           },
-          "notes": "ZIP 10001; coupon without member bonus, if shown.",
           "member_bonus_prices": {
             "0.25mg": 922.21,
             "0.5mg": 922.21
           }
         }
-      ]
+      ],
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
+      }
     },
     {
       "pharmacy_name": "Stop & Shop",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?form=carton&dosage=2mg%2F3ml&quantity=1&zip_code=10001",
+      "source_url": "https://goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&zip_code=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "ZIP 10001; 2mg total in 3mL starter carton delivers 0.25mg or 0.5mg. Eligible new patients: first two monthly fills through 2026-12-31.",
+      "notes": "ZIP 10001; one starter pen delivers either 0.25mg or 0.5mg. Eligible new patients: first two starter-dose fills through 2026-12-31.",
       "price_kind": "introductory_coupon",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
-      },
       "alternative_quotes": [
         {
           "source": "singlecare",
@@ -312,27 +630,12 @@
             "0.25mg": 1056,
             "0.5mg": 1056
           },
-          "notes": "ZIP 10001; coupon without member bonus, if shown.",
           "member_bonus_prices": {
             "0.25mg": null,
             "0.5mg": null
           }
         }
-      ]
-    },
-    {
-      "pharmacy_name": "Target (CVS)",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?form=carton&dosage=2mg%2F3ml&quantity=1&zip_code=10001",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "ZIP 10001; 2mg total in 3mL starter carton delivers 0.25mg or 0.5mg. Eligible new patients: first two monthly fills through 2026-12-31.",
-      "price_kind": "introductory_coupon",
+      ],
       "introductory_prices": {
         "0.25mg": 199,
         "0.5mg": 199
@@ -342,19 +645,15 @@
       "pharmacy_name": "Walgreens",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?form=carton&dosage=2mg%2F3ml&quantity=1&zip_code=10001",
+      "source_url": "https://goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&zip_code=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "ZIP 10001; 2mg total in 3mL starter carton delivers 0.25mg or 0.5mg. Eligible new patients: first two monthly fills through 2026-12-31.",
+      "notes": "ZIP 10001; one starter pen delivers either 0.25mg or 0.5mg. Eligible new patients: first two starter-dose fills through 2026-12-31. Walgreens Specialty is grouped here; Duane Reade is listed separately as quoted.",
       "price_kind": "introductory_coupon",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
-      },
       "alternative_quotes": [
         {
           "source": "singlecare",
@@ -363,27 +662,12 @@
             "0.25mg": 968.14,
             "0.5mg": 968.14
           },
-          "notes": "ZIP 10001; coupon without member bonus, if shown.",
           "member_bonus_prices": {
             "0.25mg": 900.14,
             "0.5mg": 900.14
           }
         }
-      ]
-    },
-    {
-      "pharmacy_name": "Walgreens Specialty Pharmacy",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?form=carton&dosage=2mg%2F3ml&quantity=1&zip_code=10001",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "ZIP 10001; 2mg total in 3mL starter carton delivers 0.25mg or 0.5mg. Eligible new patients: first two monthly fills through 2026-12-31.",
-      "price_kind": "introductory_coupon",
+      ],
       "introductory_prices": {
         "0.25mg": 199,
         "0.5mg": 199
@@ -393,19 +677,15 @@
       "pharmacy_name": "Walmart",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?form=carton&dosage=2mg%2F3ml&quantity=1&zip_code=10001",
+      "source_url": "https://goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&zip_code=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "ZIP 10001; 2mg total in 3mL starter carton delivers 0.25mg or 0.5mg. Eligible new patients: first two monthly fills through 2026-12-31.",
+      "notes": "ZIP 10001; one starter pen delivers either 0.25mg or 0.5mg. Eligible new patients: first two starter-dose fills through 2026-12-31.",
       "price_kind": "introductory_coupon",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
-      },
       "alternative_quotes": [
         {
           "source": "singlecare",
@@ -414,351 +694,16 @@
             "0.25mg": 930.39,
             "0.5mg": 930.39
           },
-          "notes": "ZIP 10001; coupon without member bonus, if shown.",
           "member_bonus_prices": {
             "0.25mg": 862.39,
             "0.5mg": 862.39
           }
         }
-      ]
-    },
-    {
-      "pharmacy_name": "Amazon Pharmacy",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://pharmacy.amazon.com/Novo-Nordisk-OZEMPIC-1-MG-DOSE-PEN-INJECTOR-Box-3-Milliliter/dp/B084BW1KST",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "Blink Health",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://www.blinkhealth.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "CVS Caremark Mail Order",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://www.caremark.cvs.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "Calibrate",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://www.joincalibrate.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run. Program advertised from $199/month."
-    },
-    {
-      "pharmacy_name": "CenterWell Pharmacy",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://www.centerwellpharmacy.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "Cost Plus Drugs",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://costplusdrugs.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "Express Scripts",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://www.express-scripts.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "Found",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://joinfound.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "GeniusRx",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://www.geniusrx.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "GoodRx Care",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://www.goodrx.com/care/services/glp-1-weight-loss",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "HEB",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "retail_pharmacy",
-      "source_url": "https://www.heb.com/pharmacy",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "Hims & Hers",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://www.forhers.com/weight-loss",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "Hy-Vee",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "retail_pharmacy",
-      "source_url": "https://www.hy-vee.com/pharmacy",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "K Health",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://khealth.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "Kroger",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "retail_pharmacy",
-      "source_url": "https://www.kroger.com/pharmacy",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "Lemonaid Health",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://www.lemonaidhealth.com/services/weight-loss",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run. Separate $49/month after first month; medication not included."
-    },
-    {
-      "pharmacy_name": "Meijer",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "retail_pharmacy",
-      "source_url": "https://www.meijer.com/pharmacy",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "Noom Med",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://www.noom.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "Nurx",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://www.nurx.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "OptumRx",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://www.optum.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "PillPack (Amazon)",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://www.pillpack.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "PlushCare",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://plushcare.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run. Separate $19.99/month membership and $129 self-pay visit."
-    },
-    {
-      "pharmacy_name": "Publix",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "retail_pharmacy",
-      "source_url": "https://www.publix.com/pharmacy",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "Rite Aid",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "retail_pharmacy",
-      "source_url": "https://riteaid.com/pharmacy/ozempic",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "Ro",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://ro.co/weight-loss/pricing/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run."
-    },
-    {
-      "pharmacy_name": "RxSaver",
-      "pharmacy_type": "discount_platform",
-      "source": "discount_platform",
-      "source_url": "https://www.rxsaver.com/",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying price verified on this run. Advertised prices linked to GoodRx rather than an independent pharmacy quote."
+      ],
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
+      }
     },
     {
       "pharmacy_name": "WeightWatchers Clinic",
@@ -771,21 +716,23 @@
         "1mg": null,
         "2mg": null
       },
-      "notes": "No qualifying price verified on this run."
+      "notes": "No dose-specific quote verified for this run."
     }
   ],
+  "total_pharmacies": 41,
+  "priced_pharmacies": 14,
   "summary": {
     "0.25mg": {
       "min": 199,
       "max": 1199,
-      "avg": 392.87,
-      "count": 16
+      "avg": 355.91,
+      "count": 13
     },
     "0.5mg": {
       "min": 199,
       "max": 1199,
-      "avg": 392.87,
-      "count": 16
+      "avg": 355.91,
+      "count": 13
     },
     "1mg": {
       "min": 349,
@@ -795,9 +742,9 @@
     },
     "2mg": {
       "min": 499,
-      "max": 1111,
-      "avg": 703,
-      "count": 3
+      "max": 499,
+      "avg": 499,
+      "count": 2
     }
   }
 }
