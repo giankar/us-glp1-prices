@@ -10,7 +10,7 @@
     "1.7mg",
     "2.4mg"
   ],
-  "last_updated": "2026-12-15T07:03:24+04:00",
+  "last_updated": "2026-12-16T07:04:18+04:00",
   "reference_zip": "10001",
   "currency": "USD",
   "pharmacies": [
@@ -18,7 +18,7 @@
       "pharmacy_name": "Acme Markets Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.5mg%2F0.5ml&quantity=1&zip_code=10001",
+      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.25mg%2F0.5ml&quantity=1&zip_code=10001",
       "prices": {
         "0.25mg": null,
         "0.5mg": 199,
@@ -26,11 +26,28 @@
         "1.7mg": null,
         "2.4mg": null
       },
-      "notes": "ZIP 10001; one carton of four 0.5mg pens. Eligible new patients: first two starter-dose fills through 2026-12-31.",
+      "notes": "ZIP 10001. Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026. Displayed Wegovy selection was 0.5mg despite the URL parameter.",
       "price_kind": "introductory_coupon",
-      "alternative_quotes": [],
       "introductory_prices": {
         "0.5mg": 199
+      }
+    },
+    {
+      "pharmacy_name": "Amazon Pharmacy",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://pharmacy.amazon.com/Wegovy-Brand-for-Semaglutide-Auto-Injector/dp/B09C947KVF",
+      "prices": {
+        "0.25mg": 199,
+        "0.5mg": null,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
+      },
+      "notes": "28-day supply. Manufacturer cash-pay coupon, subject to eligibility and delivery availability.",
+      "price_kind": "introductory_coupon",
+      "introductory_prices": {
+        "0.25mg": 199
       }
     },
     {
@@ -65,15 +82,20 @@
       "pharmacy_name": "CenterWell Pharmacy",
       "pharmacy_type": "online_pharmacy",
       "source": "online_pharmacy",
-      "source_url": "https://www.centerwellpharmacy.com/",
+      "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
       "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
+        "0.25mg": 349,
+        "0.5mg": 349,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
       },
-      "notes": "No dose-specific quote verified for this run."
+      "notes": "Fulfillment via WeightWatchers Med+ pathway; membership billed separately, not a standalone quote. Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026.",
+      "price_kind": "self_pay",
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
+      }
     },
     {
       "pharmacy_name": "Cost Plus Drugs",
@@ -92,23 +114,18 @@
     {
       "pharmacy_name": "Costco",
       "pharmacy_type": "retail_pharmacy",
-      "source": "retail_pharmacy",
-      "source_url": "https://rx.costco.com/member-value-pricing",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.25mg%2F0.5ml&quantity=1&zip_code=10001",
       "prices": {
-        "0.25mg": 199,
+        "0.25mg": null,
         "0.5mg": 199,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
       },
-      "notes": "Member Value Pricing; $199 starter price limited to two fills; $349 after 2026-12-31. ZIP 10001 GoodRx also showed $199 for 0.5mg.",
-      "price_kind": "member_pricing",
-      "ongoing_prices": {
-        "0.25mg": 349,
-        "0.5mg": 349
-      },
+      "notes": "ZIP 10001. Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026. Displayed Wegovy selection was 0.5mg despite the URL parameter.",
+      "price_kind": "introductory_coupon",
       "introductory_prices": {
-        "0.25mg": 199,
         "0.5mg": 199
       }
     },
@@ -130,7 +147,7 @@
       "pharmacy_name": "CVS Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.5mg%2F0.5ml&quantity=1&zip_code=10001",
+      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.25mg%2F0.5ml&quantity=1&zip_code=10001",
       "prices": {
         "0.25mg": null,
         "0.5mg": 199,
@@ -138,28 +155,8 @@
         "1.7mg": null,
         "2.4mg": null
       },
-      "notes": "ZIP 10001; one carton of four 0.5mg pens. Eligible new patients: first two starter-dose fills through 2026-12-31. Target CVS is grouped here.",
+      "notes": "ZIP 10001. Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026. Displayed Wegovy selection was 0.5mg despite the URL parameter.",
       "price_kind": "introductory_coupon",
-      "alternative_quotes": [],
-      "introductory_prices": {
-        "0.5mg": 199
-      }
-    },
-    {
-      "pharmacy_name": "Duane Reade",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.5mg%2F0.5ml&quantity=1&zip_code=10001",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": 199,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
-      },
-      "notes": "ZIP 10001; one carton of four 0.5mg pens. Eligible new patients: first two starter-dose fills through 2026-12-31.",
-      "price_kind": "introductory_coupon",
-      "alternative_quotes": [],
       "introductory_prices": {
         "0.5mg": 199
       }
@@ -218,8 +215,8 @@
         "1.7mg": 349,
         "2.4mg": 349
       },
-      "notes": "Separate telehealth treatment plan: $39/month. Eligible new patients: first two starter-dose fills through 2026-12-31.",
-      "price_kind": "cash",
+      "notes": "Separate telehealth fee: $39/month. Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026.",
+      "price_kind": "self_pay",
       "introductory_prices": {
         "0.25mg": 199,
         "0.5mg": 199
@@ -231,14 +228,13 @@
       "source": "online_pharmacy",
       "source_url": "https://www.healthwarehouse.com/search/wegovy",
       "prices": {
-        "0.25mg": 1440,
-        "0.5mg": 1500,
+        "0.25mg": null,
+        "0.5mg": null,
         "1mg": null,
         "1.7mg": null,
-        "2.4mg": 1440
+        "2.4mg": null
       },
-      "notes": "Advertised box prices for four injector pens.",
-      "price_kind": "starting_cash_price"
+      "notes": "No dose-specific quote verified for this run."
     },
     {
       "pharmacy_name": "HEB",
@@ -258,17 +254,16 @@
       "pharmacy_name": "Hims & Hers",
       "pharmacy_type": "telehealth",
       "source": "telehealth",
-      "source_url": "https://maxlife.com/hims-hers-glp-1-cost",
+      "source_url": "https://www.hims.com/weight-loss/pricing",
       "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
+        "0.25mg": 199,
+        "0.5mg": null,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
       },
-      "notes": "Secondary source reports standard pen pricing through 2.4mg. Care+ separately billed at $39 first month, then $149/month.",
-      "price_kind": "cash",
-      "terms_url": "https://www.forhers.com/weight-loss/pricing"
+      "notes": "Separate Care+ fee: $39 first month, then $149/month. Advertised new-patient or starting price; higher-dose prices not verified. Starting-dose corroboration: https://peptideclinicfinder.com/guides/glp-1-pills",
+      "price_kind": "starting_self_pay"
     },
     {
       "pharmacy_name": "Honeybee Health",
@@ -282,8 +277,8 @@
         "1.7mg": null,
         "2.4mg": 1569
       },
-      "notes": "Public product quote for the selected box; other strength prices not verified.",
-      "price_kind": "cash"
+      "notes": "Public listing: one multidose Ozempic pen or four single-dose pens for Mounjaro/Wegovy; only the displayed selection is priced.",
+      "price_kind": "self_pay"
     },
     {
       "pharmacy_name": "Hy-Vee",
@@ -339,27 +334,23 @@
         "1.7mg": null,
         "2.4mg": null
       },
-      "notes": "No dose-specific quote verified for this run."
+      "notes": "Brand medication advertised at $1599/month without a dose breakdown; medication billed separately. Membership free first month, then $49/month.",
+      "unmapped_monthly_price": 1599
     },
     {
       "pharmacy_name": "LifeMD",
       "pharmacy_type": "telehealth",
       "source": "telehealth",
-      "source_url": "https://glpchart.com/program/lifemd",
+      "source_url": "https://lifemd.com/novocare/wegovy",
       "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
-      },
-      "notes": "Standard pen pricing reported by GLP Chart; separate LifeMD care fee $149/month. Introductory care offers vary by landing page.",
-      "price_kind": "cash",
-      "terms_url": "https://lifemd.com/novocare/wegovy",
-      "introductory_prices": {
         "0.25mg": 199,
-        "0.5mg": 199
-      }
+        "0.5mg": null,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
+      },
+      "notes": "Separate provider fee $149, discounted to $75 on the linked offer. Advertised new-patient or starting price; higher-dose prices not verified. Starting-dose corroboration: https://peptideclinicfinder.com/guides/glp-1-pills",
+      "price_kind": "starting_self_pay"
     },
     {
       "pharmacy_name": "Meijer",
@@ -376,6 +367,25 @@
       "notes": "No dose-specific quote verified for this run."
     },
     {
+      "pharmacy_name": "Mochi Health",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://joinmochi.com/medications/branded-wegovy",
+      "prices": {
+        "0.25mg": 199,
+        "0.5mg": 199,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
+      },
+      "notes": "Starting injectable doses for eligible new patients through December 31, 2026. Separate membership: free first month then $79/month, or as low as $49/month on a 12-month plan.",
+      "price_kind": "starting_self_pay",
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
+      }
+    },
+    {
       "pharmacy_name": "Noom Med",
       "pharmacy_type": "telehealth",
       "source": "telehealth",
@@ -387,8 +397,8 @@
         "1.7mg": 349,
         "2.4mg": 349
       },
-      "notes": "Separate GLP-1Rx care plan: $29 first month, then as low as $39/month with annual prepayment. Eligible new patients: first two starter-dose fills through 2026-12-31.",
-      "price_kind": "cash",
+      "notes": "Separate Noom GLP-1 Rx fee: $29 first month, then $39/month with 12-month commitment. Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026.",
+      "price_kind": "self_pay",
       "introductory_prices": {
         "0.25mg": 199,
         "0.5mg": 199
@@ -406,9 +416,8 @@
         "1.7mg": 349,
         "2.4mg": 349
       },
-      "notes": "Manufacturer home delivery. Eligible new patients: first two starter-dose fills through 2026-12-31.",
-      "price_kind": "cash",
-      "terms_url": "https://www.wegovy.com/obesity/what-to-pay-for-wegovy.html",
+      "notes": "Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026.",
+      "price_kind": "self_pay",
       "introductory_prices": {
         "0.25mg": 199,
         "0.5mg": 199
@@ -468,7 +477,7 @@
         "1.7mg": null,
         "2.4mg": null
       },
-      "notes": "No dose-specific quote verified for this run."
+      "notes": "Separate membership $19.99/month and self-pay visit $129. No dose-specific medication price verified."
     },
     {
       "pharmacy_name": "Publix",
@@ -502,17 +511,16 @@
       "pharmacy_name": "Ro",
       "pharmacy_type": "telehealth",
       "source": "telehealth",
-      "source_url": "https://peptideclinicfinder.com/guides/ro-weight-loss-cost",
+      "source_url": "https://ro.co/weight-loss/how-to-get-wegovy-online/",
       "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
+        "0.25mg": 349,
+        "0.5mg": 349,
         "1mg": 349,
         "1.7mg": 349,
         "2.4mg": 349
       },
-      "notes": "Dose table independently checked Dec 13–14. Separate Ro membership: $39 first month, then $74–$149/month depending on plan.",
-      "price_kind": "introductory_and_standard",
-      "terms_url": "http://ro.co/weight-loss/pricing",
+      "notes": "Separate Ro Body membership: $39 first month then $149 month-to-month; prepaid options $74–$99/month. Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026.",
+      "price_kind": "self_pay",
       "introductory_prices": {
         "0.25mg": 199,
         "0.5mg": 199
@@ -533,10 +541,10 @@
       "notes": "No dose-specific quote verified for this run."
     },
     {
-      "pharmacy_name": "Sam’s Club",
+      "pharmacy_name": "Sam's Club",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.5mg%2F0.5ml&quantity=1&zip_code=10001",
+      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.25mg%2F0.5ml&quantity=1&zip_code=10001",
       "prices": {
         "0.25mg": null,
         "0.5mg": 199,
@@ -544,9 +552,8 @@
         "1.7mg": null,
         "2.4mg": null
       },
-      "notes": "ZIP 10001; one carton of four 0.5mg pens. Eligible new patients: first two starter-dose fills through 2026-12-31.",
+      "notes": "ZIP 10001. Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026. Displayed Wegovy selection was 0.5mg despite the URL parameter.",
       "price_kind": "introductory_coupon",
-      "alternative_quotes": [],
       "introductory_prices": {
         "0.5mg": 199
       }
@@ -555,7 +562,7 @@
       "pharmacy_name": "Sesame Care",
       "pharmacy_type": "telehealth",
       "source": "telehealth",
-      "source_url": "https://sesamecare.com/service/online-weight-loss-program",
+      "source_url": "https://sesamecare.com/medication/wegovy",
       "prices": {
         "0.25mg": 349,
         "0.5mg": 349,
@@ -563,8 +570,8 @@
         "1.7mg": 349,
         "2.4mg": 349
       },
-      "notes": "Separate care subscription: $99 month-to-month; lower prepaid rates advertised. Eligible new patients: first two starter-dose fills through 2026-12-31.",
-      "price_kind": "cash",
+      "notes": "Separate care membership starts at $69/month with annual subscription. Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026.",
+      "price_kind": "self_pay",
       "introductory_prices": {
         "0.25mg": 199,
         "0.5mg": 199
@@ -574,7 +581,7 @@
       "pharmacy_name": "ShopRite",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.5mg%2F0.5ml&quantity=1&zip_code=10001",
+      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.25mg%2F0.5ml&quantity=1&zip_code=10001",
       "prices": {
         "0.25mg": null,
         "0.5mg": 199,
@@ -582,9 +589,8 @@
         "1.7mg": null,
         "2.4mg": null
       },
-      "notes": "ZIP 10001; one carton of four 0.5mg pens. Eligible new patients: first two starter-dose fills through 2026-12-31.",
+      "notes": "ZIP 10001. Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026. Displayed Wegovy selection was 0.5mg despite the URL parameter.",
       "price_kind": "introductory_coupon",
-      "alternative_quotes": [],
       "introductory_prices": {
         "0.5mg": 199
       }
@@ -593,7 +599,7 @@
       "pharmacy_name": "Stop & Shop",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.5mg%2F0.5ml&quantity=1&zip_code=10001",
+      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.25mg%2F0.5ml&quantity=1&zip_code=10001",
       "prices": {
         "0.25mg": null,
         "0.5mg": 199,
@@ -601,9 +607,8 @@
         "1.7mg": null,
         "2.4mg": null
       },
-      "notes": "ZIP 10001; one carton of four 0.5mg pens. Eligible new patients: first two starter-dose fills through 2026-12-31.",
+      "notes": "ZIP 10001. Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026. Displayed Wegovy selection was 0.5mg despite the URL parameter.",
       "price_kind": "introductory_coupon",
-      "alternative_quotes": [],
       "introductory_prices": {
         "0.5mg": 199
       }
@@ -612,7 +617,7 @@
       "pharmacy_name": "Walgreens",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.5mg%2F0.5ml&quantity=1&zip_code=10001",
+      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.25mg%2F0.5ml&quantity=1&zip_code=10001",
       "prices": {
         "0.25mg": null,
         "0.5mg": 199,
@@ -620,9 +625,8 @@
         "1.7mg": null,
         "2.4mg": null
       },
-      "notes": "ZIP 10001; one carton of four 0.5mg pens. Eligible new patients: first two starter-dose fills through 2026-12-31. Walgreens Specialty is grouped here; Duane Reade is listed separately as quoted.",
+      "notes": "ZIP 10001. Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026. Displayed Wegovy selection was 0.5mg despite the URL parameter.",
       "price_kind": "introductory_coupon",
-      "alternative_quotes": [],
       "introductory_prices": {
         "0.5mg": 199
       }
@@ -631,7 +635,7 @@
       "pharmacy_name": "Walmart",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.5mg%2F0.5ml&quantity=1&zip_code=10001",
+      "source_url": "https://www.goodrx.com/wegovy?form=carton&dosage=0.25mg%2F0.5ml&quantity=1&zip_code=10001",
       "prices": {
         "0.25mg": null,
         "0.5mg": 199,
@@ -639,9 +643,8 @@
         "1.7mg": null,
         "2.4mg": null
       },
-      "notes": "ZIP 10001; one carton of four 0.5mg pens. Eligible new patients: first two starter-dose fills through 2026-12-31.",
+      "notes": "ZIP 10001. Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026. Displayed Wegovy selection was 0.5mg despite the URL parameter.",
       "price_kind": "introductory_coupon",
-      "alternative_quotes": [],
       "introductory_prices": {
         "0.5mg": 199
       }
@@ -658,46 +661,46 @@
         "1.7mg": 349,
         "2.4mg": 349
       },
-      "notes": "Separate Med+ membership: $25 first month on eligible 6- or 12-month plan, then $84 or $74/month respectively. Lower medication prices require prepayment. Eligible new patients: first two starter-dose fills through 2026-12-31.",
-      "price_kind": "cash",
+      "notes": "Separate Med+ fee: $25 first month with a qualifying 6- or 12-month plan, then $84 or $74/month respectively. Optional prepaid medication plans excluded. Eligible new patients: $199 for the first two 0.25mg or 0.5mg fills through December 31, 2026.",
+      "price_kind": "self_pay",
       "introductory_prices": {
         "0.25mg": 199,
         "0.5mg": 199
       }
     }
   ],
-  "total_pharmacies": 40,
-  "priced_pharmacies": 19,
+  "total_pharmacies": 41,
+  "priced_pharmacies": 20,
   "summary": {
     "0.25mg": {
       "min": 199,
-      "max": 1440,
-      "avg": 428.1,
-      "count": 10
+      "max": 349,
+      "avg": 294.45,
+      "count": 11
     },
     "0.5mg": {
       "min": 199,
-      "max": 1500,
-      "avg": 329.61,
-      "count": 18
+      "max": 349,
+      "avg": 264.62,
+      "count": 16
     },
     "1mg": {
       "min": 349,
       "max": 349,
       "avg": 349,
-      "count": 9
+      "count": 7
     },
     "1.7mg": {
       "min": 349,
       "max": 349,
       "avg": 349,
-      "count": 9
+      "count": 7
     },
     "2.4mg": {
       "min": 349,
       "max": 1569,
-      "avg": 559.09,
-      "count": 11
+      "avg": 501.5,
+      "count": 8
     }
   }
 }
