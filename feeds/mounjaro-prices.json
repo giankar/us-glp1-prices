@@ -11,28 +11,51 @@
     "12.5mg",
     "15mg"
   ],
-  "last_updated": "2026-12-22T07:03:15+04:00",
+  "last_updated": "2026-12-23T07:12:31+04:00",
   "reference_zip": "10001",
   "currency": "USD",
   "total_pharmacies": 42,
-  "priced_pharmacies": 11,
+  "priced_pharmacies": 13,
   "pharmacies": [
     {
       "pharmacy_name": "Acme Markets Pharmacy",
       "pharmacy_type": "retail_pharmacy",
-      "source": "singlecare",
-      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
       "prices": {
-        "2.5mg": null,
+        "2.5mg": 1094.82,
         "5mg": 1069.65,
-        "7.5mg": null,
-        "10mg": null,
-        "12.5mg": null,
-        "15mg": null
+        "7.5mg": 1167.55,
+        "10mg": 1151.13,
+        "12.5mg": 1094.48,
+        "15mg": 1094.46
       },
-      "notes": "Standard coupon without signup bonus, four 5mg/0.5mL pens, ZIP 10001.",
-      "price_kind": "self_pay_coupon",
-      "quote_zip": "10001"
+      "notes": "GoodRx More options cash coupon for one box of four 2.5mg pens at ZIP 10001. 5mg: SingleCare four-pen coupon without signup/member bonus.",
+      "listing_aliases": [],
+      "alternate_quotes": [
+        {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+          "prices": {
+            "5mg": 1069.65
+          },
+          "notes": "SingleCare ZIP 10001 coupon quote, before signup or membership bonuses when separately stated."
+        }
+      ],
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
+        "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+        "7.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "10mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "12.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "15mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      },
+      "additional_source_urls": [
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      ]
     },
     {
       "pharmacy_name": "Amazon Pharmacy",
@@ -47,7 +70,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "Blink Health",
@@ -62,7 +85,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible price verified; at least one public request was blocked or failed."
     },
     {
       "pharmacy_name": "Calibrate",
@@ -77,7 +100,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "Capsule",
@@ -92,9 +115,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "Standard coupon without signup bonus, four 5mg/0.5mL pens, ZIP 10001.",
-      "price_kind": "self_pay_coupon",
-      "quote_zip": "10001"
+      "notes": "SingleCare ZIP 10001 coupon quote, before signup or membership bonuses when separately stated."
     },
     {
       "pharmacy_name": "CenterWell Pharmacy",
@@ -109,7 +130,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "Cost Plus Drugs",
@@ -124,24 +145,47 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible price verified; at least one public request was blocked or failed."
     },
     {
       "pharmacy_name": "Costco Pharmacy",
       "pharmacy_type": "retail_pharmacy",
-      "source": "singlecare",
-      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
       "prices": {
-        "2.5mg": null,
+        "2.5mg": 1386.42,
         "5mg": 1079,
-        "7.5mg": null,
-        "10mg": null,
-        "12.5mg": null,
-        "15mg": null
+        "7.5mg": 1386.42,
+        "10mg": 1386.42,
+        "12.5mg": 1386.42,
+        "15mg": 1386.42
       },
-      "notes": "Standard coupon without signup bonus, four 5mg/0.5mL pens, ZIP 10001.",
-      "price_kind": "self_pay_coupon",
-      "quote_zip": "10001"
+      "notes": "GoodRx More options cash coupon for one box of four 2.5mg pens at ZIP 10001. 5mg: SingleCare four-pen coupon without signup/member bonus.",
+      "listing_aliases": [],
+      "alternate_quotes": [
+        {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+          "prices": {
+            "5mg": 1079
+          },
+          "notes": "SingleCare ZIP 10001 coupon quote, before signup or membership bonuses when separately stated."
+        }
+      ],
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
+        "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+        "7.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "10mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "12.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "15mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      },
+      "additional_source_urls": [
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      ]
     },
     {
       "pharmacy_name": "CVS Caremark Mail Order",
@@ -156,41 +200,89 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible price verified; at least one public request was blocked or failed."
     },
     {
       "pharmacy_name": "CVS Pharmacy",
       "pharmacy_type": "retail_pharmacy",
-      "source": "singlecare",
-      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
       "prices": {
-        "2.5mg": null,
+        "2.5mg": 1150.5,
         "5mg": 1050.81,
-        "7.5mg": null,
-        "10mg": null,
-        "12.5mg": null,
-        "15mg": null
+        "7.5mg": 1150.5,
+        "10mg": 1150.5,
+        "12.5mg": 1150.5,
+        "15mg": 1150.5
       },
-      "notes": "Standard coupon without signup bonus, four 5mg/0.5mL pens, ZIP 10001.",
-      "price_kind": "self_pay_coupon",
-      "quote_zip": "10001"
+      "notes": "GoodRx More options cash coupon for one box of four 2.5mg pens at ZIP 10001. 5mg: SingleCare four-pen coupon without signup/member bonus.",
+      "listing_aliases": [
+        "Target (CVS)"
+      ],
+      "alternate_quotes": [
+        {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+          "prices": {
+            "5mg": 1050.81
+          },
+          "notes": "SingleCare ZIP 10001 coupon quote, before signup or membership bonuses when separately stated."
+        }
+      ],
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
+        "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+        "7.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "10mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "12.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "15mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      },
+      "additional_source_urls": [
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      ]
     },
     {
       "pharmacy_name": "Duane Reade Pharmacy",
       "pharmacy_type": "retail_pharmacy",
-      "source": "singlecare",
-      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
       "prices": {
-        "2.5mg": null,
+        "2.5mg": 1197.79,
         "5mg": 1060.73,
-        "7.5mg": null,
-        "10mg": null,
-        "12.5mg": null,
-        "15mg": null
+        "7.5mg": 1197.79,
+        "10mg": 1197.79,
+        "12.5mg": 1197.79,
+        "15mg": 1197.79
       },
-      "notes": "Standard coupon without signup bonus, four 5mg/0.5mL pens, ZIP 10001.",
-      "price_kind": "self_pay_coupon",
-      "quote_zip": "10001"
+      "notes": "GoodRx More options cash coupon for one box of four 2.5mg pens at ZIP 10001. 5mg: SingleCare four-pen coupon without signup/member bonus.",
+      "listing_aliases": [],
+      "alternate_quotes": [
+        {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+          "prices": {
+            "5mg": 1060.73
+          },
+          "notes": "SingleCare ZIP 10001 coupon quote, before signup or membership bonuses when separately stated."
+        }
+      ],
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
+        "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+        "7.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "10mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "12.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "15mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      },
+      "additional_source_urls": [
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      ]
     },
     {
       "pharmacy_name": "Express Scripts",
@@ -205,7 +297,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "Found",
@@ -220,7 +312,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "GeniusRx",
@@ -235,7 +327,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible price verified; at least one public request was blocked or failed."
     },
     {
       "pharmacy_name": "GoodRx Care",
@@ -250,7 +342,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "HealthWarehouse",
@@ -265,7 +357,8 @@
         "12.5mg": 1198,
         "15mg": 1198
       },
-      "notes": "Published one-box cash listing for four pens."
+      "notes": "Advertised public starting price for one listed carton.",
+      "price_basis": "starting_at"
     },
     {
       "pharmacy_name": "HEB",
@@ -280,7 +373,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "Hims & Hers",
@@ -295,7 +388,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible price verified; at least one public request was blocked or failed."
     },
     {
       "pharmacy_name": "Honeybee Health",
@@ -310,7 +403,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "Public cash price for the displayed carton only."
+      "notes": "Price for the displayed package only; other listed strength options were not priced."
     },
     {
       "pharmacy_name": "Hy-Vee",
@@ -325,7 +418,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "K Health",
@@ -340,7 +433,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "Kroger",
@@ -355,7 +448,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible price verified; at least one public request was blocked or failed."
     },
     {
       "pharmacy_name": "Lemonaid Health",
@@ -370,7 +463,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "LillyDirect Pharmacy",
@@ -385,8 +478,11 @@
         "12.5mg": 499,
         "15mg": 499
       },
-      "notes": "Advertised starting price for four single-dose pens. Eligibility, taxes and fees may apply.",
-      "price_kind": "advertised_starting_price"
+      "notes": "Advertised starting-at self-pay price for each strength; taxes or fees may apply.",
+      "price_basis": "starting_at",
+      "additional_source_urls": [
+        "https://www.lilly.com/lillydirect/medicines/mounjaro"
+      ]
     },
     {
       "pharmacy_name": "Meijer",
@@ -401,7 +497,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible price verified; at least one public request was blocked or failed."
     },
     {
       "pharmacy_name": "Noom Med",
@@ -416,7 +512,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "Nurx",
@@ -431,7 +527,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible price verified; at least one public request was blocked or failed."
     },
     {
       "pharmacy_name": "OptumRx",
@@ -446,7 +542,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "PillPack (Amazon)",
@@ -461,7 +557,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "PlushCare",
@@ -476,7 +572,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "Publix",
@@ -491,7 +587,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "Rite Aid",
@@ -506,7 +602,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible price verified; at least one public request was blocked or failed."
     },
     {
       "pharmacy_name": "Ro",
@@ -521,7 +617,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible price verified; at least one public request was blocked or failed."
     },
     {
       "pharmacy_name": "RxSaver",
@@ -536,7 +632,7 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "Sam’s Club",
@@ -551,23 +647,36 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "Sam’s Club Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro?zip=10001",
+      "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
       "prices": {
-        "2.5mg": null,
+        "2.5mg": 1158.43,
         "5mg": null,
-        "7.5mg": null,
-        "10mg": null,
-        "12.5mg": null,
-        "15mg": null
+        "7.5mg": 1158.43,
+        "10mg": 1158.43,
+        "12.5mg": 1158.43,
+        "15mg": 1158.43
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run.",
-      "quote_zip": "10001"
+      "notes": "GoodRx More options cash coupon for one box of four 2.5mg pens at ZIP 10001.",
+      "listing_aliases": [],
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
+        "7.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "10mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "12.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "15mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      },
+      "additional_source_urls": [
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      ]
     },
     {
       "pharmacy_name": "Sesame Care",
@@ -582,74 +691,156 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     },
     {
       "pharmacy_name": "ShopRite Pharmacy",
       "pharmacy_type": "retail_pharmacy",
-      "source": "singlecare",
-      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
       "prices": {
-        "2.5mg": null,
+        "2.5mg": 1095.17,
         "5mg": 1062.82,
-        "7.5mg": null,
-        "10mg": null,
-        "12.5mg": null,
-        "15mg": null
+        "7.5mg": 1095.15,
+        "10mg": 1095.2,
+        "12.5mg": 1094.53,
+        "15mg": 1094.51
       },
-      "notes": "Standard coupon without signup bonus, four 5mg/0.5mL pens, ZIP 10001.",
-      "price_kind": "self_pay_coupon",
-      "quote_zip": "10001"
+      "notes": "GoodRx More options cash coupon for one box of four 2.5mg pens at ZIP 10001. 5mg: SingleCare four-pen coupon without signup/member bonus.",
+      "listing_aliases": [],
+      "alternate_quotes": [
+        {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+          "prices": {
+            "5mg": 1062.82
+          },
+          "notes": "SingleCare ZIP 10001 coupon quote, before signup or membership bonuses when separately stated."
+        }
+      ],
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
+        "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+        "7.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "10mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "12.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "15mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      },
+      "additional_source_urls": [
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      ]
     },
     {
       "pharmacy_name": "Stop & Shop Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro?zip=10001",
+      "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
       "prices": {
-        "2.5mg": null,
+        "2.5mg": 1131.06,
         "5mg": null,
-        "7.5mg": null,
-        "10mg": null,
-        "12.5mg": null,
-        "15mg": null
+        "7.5mg": 1131.06,
+        "10mg": 1131.06,
+        "12.5mg": 1131.06,
+        "15mg": 1131.06
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run.",
-      "quote_zip": "10001"
+      "notes": "GoodRx More options cash coupon for one box of four 2.5mg pens at ZIP 10001.",
+      "listing_aliases": [],
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
+        "7.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "10mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "12.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "15mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      },
+      "additional_source_urls": [
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      ]
     },
     {
       "pharmacy_name": "Walgreens Pharmacy",
       "pharmacy_type": "retail_pharmacy",
-      "source": "singlecare",
-      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
       "prices": {
-        "2.5mg": null,
+        "2.5mg": 1197.79,
         "5mg": 1060.73,
-        "7.5mg": null,
-        "10mg": null,
-        "12.5mg": null,
-        "15mg": null
+        "7.5mg": 1197.79,
+        "10mg": 1197.79,
+        "12.5mg": 1197.79,
+        "15mg": 1197.79
       },
-      "notes": "Standard coupon without signup bonus, four 5mg/0.5mL pens, ZIP 10001.",
-      "price_kind": "self_pay_coupon",
-      "quote_zip": "10001"
+      "notes": "GoodRx More options cash coupon for one box of four 2.5mg pens at ZIP 10001. 5mg: SingleCare four-pen coupon without signup/member bonus.",
+      "listing_aliases": [],
+      "alternate_quotes": [
+        {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+          "prices": {
+            "5mg": 1060.73
+          },
+          "notes": "SingleCare ZIP 10001 coupon quote, before signup or membership bonuses when separately stated."
+        }
+      ],
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
+        "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+        "7.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "10mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "12.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "15mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      },
+      "additional_source_urls": [
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      ]
     },
     {
       "pharmacy_name": "Walmart Pharmacy",
       "pharmacy_type": "retail_pharmacy",
-      "source": "singlecare",
-      "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/mounjaro?zip_code=10001",
       "prices": {
-        "2.5mg": null,
+        "2.5mg": 1160.13,
         "5mg": 1072.84,
-        "7.5mg": null,
-        "10mg": null,
-        "12.5mg": null,
-        "15mg": null
+        "7.5mg": 1160.13,
+        "10mg": 1160.13,
+        "12.5mg": 1160.13,
+        "15mg": 1160.13
       },
-      "notes": "Standard coupon without signup bonus, four 5mg/0.5mL pens, ZIP 10001.",
-      "price_kind": "self_pay_coupon",
-      "quote_zip": "10001"
+      "notes": "GoodRx More options cash coupon for one box of four 2.5mg pens at ZIP 10001. 5mg: SingleCare four-pen coupon without signup/member bonus.",
+      "listing_aliases": [],
+      "alternate_quotes": [
+        {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+          "prices": {
+            "5mg": 1072.84
+          },
+          "notes": "SingleCare ZIP 10001 coupon quote, before signup or membership bonuses when separately stated."
+        }
+      ],
+      "price_sources": {
+        "2.5mg": "https://www.goodrx.com/mounjaro?zip_code=10001",
+        "5mg": "https://www.singlecare.com/prescription/mounjaro?zipCode=10001",
+        "7.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "10mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "12.5mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "15mg": "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      },
+      "additional_source_urls": [
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-7.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-10mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-12.5mg-0.5ml&quantity=1&zip_code=10001",
+        "https://www.goodrx.com/mounjaro?form=carton&dosage=4-pens-of-15mg-0.5ml&quantity=1&zip_code=10001"
+      ]
     },
     {
       "pharmacy_name": "WeightWatchers Clinic",
@@ -664,15 +855,15 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dose-specific quote verified for this provider in this run."
+      "notes": "No eligible dose-specific public price was verified in this run."
     }
   ],
   "summary": {
     "2.5mg": {
       "min": 499,
-      "max": 1349,
-      "avg": 1015.33,
-      "count": 3
+      "max": 1386.42,
+      "avg": 1134.84,
+      "count": 12
     },
     "5mg": {
       "min": 499,
@@ -682,27 +873,27 @@
     },
     "7.5mg": {
       "min": 499,
-      "max": 1198,
-      "avg": 848.5,
-      "count": 2
+      "max": 1386.42,
+      "avg": 1121.98,
+      "count": 11
     },
     "10mg": {
       "min": 499,
-      "max": 1198,
-      "avg": 848.5,
-      "count": 2
+      "max": 1386.42,
+      "avg": 1120.5,
+      "count": 11
     },
     "12.5mg": {
       "min": 499,
-      "max": 1198,
-      "avg": 848.5,
-      "count": 2
+      "max": 1386.42,
+      "avg": 1115.28,
+      "count": 11
     },
     "15mg": {
       "min": 499,
-      "max": 1198,
-      "avg": 848.5,
-      "count": 2
+      "max": 1386.42,
+      "avg": 1115.28,
+      "count": 11
     }
   }
 }
