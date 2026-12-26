@@ -9,145 +9,404 @@
     "1mg",
     "2mg"
   ],
-  "last_updated": "2026-12-25T07:03:18+04:00",
+  "last_updated": "2026-12-26T07:04:49+04:00",
   "reference_zip": "10001",
   "currency": "USD",
   "pharmacies": [
     {
-      "pharmacy_name": "79th Street Pharmacy",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "retail_pharmacy",
-      "source_url": "https://www.79thstreetpharmacy.com/pricing/wegovy-ozempic",
-      "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": 349,
-        "2mg": 499
-      },
-      "notes": "NYC pharmacy; manufacturer savings apply. Eligible new patients: $199 at 0.25mg or 0.5mg for the first two monthly fills through December 31, 2026.",
-      "verification_status": "verified_quote",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
-      }
-    },
-    {
       "pharmacy_name": "Acme Markets Pharmacy",
       "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?dosage=1-prefilled-2mg-pen-of-2mg-3ml&form=carton&label_override=ozempic&quantity=1&zip_code=10001",
+      "source": "singlecare",
+      "source_url": "https://www.singlecare.com/prescription/ozempic",
       "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
+        "0.25mg": 931.79,
+        "0.5mg": 931.79,
         "1mg": null,
         "2mg": null
       },
-      "notes": "ZIP 10001. Ongoing price from offer terms for the cartoned product shown. Eligible new patients: $199 at 0.25mg or 0.5mg for the first two monthly fills through December 31, 2026.",
-      "verification_status": "verified_quote",
-      "quote_zip": "10001",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
+      "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+      "price_details": {
+        "0.25mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        },
+        "0.5mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        }
       }
     },
     {
       "pharmacy_name": "Amazon Pharmacy",
       "pharmacy_type": "online_pharmacy",
       "source": "online_pharmacy",
-      "source_url": "https://pharmacy.amazon.com",
+      "source_url": "https://www.amazon.com/weight-loss-injections/s?k=weight+loss+injections",
       "prices": {
         "0.25mg": null,
         "0.5mg": null,
         "1mg": null,
-        "2mg": null
+        "2mg": 1001
       },
-      "notes": "No verifiable dose-specific cash quote for the requested injection in retrieved product pages.",
-      "verification_status": "no_dose_specific_quote"
+      "notes": "28-day supply. Prime member quote.",
+      "price_details": {
+        "2mg": {
+          "source": "online_pharmacy",
+          "source_url": "https://www.amazon.com/weight-loss-injections/s?k=weight+loss+injections",
+          "notes": "28-day supply. Prime member quote.",
+          "reference_zip": null
+        }
+      }
     },
     {
-      "pharmacy_name": "CVS Pharmacy",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?dosage=1-prefilled-2mg-pen-of-2mg-3ml&form=carton&label_override=ozempic&quantity=1&zip_code=10001",
+      "pharmacy_name": "Capsule Pharmacy",
+      "pharmacy_type": "online_pharmacy",
+      "source": "singlecare",
+      "source_url": "https://www.singlecare.com/prescription/ozempic",
       "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
+        "0.25mg": 938.87,
+        "0.5mg": 938.87,
         "1mg": null,
         "2mg": null
       },
-      "notes": "ZIP 10001. Ongoing price from offer terms for the cartoned product shown. Eligible new patients: $199 at 0.25mg or 0.5mg for the first two monthly fills through December 31, 2026.",
-      "verification_status": "verified_quote",
-      "quote_zip": "10001",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
+      "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+      "price_details": {
+        "0.25mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        },
+        "0.5mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        }
       }
     },
     {
       "pharmacy_name": "Costco",
       "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?dosage=1-prefilled-2mg-pen-of-2mg-3ml&form=carton&label_override=ozempic&quantity=1&zip_code=10001",
+      "source": "singlecare",
+      "source_url": "https://www.singlecare.com/prescription/ozempic",
       "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
+        "0.25mg": 940.12,
+        "0.5mg": 940.12,
         "1mg": null,
         "2mg": null
       },
-      "notes": "ZIP 10001. Ongoing price from offer terms for the cartoned product shown. Eligible new patients: $199 at 0.25mg or 0.5mg for the first two monthly fills through December 31, 2026.",
-      "verification_status": "verified_quote",
-      "quote_zip": "10001",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
+      "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+      "price_details": {
+        "0.25mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        },
+        "0.5mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        }
+      }
+    },
+    {
+      "pharmacy_name": "CVS Pharmacy",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "singlecare",
+      "source_url": "https://www.singlecare.com/prescription/ozempic",
+      "prices": {
+        "0.25mg": 948.11,
+        "0.5mg": 948.11,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+      "price_details": {
+        "0.25mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        },
+        "0.5mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        }
       }
     },
     {
       "pharmacy_name": "Duane Reade",
       "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?dosage=1-prefilled-2mg-pen-of-2mg-3ml&form=carton&label_override=ozempic&quantity=1&zip_code=10001",
+      "source": "singlecare",
+      "source_url": "https://www.singlecare.com/prescription/ozempic",
       "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
+        "0.25mg": 968.14,
+        "0.5mg": 968.14,
         "1mg": null,
         "2mg": null
       },
-      "notes": "ZIP 10001. Ongoing price from offer terms for the cartoned product shown. Eligible new patients: $199 at 0.25mg or 0.5mg for the first two monthly fills through December 31, 2026.",
-      "verification_status": "verified_quote",
-      "quote_zip": "10001",
-      "introductory_prices": {
+      "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+      "price_details": {
+        "0.25mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        },
+        "0.5mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        }
+      }
+    },
+    {
+      "pharmacy_name": "NovoCare Pharmacy",
+      "pharmacy_type": "manufacturer_direct",
+      "source": "manufacturer_direct",
+      "source_url": "https://www.ozempic.com/savings-and-resources/save-on-ozempic.html",
+      "prices": {
         "0.25mg": 199,
-        "0.5mg": 199
+        "0.5mg": 199,
+        "1mg": 349,
+        "2mg": 499
+      },
+      "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses.",
+      "price_details": {
+        "0.25mg": {
+          "source": "manufacturer_direct",
+          "source_url": "https://www.ozempic.com/savings-and-resources/save-on-ozempic.html",
+          "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses.",
+          "reference_zip": null
+        },
+        "0.5mg": {
+          "source": "manufacturer_direct",
+          "source_url": "https://www.ozempic.com/savings-and-resources/save-on-ozempic.html",
+          "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses.",
+          "reference_zip": null
+        },
+        "1mg": {
+          "source": "manufacturer_direct",
+          "source_url": "https://www.ozempic.com/savings-and-resources/save-on-ozempic.html",
+          "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses.",
+          "reference_zip": null
+        },
+        "2mg": {
+          "source": "manufacturer_direct",
+          "source_url": "https://www.ozempic.com/savings-and-resources/save-on-ozempic.html",
+          "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses.",
+          "reference_zip": null
+        }
+      }
+    },
+    {
+      "pharmacy_name": "Sesame Care",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://sesamecare.com/service/online-weight-loss-program",
+      "prices": {
+        "0.25mg": 199,
+        "0.5mg": 199,
+        "1mg": 349,
+        "2mg": 499
+      },
+      "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses. Separate subscription: $69/mo with an annual commitment or $99 month-to-month; NY lab fees may be extra.",
+      "price_details": {
+        "0.25mg": {
+          "source": "telehealth",
+          "source_url": "https://sesamecare.com/service/online-weight-loss-program",
+          "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses. Separate subscription: $69/mo with an annual commitment or $99 month-to-month; NY lab fees may be extra.",
+          "reference_zip": null
+        },
+        "0.5mg": {
+          "source": "telehealth",
+          "source_url": "https://sesamecare.com/service/online-weight-loss-program",
+          "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses. Separate subscription: $69/mo with an annual commitment or $99 month-to-month; NY lab fees may be extra.",
+          "reference_zip": null
+        },
+        "1mg": {
+          "source": "telehealth",
+          "source_url": "https://sesamecare.com/service/online-weight-loss-program",
+          "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses. Separate subscription: $69/mo with an annual commitment or $99 month-to-month; NY lab fees may be extra.",
+          "reference_zip": null
+        },
+        "2mg": {
+          "source": "telehealth",
+          "source_url": "https://sesamecare.com/service/online-weight-loss-program",
+          "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses. Separate subscription: $69/mo with an annual commitment or $99 month-to-month; NY lab fees may be extra.",
+          "reference_zip": null
+        }
+      }
+    },
+    {
+      "pharmacy_name": "ShopRite",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "singlecare",
+      "source_url": "https://www.singlecare.com/prescription/ozempic",
+      "prices": {
+        "0.25mg": 925.21,
+        "0.5mg": 925.21,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+      "price_details": {
+        "0.25mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        },
+        "0.5mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        }
+      }
+    },
+    {
+      "pharmacy_name": "Stop & Shop",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "singlecare",
+      "source_url": "https://www.singlecare.com/prescription/ozempic",
+      "prices": {
+        "0.25mg": 1056,
+        "0.5mg": 1056,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+      "price_details": {
+        "0.25mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        },
+        "0.5mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        }
+      }
+    },
+    {
+      "pharmacy_name": "TrumpRx",
+      "pharmacy_type": "discount_platform",
+      "source": "manufacturer_direct",
+      "source_url": "https://trumprx.gov/p/ozempic",
+      "prices": {
+        "0.25mg": 199,
+        "0.5mg": 199,
+        "1mg": 349,
+        "2mg": 499
+      },
+      "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses. Coupon channel; not a dispensing pharmacy.",
+      "price_details": {
+        "0.25mg": {
+          "source": "manufacturer_direct",
+          "source_url": "https://trumprx.gov/p/ozempic",
+          "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses. Coupon channel; not a dispensing pharmacy.",
+          "reference_zip": null
+        },
+        "0.5mg": {
+          "source": "manufacturer_direct",
+          "source_url": "https://trumprx.gov/p/ozempic",
+          "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses. Coupon channel; not a dispensing pharmacy.",
+          "reference_zip": null
+        },
+        "1mg": {
+          "source": "manufacturer_direct",
+          "source_url": "https://trumprx.gov/p/ozempic",
+          "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses. Coupon channel; not a dispensing pharmacy.",
+          "reference_zip": null
+        },
+        "2mg": {
+          "source": "manufacturer_direct",
+          "source_url": "https://trumprx.gov/p/ozempic",
+          "notes": "Eligible new patients: $199 for first two monthly fills of 0.25mg or 0.5mg through December 31, 2026, then $349 at those doses. Coupon channel; not a dispensing pharmacy.",
+          "reference_zip": null
+        }
+      }
+    },
+    {
+      "pharmacy_name": "Walgreens",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "singlecare",
+      "source_url": "https://www.singlecare.com/prescription/ozempic",
+      "prices": {
+        "0.25mg": 968.14,
+        "0.5mg": 968.14,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+      "price_details": {
+        "0.25mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        },
+        "0.5mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        }
+      }
+    },
+    {
+      "pharmacy_name": "Walmart",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "singlecare",
+      "source_url": "https://www.singlecare.com/prescription/ozempic",
+      "prices": {
+        "0.25mg": 930.39,
+        "0.5mg": 930.39,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+      "price_details": {
+        "0.25mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        },
+        "0.5mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/ozempic",
+          "notes": "Coupon for one 3 mL starter pen (labeled for either listed dose); one-carton quote, not an estimate of drug used in 28 days.",
+          "reference_zip": "10001"
+        }
       }
     },
     {
       "pharmacy_name": "HealthWarehouse",
       "pharmacy_type": "online_pharmacy",
       "source": "online_pharmacy",
-      "source_url": "https://www.healthwarehouse.com/search/OZEMPIC",
+      "source_url": "https://www.healthwarehouse.com/search/ozempic",
       "prices": {
-        "0.25mg": 1111,
-        "0.5mg": 1111,
-        "1mg": 1111,
-        "2mg": 1111
-      },
-      "notes": "Published cash package price; one Ozempic pen or four single-dose pens for Mounjaro and Wegovy, as applicable.",
-      "verification_status": "verified_quote"
-    },
-    {
-      "pharmacy_name": "Honeybee Health",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://honeybeehealth.com/drugs/details/ozempic/novo-nordisk",
-      "prices": {
-        "0.25mg": 1199,
-        "0.5mg": 1199,
+        "0.25mg": null,
+        "0.5mg": null,
         "1mg": null,
         "2mg": null
       },
-      "notes": "Cash price for selected package shown publicly; other strengths not priced.",
-      "verification_status": "verified_quote"
+      "notes": "Dose-specific checkout price unavailable from retrieved page.",
+      "price_details": {}
     },
     {
       "pharmacy_name": "Lemonaid Health",
@@ -160,149 +419,35 @@
         "1mg": null,
         "2mg": null
       },
-      "notes": "$49 monthly membership after the first month; drug strength not stated.",
-      "verification_status": "no_dose_specific_quote",
-      "advertised_monthly_price_unassigned": 1199
-    },
-    {
-      "pharmacy_name": "NovoCare Pharmacy",
-      "pharmacy_type": "manufacturer_direct",
-      "source": "manufacturer_direct",
-      "source_url": "https://www.ozempic.com/savings-and-resources/save-on-ozempic.html",
-      "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": 349,
-        "2mg": 499
-      },
-      "notes": "Eligible new patients: $199 at 0.25mg or 0.5mg for the first two monthly fills through December 31, 2026.",
-      "verification_status": "verified_quote",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
-      }
-    },
-    {
-      "pharmacy_name": "Sam’s Club",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?dosage=1-prefilled-2mg-pen-of-2mg-3ml&form=carton&label_override=ozempic&quantity=1&zip_code=10001",
-      "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "ZIP 10001. Ongoing price from offer terms for the cartoned product shown. Eligible new patients: $199 at 0.25mg or 0.5mg for the first two monthly fills through December 31, 2026.",
-      "verification_status": "verified_quote",
-      "quote_zip": "10001",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
-      }
-    },
-    {
-      "pharmacy_name": "ShopRite",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?dosage=1-prefilled-2mg-pen-of-2mg-3ml&form=carton&label_override=ozempic&quantity=1&zip_code=10001",
-      "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "ZIP 10001. Ongoing price from offer terms for the cartoned product shown. Eligible new patients: $199 at 0.25mg or 0.5mg for the first two monthly fills through December 31, 2026.",
-      "verification_status": "verified_quote",
-      "quote_zip": "10001",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
-      }
-    },
-    {
-      "pharmacy_name": "Stop & Shop",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?dosage=1-prefilled-2mg-pen-of-2mg-3ml&form=carton&label_override=ozempic&quantity=1&zip_code=10001",
-      "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "ZIP 10001. Ongoing price from offer terms for the cartoned product shown. Eligible new patients: $199 at 0.25mg or 0.5mg for the first two monthly fills through December 31, 2026.",
-      "verification_status": "verified_quote",
-      "quote_zip": "10001",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
-      }
-    },
-    {
-      "pharmacy_name": "Walgreens",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?dosage=1-prefilled-2mg-pen-of-2mg-3ml&form=carton&label_override=ozempic&quantity=1&zip_code=10001",
-      "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "ZIP 10001. Ongoing price from offer terms for the cartoned product shown. Eligible new patients: $199 at 0.25mg or 0.5mg for the first two monthly fills through December 31, 2026.",
-      "verification_status": "verified_quote",
-      "quote_zip": "10001",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
-      }
-    },
-    {
-      "pharmacy_name": "Walmart",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?dosage=1-prefilled-2mg-pen-of-2mg-3ml&form=carton&label_override=ozempic&quantity=1&zip_code=10001",
-      "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "ZIP 10001. Ongoing price from offer terms for the cartoned product shown. Eligible new patients: $199 at 0.25mg or 0.5mg for the first two monthly fills through December 31, 2026.",
-      "verification_status": "verified_quote",
-      "quote_zip": "10001",
-      "introductory_prices": {
-        "0.25mg": 199,
-        "0.5mg": 199
-      }
+      "notes": "Separate $49/month membership after first month; brand monthly price published without dosage and excluded from dose statistics.",
+      "price_details": {}
     }
   ],
   "total_pharmacies": 15,
   "priced_pharmacies": 13,
   "summary": {
     "0.25mg": {
-      "min": 349,
-      "max": 1199,
-      "avg": 473,
-      "count": 13
+      "min": 199,
+      "max": 1056,
+      "avg": 803.66,
+      "count": 10
     },
     "0.5mg": {
-      "min": 349,
-      "max": 1199,
-      "avg": 473,
-      "count": 13
+      "min": 199,
+      "max": 1056,
+      "avg": 803.66,
+      "count": 10
     },
     "1mg": {
       "min": 349,
-      "max": 1111,
-      "avg": 603,
-      "count": 3
+      "max": 349,
+      "avg": 349.0,
+      "count": 2
     },
     "2mg": {
       "min": 499,
-      "max": 1111,
-      "avg": 703,
+      "max": 1001,
+      "avg": 666.33,
       "count": 3
     }
   }
