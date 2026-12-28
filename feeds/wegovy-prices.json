@@ -10,7 +10,7 @@
     "1.7mg",
     "2.4mg"
   ],
-  "last_updated": "2026-12-27T07:04:33+04:00",
+  "last_updated": "2026-12-28T07:04:56+04:00",
   "reference_zip": "10001",
   "currency": "USD",
   "pharmacies": [
@@ -19,55 +19,365 @@
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
       "source_url": "https://www.goodrx.com/wegovy",
+      "observed_at": "2026-12-28T07:04:56+04:00",
       "prices": {
-        "0.25mg": 199,
-        "0.5mg": null,
+        "0.25mg": null,
+        "0.5mg": 199,
         "1mg": null,
         "1.7mg": null,
         "2.4mg": null
       },
-      "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-      "price_details": {
-        "0.25mg": {
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/wegovy",
-          "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": "10001"
-        }
-      }
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply. Selected four-pen 0.5mg carton; other strengths not checked at pharmacy level.",
+      "verification_status": "verified_quote",
+      "quote_zip": "10001"
     },
     {
       "pharmacy_name": "Amazon Pharmacy",
       "pharmacy_type": "online_pharmacy",
       "source": "online_pharmacy",
-      "source_url": "https://pharmacy.amazon.com/Wegovy-Brand-for-Semaglutide-Auto-Injector/dp/B09C947KVF",
+      "source_url": "https://glpcompare.co/providers/compare/costco-vs-amazon-pharmacy",
+      "observed_at": "2026-12-28T07:04:56+04:00",
       "prices": {
-        "0.25mg": 199,
+        "0.25mg": null,
         "0.5mg": null,
-        "1mg": 349,
+        "1mg": null,
         "1.7mg": null,
         "2.4mg": 349
       },
-      "notes": "28-day supply with eligible manufacturer cash coupon. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-      "price_details": {
-        "0.25mg": {
-          "source": "online_pharmacy",
-          "source_url": "https://pharmacy.amazon.com/Wegovy-Brand-for-Semaglutide-Auto-Injector/dp/B09C947KVF",
-          "notes": "28-day supply with eligible manufacturer cash coupon. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": null
-        },
-        "1mg": {
-          "source": "online_pharmacy",
-          "source_url": "https://www.amazon.com/wegovy/s?k=wegovy",
-          "notes": "28-day supply with eligible manufacturer cash coupon. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": null
-        },
-        "2.4mg": {
-          "source": "online_pharmacy",
-          "source_url": "https://www.amazon.com/s?i=amazon-pharmacy&k=wegovy",
-          "notes": "28-day supply with eligible manufacturer cash coupon. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": null
-        }
+      "notes": "Secondary comparison quotes the 2.4mg 28-day eligible coupon price checked Dec 23; no other exact strength accepted here.",
+      "verification_status": "verified_quote",
+      "verification_basis": "secondary_quote"
+    },
+    {
+      "pharmacy_name": "Costco",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "retail_pharmacy",
+      "source_url": "https://rx.costco.com/member-value-pricing",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": 199,
+        "0.5mg": 199,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      },
+      "notes": "Costco Member Value Pricing; shipping and handling not included. Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply.",
+      "verification_status": "verified_quote",
+      "ongoing_prices": {
+        "0.25mg": 349,
+        "0.5mg": 349,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      }
+    },
+    {
+      "pharmacy_name": "CVS Pharmacy",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/wegovy",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": 199,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
+      },
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply. Selected four-pen 0.5mg carton; other strengths not checked at pharmacy level.",
+      "verification_status": "verified_quote",
+      "quote_zip": "10001"
+    },
+    {
+      "pharmacy_name": "Duane Reade",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/wegovy",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": 199,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
+      },
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply. Selected four-pen 0.5mg carton; other strengths not checked at pharmacy level.",
+      "verification_status": "verified_quote",
+      "quote_zip": "10001"
+    },
+    {
+      "pharmacy_name": "GoodRx Care",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.goodrx.com/care/services/glp-1-weight-loss/wegovy-online",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": 199,
+        "0.5mg": 199,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      },
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply. Separate $39/month telehealth fee; subsequent standard doses $349.",
+      "verification_status": "verified_quote",
+      "ongoing_prices": {
+        "0.25mg": 349,
+        "0.5mg": 349,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      }
+    },
+    {
+      "pharmacy_name": "HealthWarehouse",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.healthwarehouse.com/search/WEGOVY",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": 1440,
+        "0.5mg": 1500,
+        "1mg": 1440,
+        "1.7mg": 1440,
+        "2.4mg": 1440
+      },
+      "notes": "Advertised catalog price for one monthly package; listed as prices as low as.",
+      "verification_status": "verified_quote"
+    },
+    {
+      "pharmacy_name": "Noom Med",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.noom.com/weight-loss-medication/wegovy-pen",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": 199,
+        "0.5mg": 199,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      },
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply. Separate care $29 first month, then as low as $39/month with annual prepayment.",
+      "verification_status": "verified_quote",
+      "ongoing_prices": {
+        "0.25mg": 349,
+        "0.5mg": 349,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      }
+    },
+    {
+      "pharmacy_name": "NovoCare Pharmacy",
+      "pharmacy_type": "manufacturer_direct",
+      "source": "manufacturer_direct",
+      "source_url": "https://www.wegovy.com/obesity/what-to-pay-for-wegovy.html",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": 199,
+        "0.5mg": 199,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      },
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply.",
+      "verification_status": "verified_quote",
+      "ongoing_prices": {
+        "0.25mg": 349,
+        "0.5mg": 349,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      }
+    },
+    {
+      "pharmacy_name": "Ro",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://healthfineprint.com/weight-loss/wegovy/cost",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": 199,
+        "0.5mg": 199,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      },
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply. Secondary source quotes the Ro price schedule. Separate membership $39 first month then $149 month-to-month; prepaid plans from $74/month.",
+      "verification_status": "verified_quote",
+      "membership_source_url": "http://ro.co/weight-loss/pricing",
+      "verification_basis": "secondary_quote",
+      "ongoing_prices": {
+        "0.25mg": 349,
+        "0.5mg": 349,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      }
+    },
+    {
+      "pharmacy_name": "Sam’s Club",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/wegovy",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": 199,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
+      },
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply. Selected four-pen 0.5mg carton; other strengths not checked at pharmacy level.",
+      "verification_status": "verified_quote",
+      "quote_zip": "10001"
+    },
+    {
+      "pharmacy_name": "Sesame Care",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://sesamecare.com/medication/wegovy",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": 199,
+        "0.5mg": 199,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      },
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply. Separate care starts at $69/month with annual commitment; individual provider rates may be higher.",
+      "verification_status": "verified_quote",
+      "ongoing_prices": {
+        "0.25mg": 349,
+        "0.5mg": 349,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      }
+    },
+    {
+      "pharmacy_name": "ShopRite",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/wegovy",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": 199,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
+      },
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply. Selected four-pen 0.5mg carton; other strengths not checked at pharmacy level.",
+      "verification_status": "verified_quote",
+      "quote_zip": "10001"
+    },
+    {
+      "pharmacy_name": "Stop n Shop",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/wegovy",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": 199,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
+      },
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply. Selected four-pen 0.5mg carton; other strengths not checked at pharmacy level.",
+      "verification_status": "verified_quote",
+      "quote_zip": "10001"
+    },
+    {
+      "pharmacy_name": "Target (CVS)",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/wegovy",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": 199,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
+      },
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply. Selected four-pen 0.5mg carton; other strengths not checked at pharmacy level.",
+      "verification_status": "verified_quote",
+      "quote_zip": "10001"
+    },
+    {
+      "pharmacy_name": "Walgreens",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/wegovy",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": 199,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
+      },
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply. Selected four-pen 0.5mg carton; other strengths not checked at pharmacy level.",
+      "verification_status": "verified_quote",
+      "quote_zip": "10001"
+    },
+    {
+      "pharmacy_name": "Walgreens Specialty Pharmacy",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/wegovy",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": 199,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
+      },
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply. Selected four-pen 0.5mg carton; other strengths not checked at pharmacy level.",
+      "verification_status": "verified_quote",
+      "quote_zip": "10001"
+    },
+    {
+      "pharmacy_name": "Walmart",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/wegovy",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": 199,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
+      },
+      "notes": "Eligible new self-pay patients: $199 on 0.25mg and 0.5mg, first two qualifying fills through 2026-12-31; terms apply. Selected four-pen 0.5mg carton; other strengths not checked at pharmacy level.",
+      "verification_status": "verified_quote",
+      "quote_zip": "10001"
+    },
+    {
+      "pharmacy_name": "WeightWatchers Clinic",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
+      "observed_at": "2026-12-28T07:04:56+04:00",
+      "prices": {
+        "0.25mg": 199,
+        "0.5mg": 199,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      },
+      "notes": "CenterWell fulfillment; eligible starter offer through Dec 31 requires order by Dec 31 and shipment by Jan 31. Separate Med+ $25/month first three months then $74/month on a 12-month commitment. Optional medication prepayment offers are not used in summary.",
+      "verification_status": "verified_quote",
+      "ongoing_prices": {
+        "0.25mg": 349,
+        "0.5mg": 349,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
       }
     },
     {
@@ -76,273 +386,31 @@
       "source": "online_pharmacy",
       "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
       "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
-      },
-      "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Fulfillment pricing as published by WeightWatchers; this is the same dispensing pathway, not evidence of an independent offer through CenterWell.",
-      "price_details": {
-        "0.25mg": {
-          "source": "online_pharmacy",
-          "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Fulfillment pricing as published by WeightWatchers; this is the same dispensing pathway, not evidence of an independent offer through CenterWell.",
-          "reference_zip": null
-        },
-        "0.5mg": {
-          "source": "online_pharmacy",
-          "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Fulfillment pricing as published by WeightWatchers; this is the same dispensing pathway, not evidence of an independent offer through CenterWell.",
-          "reference_zip": null
-        },
-        "1mg": {
-          "source": "online_pharmacy",
-          "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Fulfillment pricing as published by WeightWatchers; this is the same dispensing pathway, not evidence of an independent offer through CenterWell.",
-          "reference_zip": null
-        },
-        "1.7mg": {
-          "source": "online_pharmacy",
-          "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Fulfillment pricing as published by WeightWatchers; this is the same dispensing pathway, not evidence of an independent offer through CenterWell.",
-          "reference_zip": null
-        },
-        "2.4mg": {
-          "source": "online_pharmacy",
-          "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Fulfillment pricing as published by WeightWatchers; this is the same dispensing pathway, not evidence of an independent offer through CenterWell.",
-          "reference_zip": null
-        }
-      }
-    },
-    {
-      "pharmacy_name": "Costco",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "retail_pharmacy",
-      "source_url": "https://rx.costco.com/member-value-pricing",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
-      },
-      "notes": "Costco member pricing. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-      "price_details": {
-        "0.25mg": {
-          "source": "retail_pharmacy",
-          "source_url": "https://rx.costco.com/member-value-pricing",
-          "notes": "Costco member pricing. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": null
-        },
-        "0.5mg": {
-          "source": "retail_pharmacy",
-          "source_url": "https://rx.costco.com/member-value-pricing",
-          "notes": "Costco member pricing. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": null
-        },
-        "1mg": {
-          "source": "retail_pharmacy",
-          "source_url": "https://rx.costco.com/member-value-pricing",
-          "notes": "Costco member pricing. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": null
-        },
-        "1.7mg": {
-          "source": "retail_pharmacy",
-          "source_url": "https://rx.costco.com/member-value-pricing",
-          "notes": "Costco member pricing. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": null
-        },
-        "2.4mg": {
-          "source": "retail_pharmacy",
-          "source_url": "https://rx.costco.com/member-value-pricing",
-          "notes": "Costco member pricing. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": null
-        }
-      }
-    },
-    {
-      "pharmacy_name": "CVS Pharmacy",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy",
-      "prices": {
-        "0.25mg": 199,
+        "0.25mg": null,
         "0.5mg": null,
         "1mg": null,
         "1.7mg": null,
         "2.4mg": null
       },
-      "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Target (CVS) is folded into this banner.",
-      "price_details": {
-        "0.25mg": {
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/wegovy",
-          "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Target (CVS) is folded into this banner.",
-          "reference_zip": "10001"
-        }
-      }
-    },
-    {
-      "pharmacy_name": "Duane Reade",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
-      },
-      "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-      "price_details": {
-        "0.25mg": {
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/wegovy",
-          "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": "10001"
-        }
-      }
-    },
-    {
-      "pharmacy_name": "GoodRx Care",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://www.goodrx.com/care/services/glp-1-weight-loss/wegovy-online",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
-      },
-      "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate $39/month telehealth fee.",
-      "price_details": {
-        "0.25mg": {
-          "source": "telehealth",
-          "source_url": "https://www.goodrx.com/care/services/glp-1-weight-loss/wegovy-online",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate $39/month telehealth fee.",
-          "reference_zip": null
-        },
-        "0.5mg": {
-          "source": "telehealth",
-          "source_url": "https://www.goodrx.com/care/services/glp-1-weight-loss/wegovy-online",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate $39/month telehealth fee.",
-          "reference_zip": null
-        },
-        "1mg": {
-          "source": "telehealth",
-          "source_url": "https://www.goodrx.com/care/services/glp-1-weight-loss/wegovy-online",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate $39/month telehealth fee.",
-          "reference_zip": null
-        },
-        "1.7mg": {
-          "source": "telehealth",
-          "source_url": "https://www.goodrx.com/care/services/glp-1-weight-loss/wegovy-online",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate $39/month telehealth fee.",
-          "reference_zip": null
-        },
-        "2.4mg": {
-          "source": "telehealth",
-          "source_url": "https://www.goodrx.com/care/services/glp-1-weight-loss/wegovy-online",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate $39/month telehealth fee.",
-          "reference_zip": null
-        }
-      }
-    },
-    {
-      "pharmacy_name": "HealthWarehouse",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://www.healthwarehouse.com/search/wegovy",
-      "prices": {
-        "0.25mg": 1440,
-        "0.5mg": 1500,
-        "1mg": 1440,
-        "1.7mg": 1440,
-        "2.4mg": 1440
-      },
-      "notes": "Published starting prices per four-pen carton.",
-      "price_details": {
-        "0.25mg": {
-          "source": "online_pharmacy",
-          "source_url": "https://www.healthwarehouse.com/search/wegovy",
-          "notes": "Published starting prices per four-pen carton.",
-          "reference_zip": null
-        },
-        "0.5mg": {
-          "source": "online_pharmacy",
-          "source_url": "https://www.healthwarehouse.com/search/wegovy",
-          "notes": "Published starting prices per four-pen carton.",
-          "reference_zip": null
-        },
-        "1mg": {
-          "source": "online_pharmacy",
-          "source_url": "https://www.healthwarehouse.com/search/wegovy",
-          "notes": "Published starting prices per four-pen carton.",
-          "reference_zip": null
-        },
-        "1.7mg": {
-          "source": "online_pharmacy",
-          "source_url": "https://www.healthwarehouse.com/search/wegovy",
-          "notes": "Published starting prices per four-pen carton.",
-          "reference_zip": null
-        },
-        "2.4mg": {
-          "source": "online_pharmacy",
-          "source_url": "https://www.healthwarehouse.com/search/wegovy",
-          "notes": "Published starting prices per four-pen carton.",
-          "reference_zip": null
-        }
-      }
+      "notes": "Tracked provider; no qualifying quote verified in this run. Prior prices were not carried forward.",
+      "verification_status": "not_reverified"
     },
     {
       "pharmacy_name": "Hims & Hers",
       "pharmacy_type": "telehealth",
       "source": "telehealth",
-      "source_url": "https://comparetheshot.com/wegovy-comparison",
+      "source_url": "https://hims.com/weight-loss/pricing",
+      "observed_at": "2026-12-28T07:04:56+04:00",
       "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
       },
-      "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Care+ fee: $39 first month and $149/month thereafter, per https://www.hims.com/weight-loss/pricing.",
-      "price_details": {
-        "0.25mg": {
-          "source": "telehealth",
-          "source_url": "https://comparetheshot.com/wegovy-comparison",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Care+ fee: $39 first month and $149/month thereafter, per https://www.hims.com/weight-loss/pricing.",
-          "reference_zip": null
-        },
-        "0.5mg": {
-          "source": "telehealth",
-          "source_url": "https://comparetheshot.com/wegovy-comparison",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Care+ fee: $39 first month and $149/month thereafter, per https://www.hims.com/weight-loss/pricing.",
-          "reference_zip": null
-        },
-        "1mg": {
-          "source": "telehealth",
-          "source_url": "https://comparetheshot.com/wegovy-comparison",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Care+ fee: $39 first month and $149/month thereafter, per https://www.hims.com/weight-loss/pricing.",
-          "reference_zip": null
-        },
-        "1.7mg": {
-          "source": "telehealth",
-          "source_url": "https://comparetheshot.com/wegovy-comparison",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Care+ fee: $39 first month and $149/month thereafter, per https://www.hims.com/weight-loss/pricing.",
-          "reference_zip": null
-        },
-        "2.4mg": {
-          "source": "telehealth",
-          "source_url": "https://comparetheshot.com/wegovy-comparison",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Care+ fee: $39 first month and $149/month thereafter, per https://www.hims.com/weight-loss/pricing.",
-          "reference_zip": null
-        }
-      }
+      "notes": "Advertised branded pen from $199/month without a dose-specific quote on the captured listing; secondary reporting lists separate care at $39 first month then $149/month.",
+      "verification_status": "unverified_dose_price",
+      "advertised_starting_price": 199
     },
     {
       "pharmacy_name": "LifeMD",
@@ -350,446 +418,55 @@
       "source": "telehealth",
       "source_url": "https://comparetheshot.com/wegovy-comparison",
       "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
-      },
-      "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Comparison source reports $149/month separate membership; $39 first-month fee is reported at https://www.gale.care/tracker/wegovy.",
-      "price_details": {
-        "0.25mg": {
-          "source": "telehealth",
-          "source_url": "https://comparetheshot.com/wegovy-comparison",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Comparison source reports $149/month separate membership; $39 first-month fee is reported at https://www.gale.care/tracker/wegovy.",
-          "reference_zip": null
-        },
-        "0.5mg": {
-          "source": "telehealth",
-          "source_url": "https://comparetheshot.com/wegovy-comparison",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Comparison source reports $149/month separate membership; $39 first-month fee is reported at https://www.gale.care/tracker/wegovy.",
-          "reference_zip": null
-        },
-        "1mg": {
-          "source": "telehealth",
-          "source_url": "https://comparetheshot.com/wegovy-comparison",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Comparison source reports $149/month separate membership; $39 first-month fee is reported at https://www.gale.care/tracker/wegovy.",
-          "reference_zip": null
-        },
-        "1.7mg": {
-          "source": "telehealth",
-          "source_url": "https://comparetheshot.com/wegovy-comparison",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Comparison source reports $149/month separate membership; $39 first-month fee is reported at https://www.gale.care/tracker/wegovy.",
-          "reference_zip": null
-        },
-        "2.4mg": {
-          "source": "telehealth",
-          "source_url": "https://comparetheshot.com/wegovy-comparison",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Comparison source reports $149/month separate membership; $39 first-month fee is reported at https://www.gale.care/tracker/wegovy.",
-          "reference_zip": null
-        }
-      }
-    },
-    {
-      "pharmacy_name": "Noom Med",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://www.noom.com/weight-loss-medication/wegovy-pen",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
-      },
-      "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate care fee: $29 first month, then $39/month with a 12-month commitment; final pricing depends on the plan.",
-      "price_details": {
-        "0.25mg": {
-          "source": "telehealth",
-          "source_url": "https://www.noom.com/weight-loss-medication/wegovy-pen",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate care fee: $29 first month, then $39/month with a 12-month commitment; final pricing depends on the plan.",
-          "reference_zip": null
-        },
-        "0.5mg": {
-          "source": "telehealth",
-          "source_url": "https://www.noom.com/weight-loss-medication/wegovy-pen",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate care fee: $29 first month, then $39/month with a 12-month commitment; final pricing depends on the plan.",
-          "reference_zip": null
-        },
-        "1mg": {
-          "source": "telehealth",
-          "source_url": "https://www.noom.com/weight-loss-medication/wegovy-pen",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate care fee: $29 first month, then $39/month with a 12-month commitment; final pricing depends on the plan.",
-          "reference_zip": null
-        },
-        "1.7mg": {
-          "source": "telehealth",
-          "source_url": "https://www.noom.com/weight-loss-medication/wegovy-pen",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate care fee: $29 first month, then $39/month with a 12-month commitment; final pricing depends on the plan.",
-          "reference_zip": null
-        },
-        "2.4mg": {
-          "source": "telehealth",
-          "source_url": "https://www.noom.com/weight-loss-medication/wegovy-pen",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate care fee: $29 first month, then $39/month with a 12-month commitment; final pricing depends on the plan.",
-          "reference_zip": null
-        }
-      }
-    },
-    {
-      "pharmacy_name": "NovoCare Pharmacy",
-      "pharmacy_type": "manufacturer_direct",
-      "source": "manufacturer_direct",
-      "source_url": "https://www.novocare.com/pharmacy.html",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
-      },
-      "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. One monthly carton.",
-      "price_details": {
-        "0.25mg": {
-          "source": "manufacturer_direct",
-          "source_url": "https://www.novocare.com/pharmacy.html",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. One monthly carton.",
-          "reference_zip": null
-        },
-        "0.5mg": {
-          "source": "manufacturer_direct",
-          "source_url": "https://www.novocare.com/pharmacy.html",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. One monthly carton.",
-          "reference_zip": null
-        },
-        "1mg": {
-          "source": "manufacturer_direct",
-          "source_url": "https://www.novocare.com/pharmacy.html",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. One monthly carton.",
-          "reference_zip": null
-        },
-        "1.7mg": {
-          "source": "manufacturer_direct",
-          "source_url": "https://www.novocare.com/pharmacy.html",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. One monthly carton.",
-          "reference_zip": null
-        },
-        "2.4mg": {
-          "source": "manufacturer_direct",
-          "source_url": "https://www.novocare.com/pharmacy.html",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. One monthly carton.",
-          "reference_zip": null
-        }
-      }
-    },
-    {
-      "pharmacy_name": "Ro",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://glpcompare.co/wegovy-cost-without-insurance",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
-      },
-      "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Ro Body membership: $39 first month, then $149 monthly; prepaid options are available.",
-      "price_details": {
-        "0.25mg": {
-          "source": "telehealth",
-          "source_url": "https://glpcompare.co/wegovy-cost-without-insurance",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Ro Body membership: $39 first month, then $149 monthly; prepaid options are available.",
-          "reference_zip": null
-        },
-        "0.5mg": {
-          "source": "telehealth",
-          "source_url": "https://glpcompare.co/wegovy-cost-without-insurance",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Ro Body membership: $39 first month, then $149 monthly; prepaid options are available.",
-          "reference_zip": null
-        },
-        "1mg": {
-          "source": "telehealth",
-          "source_url": "https://glpcompare.co/wegovy-cost-without-insurance",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Ro Body membership: $39 first month, then $149 monthly; prepaid options are available.",
-          "reference_zip": null
-        },
-        "1.7mg": {
-          "source": "telehealth",
-          "source_url": "https://glpcompare.co/wegovy-cost-without-insurance",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Ro Body membership: $39 first month, then $149 monthly; prepaid options are available.",
-          "reference_zip": null
-        },
-        "2.4mg": {
-          "source": "telehealth",
-          "source_url": "https://glpcompare.co/wegovy-cost-without-insurance",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Ro Body membership: $39 first month, then $149 monthly; prepaid options are available.",
-          "reference_zip": null
-        }
-      }
-    },
-    {
-      "pharmacy_name": "Sam's Club",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy",
-      "prices": {
-        "0.25mg": 199,
+        "0.25mg": null,
         "0.5mg": null,
         "1mg": null,
         "1.7mg": null,
         "2.4mg": null
       },
-      "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-      "price_details": {
-        "0.25mg": {
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/wegovy",
-          "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": "10001"
-        }
-      }
-    },
-    {
-      "pharmacy_name": "Sesame Care",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://sesamecare.com/service/online-weight-loss-program",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
-      },
-      "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate care fee: $99 every 28 days on the monthly plan; annual plan advertised from $69/month.",
-      "price_details": {
-        "0.25mg": {
-          "source": "telehealth",
-          "source_url": "https://sesamecare.com/service/online-weight-loss-program",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate care fee: $99 every 28 days on the monthly plan; annual plan advertised from $69/month.",
-          "reference_zip": null
-        },
-        "0.5mg": {
-          "source": "telehealth",
-          "source_url": "https://sesamecare.com/service/online-weight-loss-program",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate care fee: $99 every 28 days on the monthly plan; annual plan advertised from $69/month.",
-          "reference_zip": null
-        },
-        "1mg": {
-          "source": "telehealth",
-          "source_url": "https://sesamecare.com/service/online-weight-loss-program",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate care fee: $99 every 28 days on the monthly plan; annual plan advertised from $69/month.",
-          "reference_zip": null
-        },
-        "1.7mg": {
-          "source": "telehealth",
-          "source_url": "https://sesamecare.com/service/online-weight-loss-program",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate care fee: $99 every 28 days on the monthly plan; annual plan advertised from $69/month.",
-          "reference_zip": null
-        },
-        "2.4mg": {
-          "source": "telehealth",
-          "source_url": "https://sesamecare.com/service/online-weight-loss-program",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate care fee: $99 every 28 days on the monthly plan; annual plan advertised from $69/month.",
-          "reference_zip": null
-        }
-      }
-    },
-    {
-      "pharmacy_name": "ShopRite",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
-      },
-      "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-      "price_details": {
-        "0.25mg": {
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/wegovy",
-          "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": "10001"
-        }
-      }
-    },
-    {
-      "pharmacy_name": "Stop & Shop",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
-      },
-      "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-      "price_details": {
-        "0.25mg": {
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/wegovy",
-          "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": "10001"
-        }
-      }
-    },
-    {
-      "pharmacy_name": "Walgreens",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
-      },
-      "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-      "price_details": {
-        "0.25mg": {
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/wegovy",
-          "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": "10001"
-        }
-      }
-    },
-    {
-      "pharmacy_name": "Walgreens Specialty Pharmacy",
-      "pharmacy_type": "online_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
-      },
-      "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-      "price_details": {
-        "0.25mg": {
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/wegovy",
-          "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": "10001"
-        }
-      }
-    },
-    {
-      "pharmacy_name": "Walmart",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
-      },
-      "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-      "price_details": {
-        "0.25mg": {
-          "source": "goodrx",
-          "source_url": "https://www.goodrx.com/wegovy",
-          "notes": "Local coupon for the selected starter carton. Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies.",
-          "reference_zip": "10001"
-        }
-      }
-    },
-    {
-      "pharmacy_name": "WeightWatchers Clinic",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
-      },
-      "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Med+ membership: $25/month for first three months, then $74/month with advertised 12-month plan; medication fulfilled through CenterWell.",
-      "price_details": {
-        "0.25mg": {
-          "source": "telehealth",
-          "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Med+ membership: $25/month for first three months, then $74/month with advertised 12-month plan; medication fulfilled through CenterWell.",
-          "reference_zip": null
-        },
-        "0.5mg": {
-          "source": "telehealth",
-          "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Med+ membership: $25/month for first three months, then $74/month with advertised 12-month plan; medication fulfilled through CenterWell.",
-          "reference_zip": null
-        },
-        "1mg": {
-          "source": "telehealth",
-          "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Med+ membership: $25/month for first three months, then $74/month with advertised 12-month plan; medication fulfilled through CenterWell.",
-          "reference_zip": null
-        },
-        "1.7mg": {
-          "source": "telehealth",
-          "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Med+ membership: $25/month for first three months, then $74/month with advertised 12-month plan; medication fulfilled through CenterWell.",
-          "reference_zip": null
-        },
-        "2.4mg": {
-          "source": "telehealth",
-          "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
-          "notes": "Eligible new self-pay patients: $199 for up to two starter fills through 2026-12-31; standard starter price $349. Eligibility applies. Separate Med+ membership: $25/month for first three months, then $74/month with advertised 12-month plan; medication fulfilled through CenterWell.",
-          "reference_zip": null
-        }
-      }
+      "notes": "Tracked provider; no qualifying quote verified in this run. Prior prices were not carried forward.",
+      "verification_status": "not_reverified"
     }
   ],
-  "total_pharmacies": 21,
   "summary": {
     "0.25mg": {
       "min": 199,
       "max": 1440,
-      "avg": 258.1,
-      "count": 21
+      "avg": 354.12,
+      "count": 8
     },
     "0.5mg": {
       "min": 199,
       "max": 1500,
-      "avg": 317.27,
-      "count": 11
+      "avg": 271.28,
+      "count": 18
     },
     "1mg": {
       "min": 349,
       "max": 1440,
-      "avg": 439.92,
-      "count": 12
+      "avg": 485.38,
+      "count": 8
     },
     "1.7mg": {
       "min": 349,
       "max": 1440,
-      "avg": 448.18,
-      "count": 11
+      "avg": 485.38,
+      "count": 8
     },
     "2.4mg": {
       "min": 349,
       "max": 1440,
-      "avg": 439.92,
-      "count": 12
+      "avg": 470.22,
+      "count": 9
     }
   },
-  "reference_prices": {
-    "source": "wac_list",
-    "source_url": "https://www.novopricing.com/wegovy.html",
-    "price": 1349.02,
-    "notes": "Wholesale list price, not a pharmacy cash quote; excluded from summary."
-  }
+  "total_pharmacies": 22,
+  "priced_pharmacies": 19,
+  "reference_prices": [
+    {
+      "source": "wac_list",
+      "source_url": "https://www.novopricing.com/wegovy.html",
+      "price": 1349.02
+    }
+  ]
 }
