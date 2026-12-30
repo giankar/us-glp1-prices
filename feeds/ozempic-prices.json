@@ -3,21 +3,23 @@
   "generic_name": "semaglutide",
   "manufacturer": "Novo Nordisk",
   "indication": "Type 2 Diabetes",
+  "last_updated": "2026-12-30T07:05:26+04:00",
+  "reference_zip": "10001",
+  "currency": "USD",
   "dosages": [
     "0.25mg",
     "0.5mg",
     "1mg",
     "2mg"
   ],
-  "last_updated": "2026-12-29T07:05:32+04:00",
-  "reference_zip": "10001",
-  "currency": "USD",
+  "total_pharmacies": 14,
+  "priced_pharmacies": 13,
   "reference_prices": [
     {
       "source": "wac_list",
-      "source_url": "https://www.novopricing.com/ozempic.html",
       "price": 1027.51,
-      "notes": "List price reference only, excluded from cash statistics."
+      "source_url": "https://www.novopricing.com/ozempic.html?utm",
+      "notes": "List price reference, excluded from summary."
     }
   ],
   "pharmacies": [
@@ -25,145 +27,120 @@
       "pharmacy_name": "Acme Markets Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/ozempic?location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "Eligible new patients only: $199 for the first two qualifying fills of 0.25mg or 0.5mg through 2026-12-31; terms apply. Shared 2mg/3mL starter pen. Pay online.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "zip": "10001",
+      "price_type": "introductory_coupon"
     },
     {
       "pharmacy_name": "Amazon Pharmacy",
       "pharmacy_type": "online_pharmacy",
       "source": "online_pharmacy",
-      "source_url": "https://glpcompare.co/providers/compare/costco-vs-amazon-pharmacy",
+      "source_url": "https://pharmacy.amazon.com/Novo-Nordisk-OZEMPIC-1-MG-DOSE-PEN-INJECTOR-Box-3-Milliliter/dp/B084BW1KST",
       "prices": {
         "0.25mg": null,
         "0.5mg": null,
-        "1mg": null,
+        "1mg": 349,
         "2mg": null
       },
-      "notes": "No qualifying dosage-specific quote recorded this run.",
-      "verification_status": "unverified"
-    },
-    {
-      "pharmacy_name": "Capsule Pharmacy",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://www.singlecare.com/prescription/ozempic/ozempic-coupons",
-      "prices": {
-        "0.25mg": null,
-        "0.5mg": null,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "No qualifying dosage-specific quote recorded this run.",
-      "verification_status": "unverified"
+      "notes": "28 days with eligible manufacturer coupon.",
+      "price_type": "conditional_coupon"
     },
     {
       "pharmacy_name": "Costco",
       "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source": "retail_pharmacy",
+      "source_url": "https://rx.costco.com/member-value-pricing",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
-        "1mg": null,
+        "1mg": 349,
         "2mg": null
       },
-      "notes": "Eligible new patients only: $199 for the first two qualifying fills of 0.25mg or 0.5mg through 2026-12-31; terms apply. Shared 2mg/3mL starter pen.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "Costco Member Value Pricing. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths.",
+      "source_urls": [
+        "https://rx.costco.com/member-value-pricing",
+        "https://rx.costco.com/cmvps?drugIdentifierParam=55614968568&drugNameParam=Ozempic+-+1+MG--DOSE"
+      ]
     },
     {
       "pharmacy_name": "CVS Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/ozempic?location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "Eligible new patients only: $199 for the first two qualifying fills of 0.25mg or 0.5mg through 2026-12-31; terms apply. Shared 2mg/3mL starter pen.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "zip": "10001",
+      "price_type": "introductory_coupon"
     },
     {
       "pharmacy_name": "Duane Reade",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/ozempic?location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "Eligible new patients only: $199 for the first two qualifying fills of 0.25mg or 0.5mg through 2026-12-31; terms apply. Shared 2mg/3mL starter pen.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "zip": "10001",
+      "price_type": "introductory_coupon"
     },
     {
       "pharmacy_name": "HealthWarehouse",
       "pharmacy_type": "online_pharmacy",
       "source": "online_pharmacy",
-      "source_url": "https://www.healthwarehouse.com/ozempic-semaglutide-0-25mg-0-5mg-dose-pen",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.healthwarehouse.com/search/OZEMPIC",
       "prices": {
         "0.25mg": 1111,
         "0.5mg": 1111,
-        "1mg": null,
-        "2mg": null
+        "1mg": 1111,
+        "2mg": 1111
       },
-      "notes": "Indexed seller product page; single box shared starter pen.",
-      "verification_status": "verified_quote",
-      "verification_basis": "indexed_seller_page"
+      "notes": "Public price for one retail carton; Ozempic starter pen is the same package for 0.25mg and 0.5mg.",
+      "price_type": "cash"
     },
     {
       "pharmacy_name": "Lemonaid Health",
       "pharmacy_type": "telehealth",
       "source": "telehealth",
+      "source_url": "https://www.lemonaidhealth.com/services/weight-loss",
       "prices": {
         "0.25mg": null,
         "0.5mg": null,
         "1mg": null,
         "2mg": null
       },
-      "verification_status": "unverified",
-      "source_url": "https://www.lemonaidhealth.com/services/weight-loss",
-      "notes": "Separate membership: first month free, then $49/month. Advertised monthly drug price is not mapped to specific strengths.",
-      "unmapped_monthly_medication_price": 1199
+      "notes": "Advertised branded monthly price $1,199 did not specify an injection dose; $49/mo membership after first month. Not included in dose stats.",
+      "advertised_monthly_price": 1199
     },
     {
       "pharmacy_name": "NovoCare Pharmacy",
       "pharmacy_type": "manufacturer_direct",
       "source": "manufacturer_direct",
-      "source_url": "https://www.ozempic.com/savings-and-resources/save-on-ozempic.html",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.novocare.com/pharmacy.html",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": 349,
         "2mg": 499
       },
-      "notes": "Eligible new patients only: $199 for the first two qualifying fills of 0.25mg or 0.5mg through 2026-12-31; terms apply.",
-      "verification_status": "verified_quote",
-      "verification_basis": "public_page",
-      "ongoing_prices": {
+      "notes": "Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths.",
+      "price_type": "manufacturer_self_pay",
+      "standard_prices": {
         "0.25mg": 349,
         "0.5mg": 349,
         "1mg": 349,
@@ -174,193 +151,116 @@
       "pharmacy_name": "Sam’s Club",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/ozempic?location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "Eligible new patients only: $199 for the first two qualifying fills of 0.25mg or 0.5mg through 2026-12-31; terms apply. Shared 2mg/3mL starter pen.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "zip": "10001",
+      "price_type": "introductory_coupon"
     },
     {
       "pharmacy_name": "Sesame Care",
       "pharmacy_type": "telehealth",
       "source": "telehealth",
-      "source_url": "https://sesamecare.com/medication/wegovy",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://sesamecare.com/service/online-weight-loss-program",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": 349,
         "2mg": 499
       },
-      "notes": "Eligible new patients only: $199 for the first two qualifying fills of 0.25mg or 0.5mg through 2026-12-31; terms apply. Separate membership starts at $69/month with annual subscription.",
-      "verification_status": "verified_quote",
-      "verification_basis": "public_page",
-      "ongoing_prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": 349,
-        "2mg": 499
-      }
+      "notes": "Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Care fee is separate: $69/mo annual plan or $99/mo month-to-month.",
+      "price_type": "manufacturer_self_pay"
     },
     {
       "pharmacy_name": "ShopRite",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/ozempic?location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "Eligible new patients only: $199 for the first two qualifying fills of 0.25mg or 0.5mg through 2026-12-31; terms apply. Shared 2mg/3mL starter pen. Pay online.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "zip": "10001",
+      "price_type": "introductory_coupon"
     },
     {
-      "pharmacy_name": "Stop n Shop",
+      "pharmacy_name": "Stop & Shop",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/ozempic?location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "Eligible new patients only: $199 for the first two qualifying fills of 0.25mg or 0.5mg through 2026-12-31; terms apply. Shared 2mg/3mL starter pen.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
-    },
-    {
-      "pharmacy_name": "Target (CVS)",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "Eligible new patients only: $199 for the first two qualifying fills of 0.25mg or 0.5mg through 2026-12-31; terms apply. Shared 2mg/3mL starter pen.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
-    },
-    {
-      "pharmacy_name": "TrumpRx",
-      "pharmacy_type": "price_program",
-      "source": "retail_pharmacy",
-      "source_url": "https://trumprx.gov/p/ozempic",
-      "observed_at": "2026-12-29T07:05:32+04:00",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": 349,
-        "2mg": 499
-      },
-      "notes": "Eligible new patients only: $199 for the first two qualifying fills of 0.25mg or 0.5mg through 2026-12-31; terms apply. Savings program, not a dispensing pharmacy; excluded from pharmacy counts and summary statistics.",
-      "verification_status": "verified_quote",
-      "verification_basis": "public_page",
-      "ongoing_prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": 349,
-        "2mg": 499
-      },
-      "exclude_from_summary": true
+      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "zip": "10001",
+      "price_type": "introductory_coupon"
     },
     {
       "pharmacy_name": "Walgreens",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/ozempic?location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "Eligible new patients only: $199 for the first two qualifying fills of 0.25mg or 0.5mg through 2026-12-31; terms apply. Shared 2mg/3mL starter pen.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
-    },
-    {
-      "pharmacy_name": "Walgreens Specialty Pharmacy",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
-      },
-      "notes": "Eligible new patients only: $199 for the first two qualifying fills of 0.25mg or 0.5mg through 2026-12-31; terms apply. Shared 2mg/3mL starter pen.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "zip": "10001",
+      "price_type": "introductory_coupon"
     },
     {
       "pharmacy_name": "Walmart",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/ozempic?location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": null,
         "2mg": null
       },
-      "notes": "Eligible new patients only: $199 for the first two qualifying fills of 0.25mg or 0.5mg through 2026-12-31; terms apply. Shared 2mg/3mL starter pen.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "zip": "10001",
+      "price_type": "introductory_coupon"
     }
   ],
-  "total_pharmacies": 18,
-  "priced_pharmacies": 14,
   "summary": {
     "0.25mg": {
       "min": 199,
       "max": 1111,
-      "avg": 264.14,
-      "count": 14
+      "avg": 275,
+      "count": 12
     },
     "0.5mg": {
       "min": 199,
       "max": 1111,
-      "avg": 264.14,
-      "count": 14
+      "avg": 275,
+      "count": 12
     },
     "1mg": {
       "min": 349,
-      "max": 349,
-      "avg": 349.0,
-      "count": 2
+      "max": 1111,
+      "avg": 501.4,
+      "count": 5
     },
     "2mg": {
       "min": 499,
-      "max": 499,
-      "avg": 499.0,
-      "count": 2
+      "max": 1111,
+      "avg": 703,
+      "count": 3
     }
   }
 }

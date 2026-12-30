@@ -3,6 +3,9 @@
   "generic_name": "tirzepatide",
   "manufacturer": "Eli Lilly",
   "indication": "Type 2 Diabetes",
+  "last_updated": "2026-12-30T07:05:26+04:00",
+  "reference_zip": "10001",
+  "currency": "USD",
   "dosages": [
     "2.5mg",
     "5mg",
@@ -11,15 +14,14 @@
     "12.5mg",
     "15mg"
   ],
-  "last_updated": "2026-12-29T07:05:32+04:00",
-  "reference_zip": "10001",
-  "currency": "USD",
+  "total_pharmacies": 14,
+  "priced_pharmacies": 13,
   "reference_prices": [
     {
-      "source": "list_price_reference",
-      "source_url": "https://trumprx.gov/p/mounjaro",
+      "source": "wac_list",
       "price": 1112.16,
-      "notes": "List price reference only, excluded from cash statistics."
+      "source_url": "https://mounjaro.lilly.com/faq",
+      "notes": "List price reference, excluded from summary."
     }
   ],
   "pharmacies": [
@@ -27,8 +29,7 @@
       "pharmacy_name": "Acme Markets Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/mounjaro?location=10001",
       "prices": {
         "2.5mg": 1094.82,
         "5mg": null,
@@ -37,33 +38,48 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "4 single-dose pens. GoodRx without-insurance quote. Pay online.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001 coupon, one four-pen carton; Target (CVS) folded into CVS Pharmacy.",
+      "zip": "10001",
+      "price_type": "coupon"
     },
     {
       "pharmacy_name": "Amazon Pharmacy",
       "pharmacy_type": "online_pharmacy",
       "source": "online_pharmacy",
-      "source_url": "https://pharmacy.amazon.com/MOUNJARO-MG-0-5-PEN-INJ/dp/B0B3MS52T2",
+      "source_url": "https://pharmacy.amazon.com/dp/B0B3MSPJ8V",
       "prices": {
         "2.5mg": null,
-        "5mg": null,
+        "5mg": 499,
         "7.5mg": null,
         "10mg": null,
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dosage-specific quote recorded this run.",
-      "verification_status": "unverified"
+      "notes": "28 days; $499 with manufacturer coupon if eligible; displayed cash retail without coupon $1,123.",
+      "price_type": "conditional_coupon"
+    },
+    {
+      "pharmacy_name": "Capsule Pharmacy",
+      "pharmacy_type": "online_pharmacy",
+      "source": "singlecare",
+      "source_url": "https://www.singlecare.com/prescription/mounjaro",
+      "prices": {
+        "2.5mg": null,
+        "5mg": 1077.75,
+        "7.5mg": null,
+        "10mg": null,
+        "12.5mg": null,
+        "15mg": null
+      },
+      "notes": "ZIP 10001 coupon without signup or member bonus; one four-pen carton.",
+      "zip": "10001",
+      "price_type": "coupon"
     },
     {
       "pharmacy_name": "Costco",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/mounjaro?location=10001",
       "prices": {
         "2.5mg": 1386.42,
         "5mg": null,
@@ -72,17 +88,15 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "4 single-dose pens. GoodRx without-insurance quote.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001 coupon, one four-pen carton; Target (CVS) folded into CVS Pharmacy.",
+      "zip": "10001",
+      "price_type": "coupon"
     },
     {
       "pharmacy_name": "CVS Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/mounjaro?location=10001",
       "prices": {
         "2.5mg": 1150.5,
         "5mg": null,
@@ -91,17 +105,15 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "4 single-dose pens. GoodRx without-insurance quote.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001 coupon, one four-pen carton; Target (CVS) folded into CVS Pharmacy.",
+      "zip": "10001",
+      "price_type": "coupon"
     },
     {
       "pharmacy_name": "Duane Reade",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/mounjaro?location=10001",
       "prices": {
         "2.5mg": 1197.79,
         "5mg": null,
@@ -110,16 +122,31 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "4 single-dose pens. GoodRx without-insurance quote.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001 coupon, one four-pen carton; Target (CVS) folded into CVS Pharmacy.",
+      "zip": "10001",
+      "price_type": "coupon"
     },
     {
       "pharmacy_name": "HealthWarehouse",
       "pharmacy_type": "online_pharmacy",
       "source": "online_pharmacy",
       "source_url": "https://www.healthwarehouse.com/search/MOUNJARO",
+      "prices": {
+        "2.5mg": 1198,
+        "5mg": 1198,
+        "7.5mg": 1198,
+        "10mg": 1198,
+        "12.5mg": 1198,
+        "15mg": 1198
+      },
+      "notes": "Four single-dose pens per carton.",
+      "price_type": "cash"
+    },
+    {
+      "pharmacy_name": "Hims & Hers",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.hims.com/lp/wl-start-wegovy",
       "prices": {
         "2.5mg": null,
         "5mg": null,
@@ -128,34 +155,34 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "No qualifying dosage-specific quote recorded this run.",
-      "verification_status": "unverified"
+      "notes": "Advertised $1,899/mo without specified strength; separate Care+ $39 first month then $149/mo.",
+      "advertised_monthly_price": 1899
     },
     {
       "pharmacy_name": "LillyDirect",
       "pharmacy_type": "manufacturer_direct",
       "source": "manufacturer_direct",
       "source_url": "https://www.lilly.com/lillydirect/mounjaro",
-      "observed_at": "2026-12-29T07:05:32+04:00",
       "prices": {
         "2.5mg": 499,
         "5mg": 499,
-        "7.5mg": null,
-        "10mg": null,
-        "12.5mg": null,
-        "15mg": null
+        "7.5mg": 499,
+        "10mg": 499,
+        "12.5mg": 499,
+        "15mg": 499
       },
-      "notes": "Starting price, not a checkout quote. Consumer page reports $499 for all strengths; HCP page reports $449 for 7.5mg through 15mg. Conflicting doses left null.",
-      "verification_status": "verified_quote",
-      "verification_basis": "indexed_manufacturer_pages",
-      "alternate_source_url": "https://www.lilly.com/lillydirect/hcp/mounjaro-prescribing-page"
+      "notes": "Consumer page advertises starting at $499 at every strength. Lilly’s HCP page quotes starting at $449 for 7.5–15mg; the lower figure was not independently verified at checkout and is not used in the summary.",
+      "source_urls": [
+        "https://www.lilly.com/lillydirect/mounjaro",
+        "https://www.lilly.com/lillydirect/hcp/mounjaro-prescribing-page"
+      ],
+      "price_type": "advertised_starting_self_pay"
     },
     {
       "pharmacy_name": "Sam’s Club",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/mounjaro?location=10001",
       "prices": {
         "2.5mg": 1158.43,
         "5mg": null,
@@ -164,17 +191,15 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "4 single-dose pens. GoodRx without-insurance quote.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001 coupon, one four-pen carton; Target (CVS) folded into CVS Pharmacy.",
+      "zip": "10001",
+      "price_type": "coupon"
     },
     {
       "pharmacy_name": "ShopRite",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/mounjaro?location=10001",
       "prices": {
         "2.5mg": 1095.17,
         "5mg": null,
@@ -183,17 +208,15 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "4 single-dose pens. GoodRx without-insurance quote. Pay online.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001 coupon, one four-pen carton; Target (CVS) folded into CVS Pharmacy.",
+      "zip": "10001",
+      "price_type": "coupon"
     },
     {
-      "pharmacy_name": "Stop n Shop",
+      "pharmacy_name": "Stop & Shop",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/mounjaro?location=10001",
       "prices": {
         "2.5mg": 1131.06,
         "5mg": null,
@@ -202,36 +225,15 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "4 single-dose pens. GoodRx without-insurance quote.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
-    },
-    {
-      "pharmacy_name": "Target (CVS)",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
-      "prices": {
-        "2.5mg": 1150.5,
-        "5mg": null,
-        "7.5mg": null,
-        "10mg": null,
-        "12.5mg": null,
-        "15mg": null
-      },
-      "notes": "4 single-dose pens. GoodRx without-insurance quote.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001 coupon, one four-pen carton; Target (CVS) folded into CVS Pharmacy.",
+      "zip": "10001",
+      "price_type": "coupon"
     },
     {
       "pharmacy_name": "Walgreens",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/mounjaro?location=10001",
       "prices": {
         "2.5mg": 1197.79,
         "5mg": null,
@@ -240,17 +242,15 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "4 single-dose pens. GoodRx without-insurance quote.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001 coupon, one four-pen carton; Target (CVS) folded into CVS Pharmacy.",
+      "zip": "10001",
+      "price_type": "coupon"
     },
     {
       "pharmacy_name": "Walmart",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/mounjaro?zip=10001",
-      "observed_at": "2026-12-29T07:05:32+04:00",
+      "source_url": "https://www.goodrx.com/mounjaro?location=10001",
       "prices": {
         "2.5mg": 1160.13,
         "5mg": null,
@@ -259,50 +259,47 @@
         "12.5mg": null,
         "15mg": null
       },
-      "notes": "4 single-dose pens. GoodRx without-insurance quote.",
-      "verification_status": "verified_quote",
-      "verification_basis": "browser_coupon_table",
-      "quote_zip": "10001"
+      "notes": "ZIP 10001 coupon, one four-pen carton; Target (CVS) folded into CVS Pharmacy.",
+      "zip": "10001",
+      "price_type": "coupon"
     }
   ],
-  "total_pharmacies": 13,
-  "priced_pharmacies": 11,
   "summary": {
     "2.5mg": {
       "min": 499,
       "max": 1386.42,
-      "avg": 1111.06,
+      "avg": 1115.37,
       "count": 11
     },
     "5mg": {
       "min": 499,
-      "max": 499,
-      "avg": 499.0,
-      "count": 1
+      "max": 1198,
+      "avg": 818.44,
+      "count": 4
     },
     "7.5mg": {
-      "min": null,
-      "max": null,
-      "avg": null,
-      "count": 0
+      "min": 499,
+      "max": 1198,
+      "avg": 848.5,
+      "count": 2
     },
     "10mg": {
-      "min": null,
-      "max": null,
-      "avg": null,
-      "count": 0
+      "min": 499,
+      "max": 1198,
+      "avg": 848.5,
+      "count": 2
     },
     "12.5mg": {
-      "min": null,
-      "max": null,
-      "avg": null,
-      "count": 0
+      "min": 499,
+      "max": 1198,
+      "avg": 848.5,
+      "count": 2
     },
     "15mg": {
-      "min": null,
-      "max": null,
-      "avg": null,
-      "count": 0
+      "min": 499,
+      "max": 1198,
+      "avg": 848.5,
+      "count": 2
     }
   }
 }
