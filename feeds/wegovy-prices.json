@@ -2,8 +2,8 @@
   "medication": "Wegovy",
   "generic_name": "semaglutide",
   "manufacturer": "Novo Nordisk",
-  "indication": "Chronic Weight Management",
-  "last_updated": "2026-12-30T07:05:26+04:00",
+  "indication": "Weight Management",
+  "last_updated": "2026-12-31T07:07:41+04:00",
   "reference_zip": "10001",
   "currency": "USD",
   "dosages": [
@@ -20,7 +20,7 @@
       "source": "wac_list",
       "price": 1349.02,
       "source_url": "https://www.novopricing.com/wegovy.html",
-      "notes": "List price reference, excluded from summary."
+      "notes": "List-price benchmark; excluded from cash statistics."
     }
   ],
   "pharmacies": [
@@ -28,38 +28,7 @@
       "pharmacy_name": "Acme Markets Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?location=10001",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
-      },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
-      "zip": "10001",
-      "price_type": "introductory_coupon"
-    },
-    {
-      "pharmacy_name": "Amazon Pharmacy",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://pharmacy.amazon.com/Wegovy-Brand-for-Semaglutide-Auto-Injector/dp/B09C947KVF",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
-      },
-      "notes": "Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Price verified only for 0.25mg at Amazon.",
-      "price_type": "conditional_coupon"
-    },
-    {
-      "pharmacy_name": "Costco",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "retail_pharmacy",
-      "source_url": "https://rx.costco.com/member-value-pricing",
+      "source_url": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
@@ -67,42 +36,100 @@
         "1.7mg": 349,
         "2.4mg": 349
       },
-      "notes": "Costco Member Value Pricing. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths.",
-      "source_urls": [
-        "https://rx.costco.com/member-value-pricing"
-      ]
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
+      "zip": "10001",
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.5mg-0.5ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1mg-0.5ml&quantity=1&location=10001",
+        "1.7mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1.7mg-0.75ml&quantity=1&location=10001",
+        "2.4mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-2.4mg-0.75ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
+    },
+    {
+      "pharmacy_name": "Amazon Pharmacy",
+      "pharmacy_type": "online_pharmacy",
+      "source": "online_pharmacy",
+      "source_url": "https://www.amazon.com/wegovy/s?k=wegovy",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": 349
+      },
+      "notes": "28 days; eligible manufacturer coupon; listed retail $1,349.01.",
+      "price_type": "conditional_coupon"
+    },
+    {
+      "pharmacy_name": "Costco",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
+      "prices": {
+        "0.25mg": 199,
+        "0.5mg": 199,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      },
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
+      "zip": "10001",
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.5mg-0.5ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1mg-0.5ml&quantity=1&location=10001",
+        "1.7mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1.7mg-0.75ml&quantity=1&location=10001",
+        "2.4mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-2.4mg-0.75ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "CVS Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?location=10001",
+      "source_url": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
+        "0.5mg": 199,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
       },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.5mg-0.5ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1mg-0.5ml&quantity=1&location=10001",
+        "1.7mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1.7mg-0.75ml&quantity=1&location=10001",
+        "2.4mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-2.4mg-0.75ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "Duane Reade",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?location=10001",
+      "source_url": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
+        "0.5mg": 199,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
       },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.5mg-0.5ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1mg-0.5ml&quantity=1&location=10001",
+        "1.7mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1.7mg-0.75ml&quantity=1&location=10001",
+        "2.4mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-2.4mg-0.75ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "GoodRx Care",
@@ -110,13 +137,18 @@
       "source": "telehealth",
       "source_url": "https://www.goodrx.com/care/services/glp-1-weight-loss/wegovy-online",
       "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
+        "0.25mg": 349,
+        "0.5mg": 349,
         "1mg": 349,
         "1.7mg": 349,
         "2.4mg": 349
       },
-      "notes": "Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Telehealth $39/month separately."
+      "notes": "Medication only; treatment plan costs $39/month separately. Starter quote limited to first two fills for eligible patients.",
+      "monthly_membership_fee": 39,
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
+      }
     },
     {
       "pharmacy_name": "HealthWarehouse",
@@ -126,31 +158,31 @@
       "prices": {
         "0.25mg": 1440,
         "0.5mg": 1500,
-        "1mg": 1440,
-        "1.7mg": 1440,
+        "1mg": null,
+        "1.7mg": null,
         "2.4mg": 1440
       },
-      "notes": "Public price for one retail carton; Ozempic starter pen is the same package for 0.25mg and 0.5mg.",
-      "price_type": "cash"
+      "notes": "Public advertised prices per four-pen box."
     },
     {
       "pharmacy_name": "Hims & Hers",
       "pharmacy_type": "telehealth",
       "source": "telehealth",
-      "source_url": "https://www.hims.com/weight-loss/wegovy-pen",
+      "source_url": "https://comparetheshot.com/wegovy-comparison",
       "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
+        "0.25mg": 349,
+        "0.5mg": 349,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
       },
-      "notes": "Hims advertises from $199; RxPickr identifies the introductory strengths. Care+ billed separately: $39 first month, then $149/mo. No provider-specific maintenance dose price verified.",
-      "source_urls": [
-        "https://www.hims.com/weight-loss/wegovy-pen",
-        "https://www.forhers.com/weight-loss/wegovy-pen",
-        "https://rxpickr.com/glp1/pricing"
-      ]
+      "notes": "Standard pen pricing corroborated by a secondary comparison. Provider advertises from $199; $39 first month, then $149/month required separately. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply.",
+      "monthly_membership_fee": 149,
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
+      },
+      "membership_source_url": "https://www.hims.com/weight-loss/drug-pricing"
     },
     {
       "pharmacy_name": "Lemonaid Health",
@@ -164,8 +196,9 @@
         "1.7mg": null,
         "2.4mg": null
       },
-      "notes": "Advertised branded monthly price $1,599 did not specify an injection dose; $49/mo membership after first month. Not included in dose stats.",
-      "advertised_monthly_price": 1599
+      "notes": "Advertises $1,599/month without dose mapping; drug billed separately from $49/month membership. Not included in dose summary.",
+      "dose_unspecified_monthly_price": 1599,
+      "monthly_membership_fee": 49
     },
     {
       "pharmacy_name": "Noom Med",
@@ -173,13 +206,18 @@
       "source": "telehealth",
       "source_url": "https://www.noom.com/weight-loss-medication/wegovy-pen",
       "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
+        "0.25mg": 349,
+        "0.5mg": 349,
         "1mg": 349,
         "1.7mg": 349,
         "2.4mg": 349
       },
-      "notes": "Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Care $29 first month, then $39/mo under 12-month commitment."
+      "notes": "Medication only; program fee $29 first month, then $39/month with a 12-month commitment. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply.",
+      "monthly_membership_fee": 39,
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
+      }
     },
     {
       "pharmacy_name": "NovoCare Pharmacy",
@@ -187,27 +225,43 @@
       "source": "manufacturer_direct",
       "source_url": "https://www.novocare.com/pharmacy.html",
       "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
-      },
-      "notes": "Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths.",
-      "price_type": "manufacturer_self_pay",
-      "standard_prices": {
         "0.25mg": 349,
         "0.5mg": 349,
         "1mg": 349,
         "1.7mg": 349,
         "2.4mg": 349
+      },
+      "notes": "Standard monthly self-pay price. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply.",
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
       }
     },
     {
       "pharmacy_name": "Ro",
       "pharmacy_type": "telehealth",
       "source": "telehealth",
-      "source_url": "https://ro.co/weight-loss/wegovy-cost",
+      "source_url": "https://therxindex.com/guides/ro-glp-1-cost",
+      "prices": {
+        "0.25mg": 349,
+        "0.5mg": 349,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      },
+      "notes": "Standard 0.25–2.4mg medication price from secondary verification. Ro lists $39 first month and $149/month ongoing on the monthly membership plan. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply.",
+      "monthly_membership_fee": 149,
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
+      },
+      "membership_source_url": "https://ro.co/weight-loss/pricing"
+    },
+    {
+      "pharmacy_name": "Sam’s Club",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
@@ -215,28 +269,16 @@
         "1.7mg": 349,
         "2.4mg": 349
       },
-      "notes": "Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. $39 first month for care, then $149 monthly or $74–$99/mo on prepaid plans. Dose-level table cross-checked through GLPcompare.",
-      "source_urls": [
-        "https://ro.co/weight-loss/wegovy-cost",
-        "http://ro.co/weight-loss/pricing",
-        "https://glpcompare.co/wegovy-cost-without-insurance"
-      ]
-    },
-    {
-      "pharmacy_name": "Sam’s Club",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?location=10001",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
-      },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.5mg-0.5ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1mg-0.5ml&quantity=1&location=10001",
+        "1.7mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1.7mg-0.75ml&quantity=1&location=10001",
+        "2.4mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-2.4mg-0.75ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "Sesame Care",
@@ -244,78 +286,110 @@
       "source": "telehealth",
       "source_url": "https://sesamecare.com/service/online-weight-loss-program",
       "prices": {
+        "0.25mg": 349,
+        "0.5mg": 349,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
+      },
+      "notes": "Medication only; month-to-month care costs $99 separately. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply.",
+      "monthly_membership_fee": 99,
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
+      }
+    },
+    {
+      "pharmacy_name": "ShopRite",
+      "pharmacy_type": "retail_pharmacy",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
+      "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": 349,
         "1.7mg": 349,
         "2.4mg": 349
       },
-      "notes": "Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Care fee is separate: $69/mo annual plan or $99/mo month-to-month.",
-      "price_type": "manufacturer_self_pay"
-    },
-    {
-      "pharmacy_name": "ShopRite",
-      "pharmacy_type": "retail_pharmacy",
-      "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?location=10001",
-      "prices": {
-        "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
-      },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.5mg-0.5ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1mg-0.5ml&quantity=1&location=10001",
+        "1.7mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1.7mg-0.75ml&quantity=1&location=10001",
+        "2.4mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-2.4mg-0.75ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "Stop & Shop",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?location=10001",
+      "source_url": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
+        "0.5mg": 199,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
       },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.5mg-0.5ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1mg-0.5ml&quantity=1&location=10001",
+        "1.7mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1.7mg-0.75ml&quantity=1&location=10001",
+        "2.4mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-2.4mg-0.75ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "Walgreens",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?location=10001",
+      "source_url": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
+        "0.5mg": 199,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
       },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.5mg-0.5ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1mg-0.5ml&quantity=1&location=10001",
+        "1.7mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1.7mg-0.75ml&quantity=1&location=10001",
+        "2.4mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-2.4mg-0.75ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "Walmart",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/wegovy?location=10001",
+      "source_url": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
-        "0.5mg": null,
-        "1mg": null,
-        "1.7mg": null,
-        "2.4mg": null
+        "0.5mg": 199,
+        "1mg": 349,
+        "1.7mg": 349,
+        "2.4mg": 349
       },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.25mg-0.5ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-0.5mg-0.5ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1mg-0.5ml&quantity=1&location=10001",
+        "1.7mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-1.7mg-0.75ml&quantity=1&location=10001",
+        "2.4mg": "https://www.goodrx.com/wegovy?label_override=wegovy&form=carton&dosage=4-prefilled-pens-of-2.4mg-0.75ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "WeightWatchers Clinic",
@@ -323,45 +397,50 @@
       "source": "telehealth",
       "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
       "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
+        "0.25mg": 349,
+        "0.5mg": 349,
         "1mg": 349,
         "1.7mg": 349,
         "2.4mg": 349
       },
-      "notes": "Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Med+ 12-month plan advertised at $25/mo for first three months then $74/mo; separate prepaid medication plans not used here. CenterWell fulfills the introductory offer."
+      "notes": "Medication only; $74/month 12-month Med+ plan; advertised $25/month for the first three months with sign-up offer through 2027-01-04. Intro medicine offer through CenterWell for qualifying patients. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply.",
+      "monthly_membership_fee": 74,
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
+      }
     }
   ],
   "summary": {
     "0.25mg": {
       "min": 199,
       "max": 1440,
-      "avg": 267.94,
-      "count": 18
+      "avg": 333.76,
+      "count": 17
     },
     "0.5mg": {
       "min": 199,
       "max": 1500,
-      "avg": 343.56,
-      "count": 9
+      "avg": 337.29,
+      "count": 17
     },
     "1mg": {
       "min": 349,
-      "max": 1440,
-      "avg": 485.38,
-      "count": 8
+      "max": 349,
+      "avg": 349,
+      "count": 16
     },
     "1.7mg": {
       "min": 349,
-      "max": 1440,
-      "avg": 485.38,
-      "count": 8
+      "max": 349,
+      "avg": 349,
+      "count": 16
     },
     "2.4mg": {
       "min": 349,
       "max": 1440,
-      "avg": 485.38,
-      "count": 8
+      "avg": 409.61,
+      "count": 18
     }
   }
 }

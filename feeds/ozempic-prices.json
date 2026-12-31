@@ -3,7 +3,7 @@
   "generic_name": "semaglutide",
   "manufacturer": "Novo Nordisk",
   "indication": "Type 2 Diabetes",
-  "last_updated": "2026-12-30T07:05:26+04:00",
+  "last_updated": "2026-12-31T07:07:41+04:00",
   "reference_zip": "10001",
   "currency": "USD",
   "dosages": [
@@ -12,14 +12,14 @@
     "1mg",
     "2mg"
   ],
-  "total_pharmacies": 14,
-  "priced_pharmacies": 13,
+  "total_pharmacies": 15,
+  "priced_pharmacies": 14,
   "reference_prices": [
     {
       "source": "wac_list",
       "price": 1027.51,
-      "source_url": "https://www.novopricing.com/ozempic.html?utm",
-      "notes": "List price reference, excluded from summary."
+      "source_url": "https://www.novopricing.com/ozempic.html",
+      "notes": "List-price benchmark; excluded from cash statistics."
     }
   ],
   "pharmacies": [
@@ -27,16 +27,22 @@
       "pharmacy_name": "Acme Markets Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?location=10001",
+      "source_url": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
+        "1mg": 349,
+        "2mg": 499
       },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-4mg-pen-of-4mg-3ml&quantity=1&location=10001",
+        "2mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-8mg-pen-of-8mg-3ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "Amazon Pharmacy",
@@ -49,69 +55,86 @@
         "1mg": 349,
         "2mg": null
       },
-      "notes": "28 days with eligible manufacturer coupon.",
+      "notes": "28 days; manufacturer coupon if eligible. Listed retail before coupon $1,027.50.",
       "price_type": "conditional_coupon"
+    },
+    {
+      "pharmacy_name": "Capsule",
+      "pharmacy_type": "online_pharmacy",
+      "source": "singlecare",
+      "source_url": "https://www.singlecare.com/prescription/ozempic?zipcode=10001",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": 938.87,
+        "1mg": null,
+        "2mg": null
+      },
+      "notes": "ZIP 10001; one 2mg/3mL pen (0.25 or 0.5mg per dose). Quote recorded for four weekly 0.5mg doses; the page did not quote a separate 0.25mg regimen.",
+      "zip": "10001",
+      "price_type": "coupon"
     },
     {
       "pharmacy_name": "Costco",
       "pharmacy_type": "retail_pharmacy",
-      "source": "retail_pharmacy",
-      "source_url": "https://rx.costco.com/member-value-pricing",
+      "source": "goodrx",
+      "source_url": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
         "1mg": 349,
-        "2mg": null
+        "2mg": 499
       },
-      "notes": "Costco Member Value Pricing. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths.",
-      "source_urls": [
-        "https://rx.costco.com/member-value-pricing",
-        "https://rx.costco.com/cmvps?drugIdentifierParam=55614968568&drugNameParam=Ozempic+-+1+MG--DOSE"
-      ]
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
+      "zip": "10001",
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-4mg-pen-of-4mg-3ml&quantity=1&location=10001",
+        "2mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-8mg-pen-of-8mg-3ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "CVS Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?location=10001",
+      "source_url": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
+        "1mg": 349,
+        "2mg": 499
       },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-4mg-pen-of-4mg-3ml&quantity=1&location=10001",
+        "2mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-8mg-pen-of-8mg-3ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "Duane Reade",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?location=10001",
+      "source_url": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
+        "1mg": 349,
+        "2mg": 499
       },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
-    },
-    {
-      "pharmacy_name": "HealthWarehouse",
-      "pharmacy_type": "online_pharmacy",
-      "source": "online_pharmacy",
-      "source_url": "https://www.healthwarehouse.com/search/OZEMPIC",
-      "prices": {
-        "0.25mg": 1111,
-        "0.5mg": 1111,
-        "1mg": 1111,
-        "2mg": 1111
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-4mg-pen-of-4mg-3ml&quantity=1&location=10001",
+        "2mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-8mg-pen-of-8mg-3ml&quantity=1&location=10001"
       },
-      "notes": "Public price for one retail carton; Ozempic starter pen is the same package for 0.25mg and 0.5mg.",
-      "price_type": "cash"
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "Lemonaid Health",
@@ -124,8 +147,9 @@
         "1mg": null,
         "2mg": null
       },
-      "notes": "Advertised branded monthly price $1,199 did not specify an injection dose; $49/mo membership after first month. Not included in dose stats.",
-      "advertised_monthly_price": 1199
+      "notes": "Advertises $1,199/month without dose mapping; drug billed separately from $49/month membership. Not included in dose summary.",
+      "dose_unspecified_monthly_price": 1199,
+      "monthly_membership_fee": 49
     },
     {
       "pharmacy_name": "NovoCare Pharmacy",
@@ -133,34 +157,37 @@
       "source": "manufacturer_direct",
       "source_url": "https://www.novocare.com/pharmacy.html",
       "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
-        "1mg": 349,
-        "2mg": 499
-      },
-      "notes": "Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths.",
-      "price_type": "manufacturer_self_pay",
-      "standard_prices": {
         "0.25mg": 349,
         "0.5mg": 349,
         "1mg": 349,
         "2mg": 499
+      },
+      "notes": "Standard monthly self-pay price. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply.",
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
       }
     },
     {
       "pharmacy_name": "Sam’s Club",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?location=10001",
+      "source_url": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
+        "1mg": 349,
+        "2mg": 499
       },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-4mg-pen-of-4mg-3ml&quantity=1&location=10001",
+        "2mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-8mg-pen-of-8mg-3ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "Sesame Care",
@@ -168,99 +195,144 @@
       "source": "telehealth",
       "source_url": "https://sesamecare.com/service/online-weight-loss-program",
       "prices": {
-        "0.25mg": 199,
-        "0.5mg": 199,
+        "0.25mg": 349,
+        "0.5mg": 349,
         "1mg": 349,
         "2mg": 499
       },
-      "notes": "Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Care fee is separate: $69/mo annual plan or $99/mo month-to-month.",
-      "price_type": "manufacturer_self_pay"
+      "notes": "Medication only; month-to-month care costs $99 separately. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply.",
+      "monthly_membership_fee": 99,
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
+      }
     },
     {
       "pharmacy_name": "ShopRite",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?location=10001",
+      "source_url": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
+        "1mg": 349,
+        "2mg": 499
       },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-4mg-pen-of-4mg-3ml&quantity=1&location=10001",
+        "2mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-8mg-pen-of-8mg-3ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "Stop & Shop",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?location=10001",
+      "source_url": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
+        "1mg": 349,
+        "2mg": 499
       },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-4mg-pen-of-4mg-3ml&quantity=1&location=10001",
+        "2mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-8mg-pen-of-8mg-3ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
+    },
+    {
+      "pharmacy_name": "TrumpRx",
+      "pharmacy_type": "government_coupon",
+      "source": "manufacturer_direct",
+      "source_url": "https://trumprx.gov/p/ozempic",
+      "prices": {
+        "0.25mg": 349,
+        "0.5mg": 349,
+        "1mg": 349,
+        "2mg": 499
+      },
+      "notes": "Government coupon channel listed separately from pharmacies. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply.",
+      "introductory_prices": {
+        "0.25mg": 199,
+        "0.5mg": 199
+      }
     },
     {
       "pharmacy_name": "Walgreens",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?location=10001",
+      "source_url": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
+        "1mg": 349,
+        "2mg": 499
       },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-4mg-pen-of-4mg-3ml&quantity=1&location=10001",
+        "2mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-8mg-pen-of-8mg-3ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     },
     {
       "pharmacy_name": "Walmart",
       "pharmacy_type": "retail_pharmacy",
       "source": "goodrx",
-      "source_url": "https://www.goodrx.com/ozempic?location=10001",
+      "source_url": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
       "prices": {
         "0.25mg": 199,
         "0.5mg": 199,
-        "1mg": null,
-        "2mg": null
+        "1mg": 349,
+        "2mg": 499
       },
-      "notes": "ZIP 10001. Eligible new patients only: $199 for up to two monthly fills of 0.25mg or 0.5mg through 2026-12-31; then $349 at those strengths. Target (CVS) and Walgreens Specialty are not separate rows.",
+      "notes": "ZIP 10001 coupon quotes. Eligible new patients: up to two $199 fills at 0.25mg or 0.5mg through 2026-12-31; eligibility restrictions apply. CVS/Target and Walgreens/Specialty are consolidated; Duane Reade is a separate banner.",
       "zip": "10001",
-      "price_type": "introductory_coupon"
+      "dose_source_urls": {
+        "0.25mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "0.5mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-2mg-pen-of-2mg-3ml&quantity=1&location=10001",
+        "1mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-4mg-pen-of-4mg-3ml&quantity=1&location=10001",
+        "2mg": "https://www.goodrx.com/ozempic?label_override=ozempic&form=carton&dosage=1-prefilled-8mg-pen-of-8mg-3ml&quantity=1&location=10001"
+      },
+      "price_type": "coupon_including_introductory_rates"
     }
   ],
   "summary": {
     "0.25mg": {
       "min": 199,
-      "max": 1111,
-      "avg": 275,
+      "max": 349,
+      "avg": 236.5,
       "count": 12
     },
     "0.5mg": {
       "min": 199,
-      "max": 1111,
-      "avg": 275,
-      "count": 12
+      "max": 938.87,
+      "avg": 290.53,
+      "count": 13
     },
     "1mg": {
       "min": 349,
-      "max": 1111,
-      "avg": 501.4,
-      "count": 5
+      "max": 349,
+      "avg": 349,
+      "count": 13
     },
     "2mg": {
       "min": 499,
-      "max": 1111,
-      "avg": 703,
-      "count": 3
+      "max": 499,
+      "avg": 499,
+      "count": 12
     }
   }
 }
