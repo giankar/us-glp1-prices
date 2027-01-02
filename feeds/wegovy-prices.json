@@ -10,12 +10,12 @@
     "1.7mg",
     "2.4mg"
   ],
-  "last_updated": "2027-01-01T07:03:52+04:00",
-  "reference_zip": "10001",
+  "last_updated": "2027-01-02T03:04:40+00:00",
   "currency": "USD",
+  "reference_zip": "10001",
   "pharmacies": [
     {
-      "pharmacy_name": "Acme Markets Pharmacy",
+      "pharmacy_name": "Acme Pharmacy",
       "pharmacy_type": "retail_pharmacy",
       "source": "singlecare",
       "source_url": "https://www.singlecare.com/prescription/wegovy?zipcode=10001",
@@ -24,27 +24,29 @@
         "0.5mg": null,
         "1mg": null,
         "1.7mg": null,
-        "2.4mg": 1305.41
+        "2.4mg": 1252.41
       },
-      "notes": "Four 2.4mg/0.75mL pens; select pen rather than tablet. ZIP 10001; nonmember coupon, no signup bonus.",
-      "price_type": "coupon",
-      "zip": "10001"
+      "notes": "ZIP 10001 SingleCare coupon quote; displayed savings may require enrollment. Four pens.",
+      "price_sources": {
+        "2.4mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/wegovy?zipcode=10001"
+        }
+      }
     },
     {
       "pharmacy_name": "Amazon Pharmacy",
       "pharmacy_type": "online_pharmacy",
       "source": "online_pharmacy",
-      "source_url": "https://glp1prices.co/providers/amazon-pharmacy",
+      "source_url": "https://pharmacy.amazon.com/",
       "prices": {
-        "0.25mg": 349,
+        "0.25mg": null,
         "0.5mg": null,
         "1mg": null,
         "1.7mg": null,
-        "2.4mg": 349
+        "2.4mg": null
       },
-      "notes": "28-day listed coupon prices as reported by a secondary source, subject to manufacturer eligibility and checkout confirmation.",
-      "price_type": "conditional_coupon",
-      "verification": "secondary"
+      "notes": "No matching dose-specific monthly quote verified in this run."
     },
     {
       "pharmacy_name": "Capsule",
@@ -56,26 +58,35 @@
         "0.5mg": null,
         "1mg": null,
         "1.7mg": null,
-        "2.4mg": 1316.35
+        "2.4mg": 1313.35
       },
-      "notes": "Four 2.4mg/0.75mL pens; select pen rather than tablet. ZIP 10001; nonmember coupon, no signup bonus.",
-      "price_type": "coupon",
-      "zip": "10001"
+      "notes": "ZIP 10001 SingleCare coupon quote; displayed savings may require enrollment. Four pens.",
+      "price_sources": {
+        "2.4mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/wegovy?zipcode=10001"
+        }
+      }
     },
     {
       "pharmacy_name": "Costco",
       "pharmacy_type": "retail_pharmacy",
-      "source": "retail_pharmacy",
-      "source_url": "https://rx.costco.com/member-value-pricing",
+      "source": "singlecare",
+      "source_url": "https://www.singlecare.com/prescription/wegovy?zipcode=10001",
       "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": 1264.6
       },
-      "notes": "Costco member price; shipping and handling not included. Deduplication favors the offer with more priced doses.",
-      "price_type": "member_cash"
+      "notes": "ZIP 10001 SingleCare coupon quote; displayed savings may require enrollment. Four pens.",
+      "price_sources": {
+        "2.4mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/wegovy?zipcode=10001"
+        }
+      }
     },
     {
       "pharmacy_name": "CVS Pharmacy",
@@ -87,11 +98,15 @@
         "0.5mg": null,
         "1mg": null,
         "1.7mg": null,
-        "2.4mg": 1291.28
+        "2.4mg": 578.49
       },
-      "notes": "Four 2.4mg/0.75mL pens; select pen rather than tablet. ZIP 10001; nonmember coupon, no signup bonus.",
-      "price_type": "coupon",
-      "zip": "10001"
+      "notes": "ZIP 10001 SingleCare coupon quote; displayed savings may require enrollment. Four pens.",
+      "price_sources": {
+        "2.4mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/wegovy?zipcode=10001"
+        }
+      }
     },
     {
       "pharmacy_name": "Duane Reade",
@@ -103,42 +118,29 @@
         "0.5mg": null,
         "1mg": null,
         "1.7mg": null,
-        "2.4mg": 1307.05
+        "2.4mg": 1254.05
       },
-      "notes": "Four 2.4mg/0.75mL pens; select pen rather than tablet. ZIP 10001; nonmember coupon, no signup bonus.",
-      "price_type": "coupon",
-      "zip": "10001"
+      "notes": "ZIP 10001 SingleCare coupon quote; displayed savings may require enrollment. Four pens.",
+      "price_sources": {
+        "2.4mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/wegovy?zipcode=10001"
+        }
+      }
     },
     {
       "pharmacy_name": "HealthWarehouse",
       "pharmacy_type": "online_pharmacy",
       "source": "online_pharmacy",
-      "source_url": "https://www.healthwarehouse.com/search/WEGOVY",
+      "source_url": "https://www.healthwarehouse.com/pharmacy/condition/weight-loss",
       "prices": {
-        "0.25mg": 1440,
+        "0.25mg": null,
         "0.5mg": 1500,
-        "1mg": 1440,
-        "1.7mg": 1440,
-        "2.4mg": 1440
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
       },
-      "notes": "Public advertised prices per four-pen carton.",
-      "price_type": "advertised_cash"
-    },
-    {
-      "pharmacy_name": "Hims & Hers",
-      "pharmacy_type": "telehealth",
-      "source": "telehealth",
-      "source_url": "https://nexlife.com/pages/hims-glp-1-cost",
-      "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
-      },
-      "notes": "Separate Care+ membership $39 first month, then $149/month. Third-party price report.",
-      "price_type": "standard_self_pay",
-      "verification": "secondary"
+      "notes": "Public starting price for four injector pens."
     },
     {
       "pharmacy_name": "Lemonaid Health",
@@ -152,9 +154,7 @@
         "1.7mg": null,
         "2.4mg": null
       },
-      "notes": "Membership $49/month after the first month; medication billed separately. Advertised branded price is not tied to a specific strength.",
-      "price_type": "dose_unspecified",
-      "advertised_monthly_price": 1599
+      "notes": "Advertises $1,599/month medication without identifying dose. Separate membership $49/month after first month; dose-level prices unverified."
     },
     {
       "pharmacy_name": "Noom Med",
@@ -162,14 +162,13 @@
       "source": "telehealth",
       "source_url": "https://www.noom.com/weight-loss-medication/wegovy-pen",
       "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
+        "0.25mg": 299,
+        "0.5mg": 299,
+        "1mg": 299,
+        "1.7mg": 299,
+        "2.4mg": 299
       },
-      "notes": "Separate program fee $29 first month, then $39/month with a 12-month commitment.",
-      "price_type": "standard_self_pay"
+      "notes": "Separate program fee: $29 first month, then $39/month on a 12-month commitment. Eligible first two low-dose fills advertised at $149."
     },
     {
       "pharmacy_name": "NovoCare Pharmacy",
@@ -183,41 +182,49 @@
         "1.7mg": 349,
         "2.4mg": 349
       },
-      "notes": "Standard self-pay; the published $199 introductory offer ended December 31, 2026.",
-      "price_type": "standard_self_pay",
-      "terms_url": "https://www.novocare.com/eligibility/delivery.html"
+      "notes": "Manufacturer medication-only self-pay; 2026 introductory offer excluded."
+    },
+    {
+      "pharmacy_name": "Nurx",
+      "pharmacy_type": "telehealth",
+      "source": "telehealth",
+      "source_url": "https://www.nurx.com/weight-management/",
+      "prices": {
+        "0.25mg": null,
+        "0.5mg": null,
+        "1mg": null,
+        "1.7mg": null,
+        "2.4mg": null
+      },
+      "notes": "Separate $79 initial consultation and $79 monthly provider support; public brand estimate not a dose-specific quote."
     },
     {
       "pharmacy_name": "Ro",
       "pharmacy_type": "telehealth",
       "source": "telehealth",
-      "source_url": "https://glpcompare.co/ro-glp-1-prices",
+      "source_url": "https://peptideclinicfinder.com/guides/ro-weight-loss-cost",
       "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
+        "0.25mg": 299,
+        "0.5mg": 299,
+        "1mg": 299,
+        "1.7mg": 299,
+        "2.4mg": 299
       },
-      "notes": "Medication only; separate membership $39 first month, then $149/month on month-to-month plan. Third-party price report.",
-      "price_type": "standard_self_pay",
-      "verification": "secondary"
+      "notes": "Secondary source reports January 1 standard prices. Separate $39 first month and $74–$149/month thereafter depending on plan; eligible $149 starter offer excluded."
     },
     {
       "pharmacy_name": "Sesame Care",
       "pharmacy_type": "telehealth",
       "source": "telehealth",
-      "source_url": "https://sesamecare.com/medication/wegovy",
+      "source_url": "https://sesamecare.com/service/online-weight-loss-program",
       "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
+        "0.25mg": 299,
+        "0.5mg": 299,
+        "1mg": 299,
+        "1.7mg": 299,
+        "2.4mg": 299
       },
-      "notes": "Medication only; separate $99 month-to-month care fee.",
-      "price_type": "standard_self_pay",
-      "membership_url": "https://sesamecare.com/service/online-weight-loss-program"
+      "notes": "Care separate: $99/month month to month or from $69/month with annual plan. Eligible starter-dose offer: $149 for one fill."
     },
     {
       "pharmacy_name": "ShopRite",
@@ -229,11 +236,15 @@
         "0.5mg": null,
         "1mg": null,
         "1.7mg": null,
-        "2.4mg": 1297.87
+        "2.4mg": 1294.87
       },
-      "notes": "Four 2.4mg/0.75mL pens; select pen rather than tablet. ZIP 10001; nonmember coupon, no signup bonus.",
-      "price_type": "coupon",
-      "zip": "10001"
+      "notes": "ZIP 10001 SingleCare coupon quote; displayed savings may require enrollment. Four pens.",
+      "price_sources": {
+        "2.4mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/wegovy?zipcode=10001"
+        }
+      }
     },
     {
       "pharmacy_name": "Walgreens",
@@ -245,11 +256,15 @@
         "0.5mg": null,
         "1mg": null,
         "1.7mg": null,
-        "2.4mg": 1307.05
+        "2.4mg": 1254.05
       },
-      "notes": "Four 2.4mg/0.75mL pens; select pen rather than tablet. ZIP 10001; nonmember coupon, no signup bonus.",
-      "price_type": "coupon",
-      "zip": "10001"
+      "notes": "ZIP 10001 SingleCare coupon quote; displayed savings may require enrollment. Four pens.",
+      "price_sources": {
+        "2.4mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/wegovy?zipcode=10001"
+        }
+      }
     },
     {
       "pharmacy_name": "Walmart",
@@ -261,11 +276,15 @@
         "0.5mg": null,
         "1mg": null,
         "1.7mg": null,
-        "2.4mg": 1322
+        "2.4mg": 1269
       },
-      "notes": "Four 2.4mg/0.75mL pens; select pen rather than tablet. ZIP 10001; nonmember coupon, no signup bonus.",
-      "price_type": "coupon",
-      "zip": "10001"
+      "notes": "ZIP 10001 SingleCare coupon quote; displayed savings may require enrollment. Four pens.",
+      "price_sources": {
+        "2.4mg": {
+          "source": "singlecare",
+          "source_url": "https://www.singlecare.com/prescription/wegovy?zipcode=10001"
+        }
+      }
     },
     {
       "pharmacy_name": "WeightWatchers Clinic",
@@ -273,56 +292,55 @@
       "source": "telehealth",
       "source_url": "https://www.weightwatchers.com/us/weight-loss-medication/wegovy",
       "prices": {
-        "0.25mg": 349,
-        "0.5mg": 349,
-        "1mg": 349,
-        "1.7mg": 349,
-        "2.4mg": 349
+        "0.25mg": 299,
+        "0.5mg": 299,
+        "1mg": 299,
+        "1.7mg": 299,
+        "2.4mg": 299
       },
-      "notes": "Standard monthly medication price; separate Med+ 12-month plan, $25/month for three months for eligible signups through January 4, then $74/month. Upfront medication bundles excluded.",
-      "price_type": "standard_self_pay"
-    }
-  ],
-  "reference_prices": [
-    {
-      "source": "wac_list",
-      "price": 1349.02,
-      "source_url": "https://www.novopricing.com/wegovy.html",
-      "notes": "WAC benchmark, not a patient cash price. Excluded from summary."
+      "notes": "Separate $25/month for first three months, then $74/month with 12-month membership; advertised enrollment offer ends January 4, 2027. Eligible $149 low-dose fill and prepaid medication discounts not used in summary."
     }
   ],
   "total_pharmacies": 17,
-  "priced_pharmacies": 16,
+  "priced_pharmacies": 14,
+  "reference_prices": [
+    {
+      "source": "wac_list",
+      "price": 675,
+      "source_url": "https://www.novopricing.com/wegovy.html",
+      "notes": "Manufacturer wholesale list price per injection package; not a cash quote."
+    }
+  ],
   "summary": {
     "0.25mg": {
-      "min": 349,
-      "max": 1440,
-      "avg": 470.22,
-      "count": 9
+      "min": 299,
+      "max": 349,
+      "avg": 309,
+      "count": 5
     },
     "0.5mg": {
-      "min": 349,
+      "min": 299,
       "max": 1500,
-      "avg": 492.88,
-      "count": 8
+      "avg": 507.5,
+      "count": 6
     },
     "1mg": {
-      "min": 349,
-      "max": 1440,
-      "avg": 485.38,
-      "count": 8
+      "min": 299,
+      "max": 349,
+      "avg": 309,
+      "count": 5
     },
     "1.7mg": {
-      "min": 349,
-      "max": 1440,
-      "avg": 485.38,
-      "count": 8
+      "min": 299,
+      "max": 349,
+      "avg": 309,
+      "count": 5
     },
     "2.4mg": {
-      "min": 349,
-      "max": 1440,
-      "avg": 836.19,
-      "count": 16
+      "min": 299,
+      "max": 1313.35,
+      "avg": 848.14,
+      "count": 13
     }
   }
 }
